@@ -18,14 +18,15 @@ def input_check() -> Path:
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     file_path = input_check()
-    stats: dict[str, StationStats] = {}
-    with open(file_path, "r", encoding = "utf-8") as f:
+    stats: dict[bytes, StationStats] = {}
+    with open(file_path, "rb") as f:
         for line in f:
-            station, temp_str = line.strip().split(";")
+            station, temp = line.split(b";")
             s = stats.get(station)
             if s is None:
                 s = stats[station] = StationStats()
-            s.update(float(temp_str))
+            s.update(float(temp))
+    result = {name.decode("utf-8"): s for name, s in stats.items()}
     for station in sorted(stats):
         print(f"{station};{stats[station]!r}")
 
