@@ -6,10 +6,10 @@ class StationStats:
     def __init__(self) -> None:
         self._min = math.inf
         self._max = -math.inf
-        self._total = 0.0
+        self._total = 0
         self._count = 0
 
-    def update(self, value: float) -> None:
+    def update(self, value: int) -> None:
         if value < self._min:
             self._min = value
         if value > self._max:
@@ -27,11 +27,11 @@ class StationStats:
 
     @property
     def min(self) -> float:
-        return self._min
+        return self._min / 10
 
     @property
     def max(self) -> float:
-        return self._max
+        return self._max / 10
 
     @property
     def count(self) -> int:
@@ -39,8 +39,8 @@ class StationStats:
 
     @property
     def mean(self) -> float:
-        return self._total / self._count
+        return self._total / self._count / 10
 
     def __repr__(self) -> str:
-        rounded_mean = math.floor(10 * self.mean + 0.5) / 10
-        return f"{self._min:.1f};{rounded_mean:.1f};{self._max:.1f}"
+        mean_tenths = (2 * self._total + self._count) // (2 * self._count)
+        return f"{self._min / 10:.1f};{mean_tenths / 10:.1f};{self._max / 10:.1f}"
