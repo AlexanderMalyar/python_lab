@@ -1,5 +1,7 @@
 import sys
 from pathlib import Path
+import os
+from multiprocessing import Pool
 
 from stats import StationStats
 
@@ -14,10 +16,24 @@ def input_check() -> Path:
         sys.exit(1)
     return file_path
 
+def split_chunks(path: Path, parts: int) -> list[tuple[int, int]]:
+    size = path.stat().st_size
+    bounds = [0]
+    with open(path, "rb") as f:
+        for i in range(1, parts):
+            f.seek(size * i // parts)
+            f.readline()
+            bounds.append(f.tell())
+    bounds.append(size)
+    return [(a, b) for a, b in zip(bounds, bounds[1:]) if a < b]
+
+
 
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     file_path = input_check()
+    chunks = split_chunks(file_path, os.cpu_count() or 1)
+
     stats: dict[bytes, StationStats] = {}
     parsed: dict[bytes, int] = {}
     with open(file_path, "rb") as f:
