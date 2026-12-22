@@ -1,0 +1,86 @@
+version,run,phase,source,line,func,ncalls,tottime,cumtime
+v1,1,read,<frozen codecs>,322,decode,19901,0.015135800000000001,0.0343856
+v1,1,read,phases.py,46,read_batch,2443,0.7527493000000001,0.7871349000000001
+v1,1,read,~,0,<built-in method _codecs.utf_8_decode>,19901,0.0192498,0.0192498
+v1,1,parse,phases.py,57,parse,2442,8.6377573,13.8523831
+v1,1,parse,~,0,<method 'append' of 'list' objects>,10000000,1.3683087,1.3683087
+v1,1,parse,~,0,<method 'split' of 'str' objects>,10000000,2.1378545,2.1378545
+v1,1,parse,~,0,<method 'strip' of 'str' objects>,10000000,1.7084626,1.7084626
+v1,1,aggregate,phases.py,73,aggregate,2442,4.1498489,7.915664100000001
+v1,1,aggregate,stats.py,12,update,10000000,1.9209008,1.9209008
+v1,1,aggregate,stats.py,6,__init__,411,6.94e-05,6.94e-05
+v1,1,aggregate,~,0,<method 'get' of 'dict' objects>,10000000,1.844845,1.844845
+v1,1,output,phases.py,111,output,1,0.00030690000000000003,0.0018066000000000002
+v1,1,output,stats.py,40,mean,411,6.170000000000001e-05,6.170000000000001e-05
+v1,1,output,stats.py,44,__repr__,411,0.0005704,0.0006874
+v1,1,output,~,0,<built-in method math.floor>,411,5.53e-05,5.53e-05
+v1,1,output,~,0,<built-in method builtins.print>,411,0.0007517,0.0007517
+v1,1,output,~,0,<built-in method builtins.sorted>,1,6.06e-05,6.06e-05
+v1,2,read,<frozen codecs>,322,decode,19901,0.0150533,0.0341134
+v1,2,read,phases.py,46,read_batch,2443,0.7416269000000001,0.7757403
+v1,2,read,~,0,<built-in method _codecs.utf_8_decode>,19901,0.0190601,0.0190601
+v1,2,parse,phases.py,57,parse,2442,8.6057959,13.775762400000001
+v1,2,parse,~,0,<method 'append' of 'list' objects>,10000000,1.3585558,1.3585558
+v1,2,parse,~,0,<method 'split' of 'str' objects>,10000000,2.1159695000000003,2.1159695000000003
+v1,2,parse,~,0,<method 'strip' of 'str' objects>,10000000,1.6954412,1.6954412
+v1,2,aggregate,phases.py,73,aggregate,2442,4.0904195,7.794594200000001
+v1,2,aggregate,stats.py,12,update,10000000,1.8909068000000002,1.8909068000000002
+v1,2,aggregate,stats.py,6,__init__,411,6.48e-05,6.48e-05
+v1,2,aggregate,~,0,<method 'get' of 'dict' objects>,10000000,1.8132031000000002,1.8132031000000002
+v1,2,output,phases.py,111,output,1,0.00022050000000000002,0.0014763
+v1,2,output,stats.py,40,mean,411,4.99e-05,4.99e-05
+v1,2,output,stats.py,44,__repr__,411,0.00047490000000000005,0.0005738000000000001
+v1,2,output,~,0,<built-in method math.floor>,411,4.9000000000000005e-05,4.9000000000000005e-05
+v1,2,output,~,0,<built-in method builtins.print>,411,0.0006224000000000001,0.0006224000000000001
+v1,2,output,~,0,<built-in method builtins.sorted>,1,5.9600000000000005e-05,5.9600000000000005e-05
+v1,3,read,<frozen codecs>,322,decode,19901,0.014965200000000001,0.033835000000000004
+v1,3,read,phases.py,46,read_batch,2443,0.7243283,0.7581633000000001
+v1,3,read,~,0,<built-in method _codecs.utf_8_decode>,19901,0.018869800000000003,0.018869800000000003
+v1,3,parse,phases.py,57,parse,2442,8.532342400000001,13.690220700000001
+v1,3,parse,~,0,<method 'append' of 'list' objects>,10000000,1.3446255,1.3446255
+v1,3,parse,~,0,<method 'split' of 'str' objects>,10000000,2.1238975,2.1238975
+v1,3,parse,~,0,<method 'strip' of 'str' objects>,10000000,1.6893553000000001,1.6893553000000001
+v1,3,aggregate,phases.py,73,aggregate,2442,4.0497654,7.7258043
+v1,3,aggregate,stats.py,12,update,10000000,1.8607586,1.8607586
+v1,3,aggregate,stats.py,6,__init__,411,0.00010300000000000001,0.00010300000000000001
+v1,3,aggregate,~,0,<method 'get' of 'dict' objects>,10000000,1.8151773000000002,1.8151773000000002
+v1,3,output,phases.py,111,output,1,0.00022290000000000002,0.0014913
+v1,3,output,stats.py,40,mean,411,5.08e-05,5.08e-05
+v1,3,output,stats.py,44,__repr__,411,0.0004716,0.0005717000000000001
+v1,3,output,~,0,<built-in method math.floor>,411,4.9300000000000006e-05,4.9300000000000006e-05
+v1,3,output,~,0,<built-in method builtins.print>,411,0.0006376,0.0006376
+v1,3,output,~,0,<built-in method builtins.sorted>,1,5.910000000000001e-05,5.910000000000001e-05
+v1,4,read,<frozen codecs>,322,decode,19901,0.0149175,0.034936100000000005
+v1,4,read,phases.py,46,read_batch,2443,0.7476137,0.7825498000000001
+v1,4,read,~,0,<built-in method _codecs.utf_8_decode>,19901,0.0200186,0.0200186
+v1,4,parse,phases.py,57,parse,2442,8.6644059,13.865465200000001
+v1,4,parse,~,0,<method 'append' of 'list' objects>,10000000,1.3681438000000001,1.3681438000000001
+v1,4,parse,~,0,<method 'split' of 'str' objects>,10000000,2.1326156000000003,2.1326156000000003
+v1,4,parse,~,0,<method 'strip' of 'str' objects>,10000000,1.7002999,1.7002999
+v1,4,aggregate,phases.py,73,aggregate,2442,4.1365454,7.8567087
+v1,4,aggregate,stats.py,12,update,10000000,1.8994601000000002,1.8994601000000002
+v1,4,aggregate,stats.py,6,__init__,411,6.400000000000001e-05,6.400000000000001e-05
+v1,4,aggregate,~,0,<method 'get' of 'dict' objects>,10000000,1.8206392,1.8206392
+v1,4,output,phases.py,111,output,1,0.00023060000000000002,0.0016339000000000002
+v1,4,output,stats.py,40,mean,411,5.61e-05,5.61e-05
+v1,4,output,stats.py,44,__repr__,411,0.0004938000000000001,0.0006008000000000001
+v1,4,output,~,0,<built-in method math.floor>,411,5.0900000000000004e-05,5.0900000000000004e-05
+v1,4,output,~,0,<built-in method builtins.print>,411,0.0007402,0.0007402
+v1,4,output,~,0,<built-in method builtins.sorted>,1,6.230000000000001e-05,6.230000000000001e-05
+v1,5,read,<frozen codecs>,322,decode,19901,0.0152215,0.0343629
+v1,5,read,phases.py,46,read_batch,2443,0.7280027,0.7623656000000001
+v1,5,read,~,0,<built-in method _codecs.utf_8_decode>,19901,0.019141400000000003,0.019141400000000003
+v1,5,parse,phases.py,57,parse,2442,8.544798700000001,13.674933500000002
+v1,5,parse,~,0,<method 'append' of 'list' objects>,10000000,1.3489246000000001,1.3489246000000001
+v1,5,parse,~,0,<method 'split' of 'str' objects>,10000000,2.1039758,2.1039758
+v1,5,parse,~,0,<method 'strip' of 'str' objects>,10000000,1.6772344000000001,1.6772344000000001
+v1,5,aggregate,phases.py,73,aggregate,2442,4.073822,7.761487600000001
+v1,5,aggregate,stats.py,12,update,10000000,1.8784280000000002,1.8784280000000002
+v1,5,aggregate,stats.py,6,__init__,411,6.220000000000001e-05,6.220000000000001e-05
+v1,5,aggregate,~,0,<method 'get' of 'dict' objects>,10000000,1.8091754000000002,1.8091754000000002
+v1,5,output,phases.py,111,output,1,0.0002201,0.0014691
+v1,5,output,stats.py,40,mean,411,4.85e-05,4.85e-05
+v1,5,output,stats.py,44,__repr__,411,0.00046780000000000004,0.0005676
+v1,5,output,~,0,<built-in method math.floor>,411,5.13e-05,5.13e-05
+v1,5,output,~,0,<built-in method builtins.print>,411,0.0006223,0.0006223
+v1,5,output,~,0,<built-in method builtins.sorted>,1,5.910000000000001e-05,5.910000000000001e-05
