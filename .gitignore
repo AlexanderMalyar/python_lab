@@ -5,3 +5,6 @@ venv/
 .vscode/
 measurements_1k.txt
 measurements_100k.txt
+measurements_10m.txt
+measurements_100m.txt
+lab1/data/
