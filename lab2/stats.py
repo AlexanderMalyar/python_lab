@@ -9,7 +9,8 @@ class StationStats:
         self._total = 0
         self._count = 0
 
-    def update(self, value: int) -> None:
+    def update(self, value: float) -> None:
+        value = round(value * 10)
         if value < self._min:
             self._min = value
         if value > self._max:
