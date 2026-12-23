@@ -1,0 +1,216 @@
+version,run,phase,source,line,func,ncalls,tottime,cumtime
+v1,1,main,_local.py,117,__init__,1,5.7000000000000005e-06,7.4e-06
+v1,1,main,<frozen codecs>,263,__init__,1,3.0000000000000004e-07,3.0000000000000004e-07
+v1,1,main,_abc.py,442,exists,1,1.8000000000000001e-06,6.63e-05
+v1,1,main,_local.py,237,_format_parsed_parts,1,1.4000000000000001e-06,2.0000000000000003e-06
+v1,1,main,_local.py,289,drive,1,6.200000000000001e-06,2.04e-05
+v1,1,main,<frozen codecs>,312,__init__,1,2.0000000000000003e-06,2.3e-06
+v1,1,main,<frozen codecs>,189,__init__,1,1.0000000000000002e-06,1.0000000000000002e-06
+v1,1,main,<frozen codecs>,322,decode,19900,0.0188672,0.0400432
+v1,1,main,_local.py,166,__fspath__,2,2.5e-06,3.46e-05
+v1,1,main,_local.py,498,__init__,1,3.9e-06,1.13e-05
+v1,1,main,_local.py,505,__new__,1,4.3e-06,5.1e-06
+v1,1,main,_local.py,257,_parse_path,1,7.8e-06,1.29e-05
+v1,1,main,_local.py,298,root,1,2.0000000000000002e-07,2.0000000000000002e-07
+v1,1,main,_local.py,307,_tail,1,2.0000000000000002e-07,2.0000000000000002e-07
+v1,1,main,_local.py,277,_raw_path,1,1.0000000000000002e-06,1.3e-06
+v1,1,main,_local.py,510,stat,1,1.6000000000000001e-06,6.450000000000001e-05
+v1,1,main,_local.py,227,__str__,2,9.3e-06,3.21e-05
+v1,1,main,main.py,18,main,1,11.772432400000001,19.299727700000002
+v1,1,main,main.py,7,input_check,1,7.2000000000000005e-06,9.03e-05
+v1,1,main,stats.py,12,update,10000000,1.8384564,1.8384564
+v1,1,main,stats.py,44,__repr__,411,0.00045610000000000003,0.0005521
+v1,1,main,stats.py,6,__init__,411,6.08e-05,6.08e-05
+v1,1,main,stats.py,40,mean,411,5e-05,5e-05
+v1,1,main,~,0,<built-in method __new__ of type object at 0x00007FFDA6BB48B0>,1,8.000000000000001e-07,8.000000000000001e-07
+v1,1,main,~,0,<built-in method _codecs.utf_8_decode>,19900,0.021176,0.021176
+v1,1,main,~,0,<built-in method math.floor>,411,4.6e-05,4.6e-05
+v1,1,main,~,0,<built-in method nt.stat>,1,2.9e-05,6.29e-05
+v1,1,main,~,0,<built-in method nt._path_splitroot_ex>,1,8.000000000000001e-07,8.000000000000001e-07
+v1,1,main,~,0,<built-in method nt.fspath>,1,4.0000000000000003e-07,4.0000000000000003e-07
+v1,1,main,~,0,<method '__exit__' of '_io._IOBase' objects>,1,4.69e-05,4.69e-05
+v1,1,main,~,0,<method 'reconfigure' of '_io.TextIOWrapper' objects>,1,1.3100000000000002e-05,1.41e-05
+v1,1,main,~,0,<built-in method _io.open>,1,6.780000000000001e-05,7.08e-05
+v1,1,main,~,0,<method 'get' of 'dict' objects>,10000000,1.8911731,1.8911731
+v1,1,main,~,0,<method 'append' of 'list' objects>,1,5.000000000000001e-07,5.000000000000001e-07
+v1,1,main,~,0,<method 'replace' of 'str' objects>,1,6.000000000000001e-07,6.000000000000001e-07
+v1,1,main,~,0,<method 'split' of 'str' objects>,10000001,2.1396371000000003,2.1396371000000003
+v1,1,main,~,0,<method 'join' of 'str' objects>,1,6.000000000000001e-07,6.000000000000001e-07
+v1,1,main,~,0,<method 'strip' of 'str' objects>,10000000,1.6164636000000001,1.6164636000000001
+v1,1,main,~,0,<built-in method builtins.isinstance>,2,8.000000000000001e-07,8.000000000000001e-07
+v1,1,main,~,0,<built-in method builtins.len>,3,7.000000000000001e-07,7.000000000000001e-07
+v1,1,main,~,0,<built-in method builtins.print>,411,0.0006278000000000001,0.0006278000000000001
+v1,1,main,~,0,<built-in method builtins.sorted>,1,5.9900000000000006e-05,5.9900000000000006e-05
+v1,1,main,~,0,<built-in method sys.intern>,4,2.9e-06,2.9e-06
+v1,2,main,<frozen codecs>,263,__init__,1,3.0000000000000004e-07,3.0000000000000004e-07
+v1,2,main,_abc.py,442,exists,1,2.7e-06,8.76e-05
+v1,2,main,_local.py,237,_format_parsed_parts,1,2.0000000000000003e-06,2.9e-06
+v1,2,main,_local.py,289,drive,1,8.200000000000001e-06,2.7400000000000002e-05
+v1,2,main,<frozen codecs>,312,__init__,1,2.7e-06,3e-06
+v1,2,main,<frozen codecs>,189,__init__,1,1.3e-06,1.3e-06
+v1,2,main,<frozen codecs>,322,decode,19900,0.019259500000000002,0.040772100000000006
+v1,2,main,_local.py,166,__fspath__,2,3.9e-06,4.71e-05
+v1,2,main,_local.py,498,__init__,1,5.2e-06,1.5700000000000002e-05
+v1,2,main,_local.py,505,__new__,1,5.8e-06,6.7e-06
+v1,2,main,_local.py,298,root,1,3.0000000000000004e-07,3.0000000000000004e-07
+v1,2,main,_local.py,307,_tail,1,6.000000000000001e-07,6.000000000000001e-07
+v1,2,main,_local.py,277,_raw_path,1,1.3e-06,1.7e-06
+v1,2,main,_local.py,510,stat,1,2.0000000000000003e-06,8.49e-05
+v1,2,main,_local.py,227,__str__,2,1.2e-05,4.32e-05
+v1,2,main,_local.py,257,_parse_path,1,1.1900000000000001e-05,1.7500000000000002e-05
+v1,2,main,_local.py,117,__init__,1,8.3e-06,1.0500000000000001e-05
+v1,2,main,main.py,18,main,1,11.779493700000002,19.292915400000002
+v1,2,main,main.py,7,input_check,1,1.0300000000000001e-05,0.00012090000000000001
+v1,2,main,stats.py,12,update,10000000,1.8743720000000001,1.8743720000000001
+v1,2,main,stats.py,44,__repr__,411,0.0005006,0.0006066
+v1,2,main,stats.py,6,__init__,411,8.840000000000001e-05,8.840000000000001e-05
+v1,2,main,stats.py,40,mean,411,5.3700000000000004e-05,5.3700000000000004e-05
+v1,2,main,~,0,<built-in method __new__ of type object at 0x00007FFDA6BB48B0>,1,9.000000000000001e-07,9.000000000000001e-07
+v1,2,main,~,0,<built-in method _codecs.utf_8_decode>,19900,0.0215126,0.0215126
+v1,2,main,~,0,<built-in method math.floor>,411,5.2300000000000004e-05,5.2300000000000004e-05
+v1,2,main,~,0,<built-in method nt.stat>,1,3.68e-05,8.290000000000001e-05
+v1,2,main,~,0,<built-in method nt._path_splitroot_ex>,1,1.3e-06,1.3e-06
+v1,2,main,~,0,<built-in method nt.fspath>,1,5.000000000000001e-07,5.000000000000001e-07
+v1,2,main,~,0,<method '__exit__' of '_io._IOBase' objects>,1,5.5400000000000005e-05,5.5400000000000005e-05
+v1,2,main,~,0,<method 'reconfigure' of '_io.TextIOWrapper' objects>,1,1.7800000000000002e-05,1.91e-05
+v1,2,main,~,0,<built-in method _io.open>,1,0.00010130000000000001,0.00010530000000000001
+v1,2,main,~,0,<method 'get' of 'dict' objects>,10000000,1.8712247000000002,1.8712247000000002
+v1,2,main,~,0,<method 'append' of 'list' objects>,1,7.000000000000001e-07,7.000000000000001e-07
+v1,2,main,~,0,<method 'replace' of 'str' objects>,1,9.000000000000001e-07,9.000000000000001e-07
+v1,2,main,~,0,<method 'split' of 'str' objects>,10000001,2.1180951,2.1180951
+v1,2,main,~,0,<method 'join' of 'str' objects>,1,9.000000000000001e-07,9.000000000000001e-07
+v1,2,main,~,0,<method 'strip' of 'str' objects>,10000000,1.6071998,1.6071998
+v1,2,main,~,0,<built-in method builtins.isinstance>,2,1.0000000000000002e-06,1.0000000000000002e-06
+v1,2,main,~,0,<built-in method builtins.len>,3,1.0000000000000002e-06,1.0000000000000002e-06
+v1,2,main,~,0,<built-in method builtins.print>,411,0.000696,0.000696
+v1,2,main,~,0,<built-in method builtins.sorted>,1,6.74e-05,6.74e-05
+v1,2,main,~,0,<built-in method sys.intern>,4,2.3e-06,2.3e-06
+v1,3,main,<frozen codecs>,263,__init__,1,2.0000000000000002e-07,2.0000000000000002e-07
+v1,3,main,_abc.py,442,exists,1,1.9e-06,6.15e-05
+v1,3,main,_local.py,237,_format_parsed_parts,1,1.3e-06,1.9e-06
+v1,3,main,_local.py,289,drive,1,6.200000000000001e-06,1.9e-05
+v1,3,main,<frozen codecs>,312,__init__,1,2.6e-06,2.8000000000000003e-06
+v1,3,main,<frozen codecs>,189,__init__,1,1.0000000000000002e-06,1.0000000000000002e-06
+v1,3,main,<frozen codecs>,322,decode,19900,0.018994800000000003,0.041582400000000005
+v1,3,main,_local.py,166,__fspath__,2,2.7e-06,3.29e-05
+v1,3,main,_local.py,498,__init__,1,4.2000000000000004e-06,1.13e-05
+v1,3,main,_local.py,505,__new__,1,4.2000000000000004e-06,5e-06
+v1,3,main,_local.py,117,__init__,1,5.500000000000001e-06,7.100000000000001e-06
+v1,3,main,_local.py,298,root,1,2.0000000000000002e-07,2.0000000000000002e-07
+v1,3,main,_local.py,307,_tail,1,2.0000000000000002e-07,2.0000000000000002e-07
+v1,3,main,_local.py,277,_raw_path,1,1.0000000000000002e-06,1.3e-06
+v1,3,main,_local.py,510,stat,1,1.3e-06,5.9600000000000005e-05
+v1,3,main,_local.py,227,__str__,2,8.900000000000001e-06,3.0200000000000002e-05
+v1,3,main,_local.py,257,_parse_path,1,7.4e-06,1.15e-05
+v1,3,main,main.py,18,main,1,12.096805600000001,19.835831000000002
+v1,3,main,main.py,7,input_check,1,7.5e-06,8.570000000000001e-05
+v1,3,main,stats.py,12,update,10000000,1.9206715,1.9206715
+v1,3,main,stats.py,44,__repr__,411,0.00047670000000000004,0.0005828000000000001
+v1,3,main,stats.py,6,__init__,411,5.9000000000000004e-05,5.9000000000000004e-05
+v1,3,main,stats.py,40,mean,411,5.84e-05,5.84e-05
+v1,3,main,~,0,<built-in method __new__ of type object at 0x00007FFDA6BB48B0>,1,8.000000000000001e-07,8.000000000000001e-07
+v1,3,main,~,0,<built-in method _codecs.utf_8_decode>,19900,0.022587600000000003,0.022587600000000003
+v1,3,main,~,0,<built-in method math.floor>,411,4.77e-05,4.77e-05
+v1,3,main,~,0,<built-in method nt.stat>,1,2.6200000000000003e-05,5.83e-05
+v1,3,main,~,0,<built-in method nt._path_splitroot_ex>,1,8.000000000000001e-07,8.000000000000001e-07
+v1,3,main,~,0,<built-in method nt.fspath>,1,4.0000000000000003e-07,4.0000000000000003e-07
+v1,3,main,~,0,<method '__exit__' of '_io._IOBase' objects>,1,5.380000000000001e-05,5.380000000000001e-05
+v1,3,main,~,0,<method 'reconfigure' of '_io.TextIOWrapper' objects>,1,1.32e-05,1.4200000000000001e-05
+v1,3,main,~,0,<built-in method _io.open>,1,6.280000000000001e-05,6.64e-05
+v1,3,main,~,0,<method 'get' of 'dict' objects>,10000000,1.9235145,1.9235145
+v1,3,main,~,0,<method 'append' of 'list' objects>,1,5.000000000000001e-07,5.000000000000001e-07
+v1,3,main,~,0,<method 'replace' of 'str' objects>,1,6.000000000000001e-07,6.000000000000001e-07
+v1,3,main,~,0,<method 'split' of 'str' objects>,10000001,2.1869515,2.1869515
+v1,3,main,~,0,<method 'join' of 'str' objects>,1,6.000000000000001e-07,6.000000000000001e-07
+v1,3,main,~,0,<method 'strip' of 'str' objects>,10000000,1.6647494,1.6647494
+v1,3,main,~,0,<built-in method builtins.isinstance>,2,7.000000000000001e-07,7.000000000000001e-07
+v1,3,main,~,0,<built-in method builtins.len>,3,7.000000000000001e-07,7.000000000000001e-07
+v1,3,main,~,0,<built-in method builtins.print>,411,0.0006370000000000001,0.0006370000000000001
+v1,3,main,~,0,<built-in method builtins.sorted>,1,5.8e-05,5.8e-05
+v1,3,main,~,0,<built-in method sys.intern>,4,1.9e-06,1.9e-06
+v1,4,main,<frozen codecs>,263,__init__,1,5.000000000000001e-07,5.000000000000001e-07
+v1,4,main,_abc.py,442,exists,1,3.5000000000000004e-06,0.00011080000000000001
+v1,4,main,_local.py,237,_format_parsed_parts,1,2.8000000000000003e-06,3.8e-06
+v1,4,main,_local.py,289,drive,1,1.0500000000000001e-05,3.32e-05
+v1,4,main,<frozen codecs>,312,__init__,1,3.1000000000000004e-06,3.6000000000000003e-06
+v1,4,main,<frozen codecs>,189,__init__,1,1.8000000000000001e-06,1.8000000000000001e-06
+v1,4,main,<frozen codecs>,322,decode,19900,0.0198762,0.042621900000000004
+v1,4,main,_local.py,166,__fspath__,2,4.7e-06,5.81e-05
+v1,4,main,_local.py,498,__init__,1,6.4000000000000006e-06,1.93e-05
+v1,4,main,_local.py,505,__new__,1,7.6e-06,9.3e-06
+v1,4,main,_local.py,117,__init__,1,9.9e-06,1.29e-05
+v1,4,main,_local.py,257,_parse_path,1,1.3500000000000001e-05,2.0600000000000003e-05
+v1,4,main,_local.py,298,root,1,4.0000000000000003e-07,4.0000000000000003e-07
+v1,4,main,_local.py,307,_tail,1,3.0000000000000004e-07,3.0000000000000004e-07
+v1,4,main,_local.py,277,_raw_path,1,1.6000000000000001e-06,2.1000000000000002e-06
+v1,4,main,_local.py,510,stat,1,2.4000000000000003e-06,0.0001073
+v1,4,main,_local.py,227,__str__,2,1.5700000000000002e-05,5.3400000000000004e-05
+v1,4,main,main.py,7,input_check,1,1.32e-05,0.0001533
+v1,4,main,main.py,18,main,1,12.266175500000001,20.1314908
+v1,4,main,stats.py,12,update,10000000,1.9513140000000002,1.9513140000000002
+v1,4,main,stats.py,44,__repr__,411,0.00047510000000000006,0.0005856
+v1,4,main,stats.py,6,__init__,411,0.00010580000000000001,0.00010580000000000001
+v1,4,main,stats.py,40,mean,411,6.280000000000001e-05,6.280000000000001e-05
+v1,4,main,~,0,<built-in method __new__ of type object at 0x00007FFDA6BB48B0>,1,1.7e-06,1.7e-06
+v1,4,main,~,0,<built-in method _codecs.utf_8_decode>,19900,0.0227457,0.0227457
+v1,4,main,~,0,<built-in method math.floor>,411,4.77e-05,4.77e-05
+v1,4,main,~,0,<built-in method nt.stat>,1,4.8e-05,0.0001049
+v1,4,main,~,0,<built-in method nt._path_splitroot_ex>,1,1.5e-06,1.5e-06
+v1,4,main,~,0,<built-in method nt.fspath>,1,6.000000000000001e-07,6.000000000000001e-07
+v1,4,main,~,0,<method '__exit__' of '_io._IOBase' objects>,1,5.2900000000000005e-05,5.2900000000000005e-05
+v1,4,main,~,0,<method 'reconfigure' of '_io.TextIOWrapper' objects>,1,2.26e-05,2.44e-05
+v1,4,main,~,0,<built-in method _io.open>,1,0.0001145,0.00011930000000000001
+v1,4,main,~,0,<method 'get' of 'dict' objects>,10000000,1.9735316,1.9735316
+v1,4,main,~,0,<method 'append' of 'list' objects>,1,9.000000000000001e-07,9.000000000000001e-07
+v1,4,main,~,0,<method 'replace' of 'str' objects>,1,1.2000000000000002e-06,1.2000000000000002e-06
+v1,4,main,~,0,<method 'split' of 'str' objects>,10000001,2.2136466,2.2136466
+v1,4,main,~,0,<method 'join' of 'str' objects>,1,1.0000000000000002e-06,1.0000000000000002e-06
+v1,4,main,~,0,<method 'strip' of 'str' objects>,10000000,1.6823154,1.6823154
+v1,4,main,~,0,<built-in method builtins.isinstance>,2,1.5e-06,1.5e-06
+v1,4,main,~,0,<built-in method builtins.len>,3,1.2000000000000002e-06,1.2000000000000002e-06
+v1,4,main,~,0,<built-in method builtins.print>,411,0.0007878000000000001,0.0007878000000000001
+v1,4,main,~,0,<built-in method builtins.sorted>,1,5.81e-05,5.81e-05
+v1,4,main,~,0,<built-in method sys.intern>,4,3e-06,3e-06
+v1,5,main,_local.py,117,__init__,1,7.3e-06,9e-06
+v1,5,main,<frozen codecs>,263,__init__,1,3.0000000000000004e-07,3.0000000000000004e-07
+v1,5,main,_abc.py,442,exists,1,2.5e-06,7.7e-05
+v1,5,main,_local.py,237,_format_parsed_parts,1,1.7e-06,2.7e-06
+v1,5,main,_local.py,289,drive,1,7.100000000000001e-06,2.3800000000000003e-05
+v1,5,main,<frozen codecs>,312,__init__,1,2.3e-06,2.6e-06
+v1,5,main,<frozen codecs>,189,__init__,1,1.0000000000000002e-06,1.0000000000000002e-06
+v1,5,main,<frozen codecs>,322,decode,19900,0.022528100000000002,0.047459100000000004
+v1,5,main,_local.py,166,__fspath__,2,3.2000000000000003e-06,4.19e-05
+v1,5,main,_local.py,498,__init__,1,4.3e-06,1.3300000000000001e-05
+v1,5,main,_local.py,505,__new__,1,5.2e-06,6.7e-06
+v1,5,main,_local.py,257,_parse_path,1,9.600000000000001e-06,1.5100000000000001e-05
+v1,5,main,_local.py,298,root,1,3.0000000000000004e-07,3.0000000000000004e-07
+v1,5,main,_local.py,307,_tail,1,2.0000000000000002e-07,2.0000000000000002e-07
+v1,5,main,_local.py,277,_raw_path,1,1.3e-06,1.6000000000000001e-06
+v1,5,main,_local.py,510,stat,1,1.6000000000000001e-06,7.450000000000001e-05
+v1,5,main,_local.py,227,__str__,2,1.1700000000000001e-05,3.8700000000000006e-05
+v1,5,main,main.py,7,input_check,1,9.9e-06,0.00010740000000000001
+v1,5,main,main.py,18,main,1,12.5928325,20.6465679
+v1,5,main,stats.py,12,update,10000000,2.0051529,2.0051529
+v1,5,main,stats.py,44,__repr__,411,0.0015186000000000002,0.0017759000000000002
+v1,5,main,stats.py,6,__init__,411,8.44e-05,8.44e-05
+v1,5,main,stats.py,40,mean,411,0.0001314,0.0001314
+v1,5,main,~,0,<built-in method __new__ of type object at 0x00007FFDA6BB48B0>,1,1.5e-06,1.5e-06
+v1,5,main,~,0,<built-in method _codecs.utf_8_decode>,19900,0.024931000000000002,0.024931000000000002
+v1,5,main,~,0,<built-in method math.floor>,411,0.0001259,0.0001259
+v1,5,main,~,0,<built-in method nt.stat>,1,3.19e-05,7.290000000000001e-05
+v1,5,main,~,0,<built-in method nt._path_splitroot_ex>,1,1.1e-06,1.1e-06
+v1,5,main,~,0,<built-in method nt.fspath>,1,4.0000000000000003e-07,4.0000000000000003e-07
+v1,5,main,~,0,<method '__exit__' of '_io._IOBase' objects>,1,0.0001123,0.0001123
+v1,5,main,~,0,<method 'reconfigure' of '_io.TextIOWrapper' objects>,1,1.5e-05,1.6000000000000003e-05
+v1,5,main,~,0,<built-in method _io.open>,1,7.91e-05,8.26e-05
+v1,5,main,~,0,<method 'get' of 'dict' objects>,10000000,2.0076696000000003,2.0076696000000003
+v1,5,main,~,0,<method 'append' of 'list' objects>,1,5.000000000000001e-07,5.000000000000001e-07
+v1,5,main,~,0,<method 'replace' of 'str' objects>,1,8.000000000000001e-07,8.000000000000001e-07
+v1,5,main,~,0,<method 'split' of 'str' objects>,10000001,2.2712256,2.2712256
+v1,5,main,~,0,<method 'join' of 'str' objects>,1,1.0000000000000002e-06,1.0000000000000002e-06
+v1,5,main,~,0,<method 'strip' of 'str' objects>,10000000,1.7178769,1.7178769
+v1,5,main,~,0,<built-in method builtins.isinstance>,2,8.000000000000001e-07,8.000000000000001e-07
+v1,5,main,~,0,<built-in method builtins.len>,3,8.000000000000001e-07,8.000000000000001e-07
+v1,5,main,~,0,<built-in method builtins.print>,411,0.00201,0.00201
+v1,5,main,~,0,<built-in method builtins.sorted>,1,0.00016370000000000002,0.00016370000000000002
+v1,5,main,~,0,<built-in method sys.intern>,4,2.6e-06,2.6e-06

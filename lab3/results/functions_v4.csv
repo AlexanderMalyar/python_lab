@@ -1,0 +1,826 @@
+version,run,phase,source,line,func,ncalls,tottime,cumtime
+v4,1,read,phases.py,46,read_batch,209,0.0007163,0.0930712
+v4,1,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0022117,0.0022117
+v4,1,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0900167,0.0900167
+v4,1,read,~,0,<built-in method builtins.min>,208,0.0001265,0.0001265
+v4,1,parse,phases.py,57,parse,208,0.9387643000000001,1.7525507
+v4,1,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00038940000000000003,0.00038940000000000003
+v4,1,parse,~,0,<method 'split' of 'bytes' objects>,833302,0.29214840000000003,0.29214840000000003
+v4,1,parse,~,0,<method 'get' of 'dict' objects>,833302,0.3063521,0.3063521
+v4,1,parse,~,0,<method 'append' of 'list' objects>,833302,0.21489650000000002,0.21489650000000002
+v4,1,aggregate,phases.py,73,aggregate,208,0.5524022000000001,1.128085
+v4,1,aggregate,stats.py,12,update,833302,0.30221750000000003,0.30221750000000003
+v4,1,aggregate,stats.py,6,__init__,411,9.400000000000001e-05,9.400000000000001e-05
+v4,1,aggregate,~,0,<method 'get' of 'dict' objects>,833302,0.27337130000000004,0.27337130000000004
+v4,1,read,phases.py,46,read_batch,209,0.0007790000000000001,0.11484660000000001
+v4,1,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0024234,0.0024234
+v4,1,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.11151370000000001,0.11151370000000001
+v4,1,read,~,0,<built-in method builtins.min>,208,0.0001305,0.0001305
+v4,1,parse,phases.py,57,parse,208,0.9482154,1.8147034000000002
+v4,1,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.000409,0.000409
+v4,1,parse,~,0,<method 'split' of 'bytes' objects>,833376,0.296771,0.296771
+v4,1,parse,~,0,<method 'get' of 'dict' objects>,833376,0.334557,0.334557
+v4,1,parse,~,0,<method 'append' of 'list' objects>,833376,0.23475100000000002,0.23475100000000002
+v4,1,aggregate,phases.py,73,aggregate,208,0.5743581,1.1916332
+v4,1,aggregate,stats.py,12,update,833376,0.3322427,0.3322427
+v4,1,aggregate,stats.py,6,__init__,411,0.00011970000000000001,0.00011970000000000001
+v4,1,aggregate,~,0,<method 'get' of 'dict' objects>,833376,0.2849127,0.2849127
+v4,1,read,phases.py,46,read_batch,209,0.0006649000000000001,0.1069554
+v4,1,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0020693,0.0020693
+v4,1,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.104104,0.104104
+v4,1,read,~,0,<built-in method builtins.min>,208,0.0001172,0.0001172
+v4,1,parse,phases.py,57,parse,208,0.8960068000000001,1.7205239
+v4,1,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003905,0.0003905
+v4,1,parse,~,0,<method 'split' of 'bytes' objects>,833273,0.31030260000000004,0.31030260000000004
+v4,1,parse,~,0,<method 'get' of 'dict' objects>,833273,0.28164100000000003,0.28164100000000003
+v4,1,parse,~,0,<method 'append' of 'list' objects>,833273,0.23218300000000003,0.23218300000000003
+v4,1,aggregate,phases.py,73,aggregate,208,0.5711946,1.0919219
+v4,1,aggregate,stats.py,12,update,833273,0.26678260000000004,0.26678260000000004
+v4,1,aggregate,stats.py,6,__init__,411,9.250000000000001e-05,9.250000000000001e-05
+v4,1,aggregate,~,0,<method 'get' of 'dict' objects>,833273,0.25385220000000003,0.25385220000000003
+v4,1,read,phases.py,46,read_batch,209,0.0006768000000000001,0.0746041
+v4,1,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0020611,0.0020611
+v4,1,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.07174810000000001,0.07174810000000001
+v4,1,read,~,0,<built-in method builtins.min>,208,0.00011810000000000001,0.00011810000000000001
+v4,1,parse,phases.py,57,parse,208,0.925062,1.750437
+v4,1,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003976,0.0003976
+v4,1,parse,~,0,<method 'split' of 'bytes' objects>,833292,0.3161446,0.3161446
+v4,1,parse,~,0,<method 'get' of 'dict' objects>,833292,0.30338010000000004,0.30338010000000004
+v4,1,parse,~,0,<method 'append' of 'list' objects>,833292,0.20545270000000002,0.20545270000000002
+v4,1,aggregate,phases.py,73,aggregate,208,0.5671497000000001,1.1338686
+v4,1,aggregate,stats.py,12,update,833292,0.28857150000000004,0.28857150000000004
+v4,1,aggregate,stats.py,6,__init__,411,9.850000000000001e-05,9.850000000000001e-05
+v4,1,aggregate,~,0,<method 'get' of 'dict' objects>,833292,0.27804890000000004,0.27804890000000004
+v4,1,aggregate,stats.py,20,merge,4521,0.0013947,0.0013947
+v4,1,aggregate,phases.py,103,merge,12,0.0020312,0.0034348
+v4,1,aggregate,~,0,<method 'items' of 'dict' objects>,12,8.900000000000001e-06,8.900000000000001e-06
+v4,1,output,phases.py,111,output,1,0.00048780000000000004,0.0022324000000000003
+v4,1,output,stats.py,44,__repr__,411,0.0006312000000000001,0.0006312000000000001
+v4,1,output,~,0,<method 'decode' of 'bytes' objects>,411,8e-05,8e-05
+v4,1,output,~,0,<method 'items' of 'dict' objects>,1,1.1e-06,1.1e-06
+v4,1,output,~,0,<built-in method builtins.print>,411,0.0009522,0.0009522
+v4,1,output,~,0,<built-in method builtins.sorted>,1,8.010000000000001e-05,8.010000000000001e-05
+v4,1,read,phases.py,46,read_batch,209,0.000674,0.1088369
+v4,1,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0019226000000000002,0.0019226000000000002
+v4,1,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.1061194,0.1061194
+v4,1,read,~,0,<built-in method builtins.min>,208,0.00012090000000000001,0.00012090000000000001
+v4,1,parse,phases.py,57,parse,208,0.8958593,1.6819853
+v4,1,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003713,0.0003713
+v4,1,parse,~,0,<method 'split' of 'bytes' objects>,833344,0.28040360000000003,0.28040360000000003
+v4,1,parse,~,0,<method 'get' of 'dict' objects>,833344,0.29506570000000004,0.29506570000000004
+v4,1,parse,~,0,<method 'append' of 'list' objects>,833344,0.2102854,0.2102854
+v4,1,aggregate,phases.py,73,aggregate,208,0.5633745,1.1092816
+v4,1,aggregate,stats.py,12,update,833344,0.28252170000000004,0.28252170000000004
+v4,1,aggregate,stats.py,6,__init__,411,9.22e-05,9.22e-05
+v4,1,aggregate,~,0,<method 'get' of 'dict' objects>,833344,0.2632932,0.2632932
+v4,1,read,phases.py,46,read_batch,209,0.0007399,0.1408075
+v4,1,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0020706,0.0020706
+v4,1,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.1378743,0.1378743
+v4,1,read,~,0,<built-in method builtins.min>,208,0.0001227,0.0001227
+v4,1,parse,phases.py,57,parse,208,0.9262781000000001,1.7176736000000001
+v4,1,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00038790000000000005,0.00038790000000000005
+v4,1,parse,~,0,<method 'split' of 'bytes' objects>,833328,0.28180940000000004,0.28180940000000004
+v4,1,parse,~,0,<method 'get' of 'dict' objects>,833328,0.30489910000000003,0.30489910000000003
+v4,1,parse,~,0,<method 'append' of 'list' objects>,833328,0.2042991,0.2042991
+v4,1,aggregate,phases.py,73,aggregate,208,0.550945,1.1136491000000002
+v4,1,aggregate,stats.py,12,update,833328,0.2877505,0.2877505
+v4,1,aggregate,stats.py,6,__init__,411,8.960000000000001e-05,8.960000000000001e-05
+v4,1,aggregate,~,0,<method 'get' of 'dict' objects>,833328,0.274864,0.274864
+v4,1,read,phases.py,46,read_batch,209,0.0006634000000000001,0.09701430000000001
+v4,1,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0019943,0.0019943
+v4,1,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.09424360000000001,0.09424360000000001
+v4,1,read,~,0,<built-in method builtins.min>,208,0.00011300000000000001,0.00011300000000000001
+v4,1,parse,phases.py,57,parse,208,0.8945002000000001,1.7056586
+v4,1,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003817,0.0003817
+v4,1,parse,~,0,<method 'split' of 'bytes' objects>,833346,0.2981654,0.2981654
+v4,1,parse,~,0,<method 'get' of 'dict' objects>,833346,0.29345190000000004,0.29345190000000004
+v4,1,parse,~,0,<method 'append' of 'list' objects>,833346,0.2191594,0.2191594
+v4,1,aggregate,phases.py,73,aggregate,208,0.5891021000000001,1.1424204
+v4,1,aggregate,stats.py,12,update,833346,0.2698125,0.2698125
+v4,1,aggregate,stats.py,6,__init__,411,8.82e-05,8.82e-05
+v4,1,aggregate,~,0,<method 'get' of 'dict' objects>,833346,0.2834176,0.2834176
+v4,1,read,phases.py,46,read_batch,209,0.0007402,0.09291500000000001
+v4,1,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0021228,0.0021228
+v4,1,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.08992990000000001,0.08992990000000001
+v4,1,read,~,0,<built-in method builtins.min>,208,0.0001221,0.0001221
+v4,1,parse,phases.py,57,parse,208,0.9452985,1.7988997000000002
+v4,1,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0004798,0.0004798
+v4,1,parse,~,0,<method 'split' of 'bytes' objects>,833359,0.3127808,0.3127808
+v4,1,parse,~,0,<method 'get' of 'dict' objects>,833359,0.3119341,0.3119341
+v4,1,parse,~,0,<method 'append' of 'list' objects>,833359,0.2284065,0.2284065
+v4,1,aggregate,phases.py,73,aggregate,208,0.5687263,1.131528
+v4,1,aggregate,stats.py,12,update,833359,0.2957419,0.2957419
+v4,1,aggregate,stats.py,6,__init__,411,0.00011630000000000001,0.00011630000000000001
+v4,1,aggregate,~,0,<method 'get' of 'dict' objects>,833359,0.2669435,0.2669435
+v4,1,read,phases.py,46,read_batch,209,0.0007231000000000001,0.0854569
+v4,1,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0023227,0.0023227
+v4,1,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0822852,0.0822852
+v4,1,read,~,0,<built-in method builtins.min>,208,0.0001259,0.0001259
+v4,1,parse,phases.py,57,parse,208,0.9127957000000001,1.7354509
+v4,1,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00036050000000000003,0.00036050000000000003
+v4,1,parse,~,0,<method 'split' of 'bytes' objects>,833294,0.3064269,0.3064269
+v4,1,parse,~,0,<method 'get' of 'dict' objects>,833294,0.2962572,0.2962572
+v4,1,parse,~,0,<method 'append' of 'list' objects>,833294,0.21961060000000002,0.21961060000000002
+v4,1,aggregate,phases.py,73,aggregate,208,0.6077862,1.1801766
+v4,1,aggregate,stats.py,12,update,833294,0.29211370000000003,0.29211370000000003
+v4,1,aggregate,stats.py,6,__init__,411,0.00010010000000000001,0.00010010000000000001
+v4,1,aggregate,~,0,<method 'get' of 'dict' objects>,833294,0.2801766,0.2801766
+v4,1,read,phases.py,46,read_batch,209,0.0007317000000000001,0.0783788
+v4,1,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0022184,0.0022184
+v4,1,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0753065,0.0753065
+v4,1,read,~,0,<built-in method builtins.min>,208,0.00012220000000000002,0.00012220000000000002
+v4,1,parse,phases.py,57,parse,208,0.9306398,1.7429569
+v4,1,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0011872,0.0011872
+v4,1,parse,~,0,<method 'split' of 'bytes' objects>,833319,0.2962907,0.2962907
+v4,1,parse,~,0,<method 'get' of 'dict' objects>,833319,0.29733370000000003,0.29733370000000003
+v4,1,parse,~,0,<method 'append' of 'list' objects>,833319,0.21750550000000002,0.21750550000000002
+v4,1,aggregate,phases.py,73,aggregate,208,0.5833984,1.1502788000000002
+v4,1,aggregate,stats.py,12,update,833319,0.30029500000000003,0.30029500000000003
+v4,1,aggregate,stats.py,6,__init__,411,0.0002682,0.0002682
+v4,1,aggregate,~,0,<method 'get' of 'dict' objects>,833319,0.26631720000000003,0.26631720000000003
+v4,1,read,phases.py,46,read_batch,209,0.0007119,0.09544920000000001
+v4,1,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0025089,0.0025089
+v4,1,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0921091,0.0921091
+v4,1,read,~,0,<built-in method builtins.min>,208,0.00011930000000000001,0.00011930000000000001
+v4,1,parse,phases.py,57,parse,208,0.9654485,1.7831663000000002
+v4,1,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003755,0.0003755
+v4,1,parse,~,0,<method 'split' of 'bytes' objects>,833390,0.2938932,0.2938932
+v4,1,parse,~,0,<method 'get' of 'dict' objects>,833390,0.297229,0.297229
+v4,1,parse,~,0,<method 'append' of 'list' objects>,833390,0.2262201,0.2262201
+v4,1,aggregate,phases.py,73,aggregate,208,0.5551568,1.1134022000000001
+v4,1,aggregate,stats.py,12,update,833390,0.27048160000000004,0.27048160000000004
+v4,1,aggregate,stats.py,6,__init__,411,9.38e-05,9.38e-05
+v4,1,aggregate,~,0,<method 'get' of 'dict' objects>,833390,0.28767000000000004,0.28767000000000004
+v4,1,read,phases.py,46,read_batch,209,0.0006981,0.08900860000000001
+v4,1,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0020259,0.0020259
+v4,1,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.08616860000000001,0.08616860000000001
+v4,1,read,~,0,<built-in method builtins.min>,208,0.000116,0.000116
+v4,1,parse,phases.py,57,parse,208,0.9385678000000001,1.7672451
+v4,1,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00045390000000000003,0.00045390000000000003
+v4,1,parse,~,0,<method 'split' of 'bytes' objects>,833377,0.3029414,0.3029414
+v4,1,parse,~,0,<method 'get' of 'dict' objects>,833377,0.31710160000000004,0.31710160000000004
+v4,1,parse,~,0,<method 'append' of 'list' objects>,833377,0.20818040000000002,0.20818040000000002
+v4,1,aggregate,phases.py,73,aggregate,208,0.5737911,1.1393861
+v4,1,aggregate,stats.py,12,update,833377,0.28936120000000004,0.28936120000000004
+v4,1,aggregate,stats.py,6,__init__,411,9.16e-05,9.16e-05
+v4,1,aggregate,~,0,<method 'get' of 'dict' objects>,833377,0.2761422,0.2761422
+v4,2,read,phases.py,46,read_batch,209,0.0006719,0.0706633
+v4,2,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.00184,0.00184
+v4,2,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.068009,0.068009
+v4,2,read,~,0,<built-in method builtins.min>,208,0.00014240000000000002,0.00014240000000000002
+v4,2,parse,phases.py,57,parse,208,0.8638054000000001,1.6663718
+v4,2,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00041240000000000005,0.00041240000000000005
+v4,2,parse,~,0,<method 'split' of 'bytes' objects>,833273,0.30730480000000004,0.30730480000000004
+v4,2,parse,~,0,<method 'get' of 'dict' objects>,833273,0.2824832,0.2824832
+v4,2,parse,~,0,<method 'append' of 'list' objects>,833273,0.21236600000000003,0.21236600000000003
+v4,2,aggregate,phases.py,73,aggregate,208,0.5328595,1.0872761
+v4,2,aggregate,stats.py,12,update,833273,0.2812618,0.2812618
+v4,2,aggregate,stats.py,6,__init__,411,9.33e-05,9.33e-05
+v4,2,aggregate,~,0,<method 'get' of 'dict' objects>,833273,0.2730615,0.2730615
+v4,2,read,phases.py,46,read_batch,209,0.0007361000000000001,0.08721150000000001
+v4,2,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0021764,0.0021764
+v4,2,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.08417960000000001,0.08417960000000001
+v4,2,read,~,0,<built-in method builtins.min>,208,0.0001194,0.0001194
+v4,2,parse,phases.py,57,parse,208,0.8822753000000001,1.6962548000000002
+v4,2,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003703,0.0003703
+v4,2,parse,~,0,<method 'split' of 'bytes' objects>,833346,0.29107550000000004,0.29107550000000004
+v4,2,parse,~,0,<method 'get' of 'dict' objects>,833346,0.30075840000000004,0.30075840000000004
+v4,2,parse,~,0,<method 'append' of 'list' objects>,833346,0.2217753,0.2217753
+v4,2,aggregate,phases.py,73,aggregate,208,0.5499279,1.093981
+v4,2,aggregate,stats.py,12,update,833346,0.2669734,0.2669734
+v4,2,aggregate,stats.py,6,__init__,411,8.92e-05,8.92e-05
+v4,2,aggregate,~,0,<method 'get' of 'dict' objects>,833346,0.27699050000000003,0.27699050000000003
+v4,2,read,phases.py,46,read_batch,209,0.0007884000000000001,0.0974107
+v4,2,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0022695000000000002,0.0022695000000000002
+v4,2,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.09423240000000001,0.09423240000000001
+v4,2,read,~,0,<built-in method builtins.min>,208,0.00012040000000000001,0.00012040000000000001
+v4,2,parse,phases.py,57,parse,208,0.9247297000000001,1.7393675000000002
+v4,2,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003636,0.0003636
+v4,2,parse,~,0,<method 'split' of 'bytes' objects>,833294,0.2906115,0.2906115
+v4,2,parse,~,0,<method 'get' of 'dict' objects>,833294,0.3122535,0.3122535
+v4,2,parse,~,0,<method 'append' of 'list' objects>,833294,0.21140920000000002,0.21140920000000002
+v4,2,aggregate,phases.py,73,aggregate,208,0.5578331000000001,1.1204325000000002
+v4,2,aggregate,stats.py,12,update,833294,0.2822247,0.2822247
+v4,2,aggregate,stats.py,6,__init__,411,9.5e-05,9.5e-05
+v4,2,aggregate,~,0,<method 'get' of 'dict' objects>,833294,0.2802797,0.2802797
+v4,2,read,phases.py,46,read_batch,209,0.0021442,0.07611770000000001
+v4,2,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0018551000000000002,0.0018551000000000002
+v4,2,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.07200430000000001,0.07200430000000001
+v4,2,read,~,0,<built-in method builtins.min>,208,0.00011410000000000001,0.00011410000000000001
+v4,2,parse,phases.py,57,parse,208,0.8782025000000001,1.689689
+v4,2,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0005383,0.0005383
+v4,2,parse,~,0,<method 'split' of 'bytes' objects>,833302,0.29348240000000003,0.29348240000000003
+v4,2,parse,~,0,<method 'get' of 'dict' objects>,833302,0.2832314,0.2832314
+v4,2,parse,~,0,<method 'append' of 'list' objects>,833302,0.2342344,0.2342344
+v4,2,aggregate,phases.py,73,aggregate,208,0.5498275,1.0764565000000001
+v4,2,aggregate,stats.py,12,update,833302,0.26872100000000004,0.26872100000000004
+v4,2,aggregate,stats.py,6,__init__,411,0.0001231,0.0001231
+v4,2,aggregate,~,0,<method 'get' of 'dict' objects>,833302,0.25778490000000004,0.25778490000000004
+v4,2,read,phases.py,46,read_batch,209,0.0006132,0.0868111
+v4,2,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.001809,0.001809
+v4,2,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0842798,0.0842798
+v4,2,read,~,0,<built-in method builtins.min>,208,0.00010910000000000001,0.00010910000000000001
+v4,2,parse,phases.py,57,parse,208,0.8589783000000001,1.6786367000000002
+v4,2,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003936,0.0003936
+v4,2,parse,~,0,<method 'split' of 'bytes' objects>,833390,0.3036304,0.3036304
+v4,2,parse,~,0,<method 'get' of 'dict' objects>,833390,0.2875499,0.2875499
+v4,2,parse,~,0,<method 'append' of 'list' objects>,833390,0.22808450000000002,0.22808450000000002
+v4,2,aggregate,phases.py,73,aggregate,208,0.5227214,1.0520083
+v4,2,aggregate,stats.py,12,update,833390,0.2797266,0.2797266
+v4,2,aggregate,stats.py,6,__init__,411,9.190000000000001e-05,9.190000000000001e-05
+v4,2,aggregate,~,0,<method 'get' of 'dict' objects>,833390,0.2494684,0.2494684
+v4,2,read,phases.py,46,read_batch,209,0.0008013,0.09378210000000001
+v4,2,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.002457,0.002457
+v4,2,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0904045,0.0904045
+v4,2,read,~,0,<built-in method builtins.min>,208,0.00011930000000000001,0.00011930000000000001
+v4,2,parse,phases.py,57,parse,208,0.8725882,1.7039648
+v4,2,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.000364,0.000364
+v4,2,parse,~,0,<method 'split' of 'bytes' objects>,833292,0.30521770000000004,0.30521770000000004
+v4,2,parse,~,0,<method 'get' of 'dict' objects>,833292,0.3036672,0.3036672
+v4,2,parse,~,0,<method 'append' of 'list' objects>,833292,0.2221277,0.2221277
+v4,2,aggregate,phases.py,73,aggregate,208,0.5631335000000001,1.1200149000000001
+v4,2,aggregate,stats.py,12,update,833292,0.2836706,0.2836706
+v4,2,aggregate,stats.py,6,__init__,411,9.72e-05,9.72e-05
+v4,2,aggregate,~,0,<method 'get' of 'dict' objects>,833292,0.2731136,0.2731136
+v4,2,read,phases.py,46,read_batch,209,0.0007308000000000001,0.087386
+v4,2,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0035899,0.0035899
+v4,2,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0829436,0.0829436
+v4,2,read,~,0,<built-in method builtins.min>,208,0.0001217,0.0001217
+v4,2,parse,phases.py,57,parse,208,0.9125726000000001,1.7161831
+v4,2,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0004157,0.0004157
+v4,2,parse,~,0,<method 'split' of 'bytes' objects>,833359,0.2930201,0.2930201
+v4,2,parse,~,0,<method 'get' of 'dict' objects>,833359,0.29488590000000003,0.29488590000000003
+v4,2,parse,~,0,<method 'append' of 'list' objects>,833359,0.2152888,0.2152888
+v4,2,aggregate,phases.py,73,aggregate,208,0.5568878,1.0864733
+v4,2,aggregate,stats.py,12,update,833359,0.2626316,0.2626316
+v4,2,aggregate,stats.py,6,__init__,411,9e-05,9e-05
+v4,2,aggregate,~,0,<method 'get' of 'dict' objects>,833359,0.26686390000000004,0.26686390000000004
+v4,2,read,phases.py,46,read_batch,209,0.0008136,0.07895200000000001
+v4,2,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0021433000000000003,0.0021433000000000003
+v4,2,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0758799,0.0758799
+v4,2,read,~,0,<built-in method builtins.min>,208,0.00011520000000000001,0.00011520000000000001
+v4,2,parse,phases.py,57,parse,208,0.8893794,1.6859351
+v4,2,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00035880000000000005,0.00035880000000000005
+v4,2,parse,~,0,<method 'split' of 'bytes' objects>,833328,0.3015145,0.3015145
+v4,2,parse,~,0,<method 'get' of 'dict' objects>,833328,0.28511380000000003,0.28511380000000003
+v4,2,parse,~,0,<method 'append' of 'list' objects>,833328,0.20956860000000002,0.20956860000000002
+v4,2,aggregate,phases.py,73,aggregate,208,0.5494486000000001,1.0873631000000001
+v4,2,aggregate,stats.py,12,update,833328,0.27493660000000003,0.27493660000000003
+v4,2,aggregate,stats.py,6,__init__,411,9.06e-05,9.06e-05
+v4,2,aggregate,~,0,<method 'get' of 'dict' objects>,833328,0.2628873,0.2628873
+v4,2,aggregate,stats.py,20,merge,4521,0.0012719,0.0012719
+v4,2,aggregate,phases.py,103,merge,12,0.0019464,0.0032269
+v4,2,aggregate,~,0,<method 'items' of 'dict' objects>,12,8.6e-06,8.6e-06
+v4,2,output,phases.py,111,output,1,0.0005377,0.0025783
+v4,2,output,stats.py,44,__repr__,411,0.0007096,0.0007096
+v4,2,output,~,0,<method 'decode' of 'bytes' objects>,411,0.00012780000000000002,0.00012780000000000002
+v4,2,output,~,0,<method 'items' of 'dict' objects>,1,1.3e-06,1.3e-06
+v4,2,output,~,0,<built-in method builtins.print>,411,0.0011009000000000001,0.0011009000000000001
+v4,2,output,~,0,<built-in method builtins.sorted>,1,0.000101,0.000101
+v4,2,read,phases.py,46,read_batch,209,0.0006501,0.0682263
+v4,2,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0019111000000000002,0.0019111000000000002
+v4,2,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.06545490000000001,0.06545490000000001
+v4,2,read,~,0,<built-in method builtins.min>,208,0.00021020000000000001,0.00021020000000000001
+v4,2,parse,phases.py,57,parse,208,0.9093728000000001,1.6726555
+v4,2,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003727,0.0003727
+v4,2,parse,~,0,<method 'split' of 'bytes' objects>,833344,0.2813281,0.2813281
+v4,2,parse,~,0,<method 'get' of 'dict' objects>,833344,0.2780572,0.2780572
+v4,2,parse,~,0,<method 'append' of 'list' objects>,833344,0.2035247,0.2035247
+v4,2,aggregate,phases.py,73,aggregate,208,0.5566063,1.1022382000000002
+v4,2,aggregate,stats.py,12,update,833344,0.29561020000000005,0.29561020000000005
+v4,2,aggregate,stats.py,6,__init__,411,9.61e-05,9.61e-05
+v4,2,aggregate,~,0,<method 'get' of 'dict' objects>,833344,0.24992560000000003,0.24992560000000003
+v4,2,read,phases.py,46,read_batch,209,0.0006679,0.09565530000000001
+v4,2,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0020314,0.0020314
+v4,2,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0928418,0.0928418
+v4,2,read,~,0,<built-in method builtins.min>,208,0.00011420000000000001,0.00011420000000000001
+v4,2,parse,phases.py,57,parse,208,0.8733284,1.6632086000000001
+v4,2,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00035350000000000003,0.00035350000000000003
+v4,2,parse,~,0,<method 'split' of 'bytes' objects>,833319,0.2927312,0.2927312
+v4,2,parse,~,0,<method 'get' of 'dict' objects>,833319,0.2885729,0.2885729
+v4,2,parse,~,0,<method 'append' of 'list' objects>,833319,0.2082226,0.2082226
+v4,2,aggregate,phases.py,73,aggregate,208,0.5343422,1.0805892000000001
+v4,2,aggregate,stats.py,12,update,833319,0.28185530000000003,0.28185530000000003
+v4,2,aggregate,stats.py,6,__init__,411,9.22e-05,9.22e-05
+v4,2,aggregate,~,0,<method 'get' of 'dict' objects>,833319,0.2642995,0.2642995
+v4,2,read,phases.py,46,read_batch,209,0.0007288,0.0965363
+v4,2,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0021685000000000003,0.0021685000000000003
+v4,2,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0935287,0.0935287
+v4,2,read,~,0,<built-in method builtins.min>,208,0.00011030000000000001,0.00011030000000000001
+v4,2,parse,phases.py,57,parse,208,0.9309877000000001,1.7459583
+v4,2,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0004998,0.0004998
+v4,2,parse,~,0,<method 'split' of 'bytes' objects>,833377,0.29326860000000005,0.29326860000000005
+v4,2,parse,~,0,<method 'get' of 'dict' objects>,833377,0.3095469,0.3095469
+v4,2,parse,~,0,<method 'append' of 'list' objects>,833377,0.21165530000000002,0.21165530000000002
+v4,2,aggregate,phases.py,73,aggregate,208,0.5516162,1.0971131
+v4,2,aggregate,stats.py,12,update,833377,0.27649,0.27649
+v4,2,aggregate,stats.py,6,__init__,411,0.0002201,0.0002201
+v4,2,aggregate,~,0,<method 'get' of 'dict' objects>,833377,0.2687868,0.2687868
+v4,2,read,phases.py,46,read_batch,209,0.0006720000000000001,0.0882816
+v4,2,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0020158000000000003,0.0020158000000000003
+v4,2,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.085482,0.085482
+v4,2,read,~,0,<built-in method builtins.min>,208,0.00011180000000000001,0.00011180000000000001
+v4,2,parse,phases.py,57,parse,208,0.9104737,1.7031652000000002
+v4,2,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003646,0.0003646
+v4,2,parse,~,0,<method 'split' of 'bytes' objects>,833376,0.2839349,0.2839349
+v4,2,parse,~,0,<method 'get' of 'dict' objects>,833376,0.2933715,0.2933715
+v4,2,parse,~,0,<method 'append' of 'list' objects>,833376,0.2150205,0.2150205
+v4,2,aggregate,phases.py,73,aggregate,208,0.5493307000000001,1.1186404
+v4,2,aggregate,stats.py,12,update,833376,0.2929329,0.2929329
+v4,2,aggregate,stats.py,6,__init__,411,9.690000000000001e-05,9.690000000000001e-05
+v4,2,aggregate,~,0,<method 'get' of 'dict' objects>,833376,0.2762799,0.2762799
+v4,3,read,phases.py,46,read_batch,209,0.0006848000000000001,0.0956337
+v4,3,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0023218,0.0023218
+v4,3,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0925151,0.0925151
+v4,3,read,~,0,<built-in method builtins.min>,208,0.00011200000000000001,0.00011200000000000001
+v4,3,parse,phases.py,57,parse,208,0.8677685,1.6649015
+v4,3,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00038920000000000003,0.00038920000000000003
+v4,3,parse,~,0,<method 'split' of 'bytes' objects>,833328,0.2922775,0.2922775
+v4,3,parse,~,0,<method 'get' of 'dict' objects>,833328,0.3048262,0.3048262
+v4,3,parse,~,0,<method 'append' of 'list' objects>,833328,0.19964010000000001,0.19964010000000001
+v4,3,aggregate,phases.py,73,aggregate,208,0.5511098,1.0883784
+v4,3,aggregate,stats.py,12,update,833328,0.2755227,0.2755227
+v4,3,aggregate,stats.py,6,__init__,411,9.39e-05,9.39e-05
+v4,3,aggregate,~,0,<method 'get' of 'dict' objects>,833328,0.261652,0.261652
+v4,3,read,phases.py,46,read_batch,209,0.0006258,0.0744011
+v4,3,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0017732000000000002,0.0017732000000000002
+v4,3,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.07189680000000001,0.07189680000000001
+v4,3,read,~,0,<built-in method builtins.min>,208,0.00010530000000000001,0.00010530000000000001
+v4,3,parse,phases.py,57,parse,208,0.8620233,1.6465716000000001
+v4,3,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003576,0.0003576
+v4,3,parse,~,0,<method 'split' of 'bytes' objects>,833344,0.2802751,0.2802751
+v4,3,parse,~,0,<method 'get' of 'dict' objects>,833344,0.2910912,0.2910912
+v4,3,parse,~,0,<method 'append' of 'list' objects>,833344,0.21282440000000002,0.21282440000000002
+v4,3,aggregate,phases.py,73,aggregate,208,0.5246726,1.062005
+v4,3,aggregate,stats.py,12,update,833344,0.2768915,0.2768915
+v4,3,aggregate,stats.py,6,__init__,411,9.7e-05,9.7e-05
+v4,3,aggregate,~,0,<method 'get' of 'dict' objects>,833344,0.2603439,0.2603439
+v4,3,read,phases.py,46,read_batch,209,0.0007365000000000001,0.0788173
+v4,3,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0022366,0.0022366
+v4,3,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0757284,0.0757284
+v4,3,read,~,0,<built-in method builtins.min>,208,0.00011580000000000001,0.00011580000000000001
+v4,3,parse,phases.py,57,parse,208,0.8944394000000001,1.7187389000000002
+v4,3,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0004215,0.0004215
+v4,3,parse,~,0,<method 'split' of 'bytes' objects>,833377,0.29678390000000004,0.29678390000000004
+v4,3,parse,~,0,<method 'get' of 'dict' objects>,833377,0.30054970000000003,0.30054970000000003
+v4,3,parse,~,0,<method 'append' of 'list' objects>,833377,0.2265444,0.2265444
+v4,3,aggregate,phases.py,73,aggregate,208,0.5578133000000001,1.1297574000000001
+v4,3,aggregate,stats.py,12,update,833377,0.27431520000000004,0.27431520000000004
+v4,3,aggregate,stats.py,6,__init__,411,0.0001037,0.0001037
+v4,3,aggregate,~,0,<method 'get' of 'dict' objects>,833377,0.29752520000000005,0.29752520000000005
+v4,3,read,phases.py,46,read_batch,209,0.0010576000000000001,0.09849680000000001
+v4,3,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0022107000000000003,0.0022107000000000003
+v4,3,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.09510460000000001,0.09510460000000001
+v4,3,read,~,0,<built-in method builtins.min>,208,0.0001239,0.0001239
+v4,3,parse,phases.py,57,parse,208,0.8936266,1.7128546
+v4,3,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00040270000000000003,0.00040270000000000003
+v4,3,parse,~,0,<method 'split' of 'bytes' objects>,833302,0.3015372,0.3015372
+v4,3,parse,~,0,<method 'get' of 'dict' objects>,833302,0.304481,0.304481
+v4,3,parse,~,0,<method 'append' of 'list' objects>,833302,0.21280710000000003,0.21280710000000003
+v4,3,aggregate,phases.py,73,aggregate,208,0.5517216,1.1190228
+v4,3,aggregate,stats.py,12,update,833302,0.28700000000000003,0.28700000000000003
+v4,3,aggregate,stats.py,6,__init__,411,9.6e-05,9.6e-05
+v4,3,aggregate,~,0,<method 'get' of 'dict' objects>,833302,0.28020520000000004,0.28020520000000004
+v4,3,read,phases.py,46,read_batch,209,0.0007114,0.0933147
+v4,3,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0022665000000000003,0.0022665000000000003
+v4,3,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.09022350000000001,0.09022350000000001
+v4,3,read,~,0,<built-in method builtins.min>,208,0.0001133,0.0001133
+v4,3,parse,phases.py,57,parse,208,0.8971694,1.7008493
+v4,3,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00039870000000000004,0.00039870000000000004
+v4,3,parse,~,0,<method 'split' of 'bytes' objects>,833292,0.294843,0.294843
+v4,3,parse,~,0,<method 'get' of 'dict' objects>,833292,0.2954468,0.2954468
+v4,3,parse,~,0,<method 'append' of 'list' objects>,833292,0.21299140000000003,0.21299140000000003
+v4,3,aggregate,phases.py,73,aggregate,208,0.5520892000000001,1.1065839000000002
+v4,3,aggregate,stats.py,12,update,833292,0.28780680000000003,0.28780680000000003
+v4,3,aggregate,stats.py,6,__init__,411,9.620000000000001e-05,9.620000000000001e-05
+v4,3,aggregate,~,0,<method 'get' of 'dict' objects>,833292,0.26659170000000004,0.26659170000000004
+v4,3,read,phases.py,46,read_batch,209,0.0007054,0.0801578
+v4,3,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0021550000000000002,0.0021550000000000002
+v4,3,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0771855,0.0771855
+v4,3,read,~,0,<built-in method builtins.min>,208,0.00011190000000000001,0.00011190000000000001
+v4,3,parse,phases.py,57,parse,208,0.9012758000000001,1.7185284
+v4,3,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.000375,0.000375
+v4,3,parse,~,0,<method 'split' of 'bytes' objects>,833294,0.2991383,0.2991383
+v4,3,parse,~,0,<method 'get' of 'dict' objects>,833294,0.30612,0.30612
+v4,3,parse,~,0,<method 'append' of 'list' objects>,833294,0.2116193,0.2116193
+v4,3,aggregate,phases.py,73,aggregate,208,0.5643201,1.1292278
+v4,3,aggregate,stats.py,12,update,833294,0.2809766,0.2809766
+v4,3,aggregate,stats.py,6,__init__,411,9.82e-05,9.82e-05
+v4,3,aggregate,~,0,<method 'get' of 'dict' objects>,833294,0.2838329,0.2838329
+v4,3,aggregate,stats.py,20,merge,4521,0.0014629,0.0014629
+v4,3,aggregate,phases.py,103,merge,12,0.0020898,0.0035609
+v4,3,aggregate,~,0,<method 'items' of 'dict' objects>,12,8.200000000000001e-06,8.200000000000001e-06
+v4,3,output,phases.py,111,output,1,0.0006362000000000001,0.0023608
+v4,3,output,stats.py,44,__repr__,411,0.0005693,0.0005693
+v4,3,output,~,0,<method 'decode' of 'bytes' objects>,411,0.0001957,0.0001957
+v4,3,output,~,0,<method 'items' of 'dict' objects>,1,2.7e-06,2.7e-06
+v4,3,output,~,0,<built-in method builtins.print>,411,0.0007709,0.0007709
+v4,3,output,~,0,<built-in method builtins.sorted>,1,0.00018600000000000002,0.00018600000000000002
+v4,3,read,phases.py,46,read_batch,209,0.0006431000000000001,0.077223
+v4,3,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0020158000000000003,0.0020158000000000003
+v4,3,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0744489,0.0744489
+v4,3,read,~,0,<built-in method builtins.min>,208,0.00011520000000000001,0.00011520000000000001
+v4,3,parse,phases.py,57,parse,208,0.8623152000000001,1.6526424000000002
+v4,3,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0004043,0.0004043
+v4,3,parse,~,0,<method 'split' of 'bytes' objects>,833273,0.30125270000000004,0.30125270000000004
+v4,3,parse,~,0,<method 'get' of 'dict' objects>,833273,0.2771273,0.2771273
+v4,3,parse,~,0,<method 'append' of 'list' objects>,833273,0.2115429,0.2115429
+v4,3,aggregate,phases.py,73,aggregate,208,0.5593829,1.0866404
+v4,3,aggregate,stats.py,12,update,833273,0.2638357,0.2638357
+v4,3,aggregate,stats.py,6,__init__,411,9.26e-05,9.26e-05
+v4,3,aggregate,~,0,<method 'get' of 'dict' objects>,833273,0.26332920000000004,0.26332920000000004
+v4,3,read,phases.py,46,read_batch,209,0.0007475,0.08086850000000001
+v4,3,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0022961,0.0022961
+v4,3,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.07770880000000001,0.07770880000000001
+v4,3,read,~,0,<built-in method builtins.min>,208,0.0001161,0.0001161
+v4,3,parse,phases.py,57,parse,208,0.9145396,1.7215744000000002
+v4,3,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00042570000000000005,0.00042570000000000005
+v4,3,parse,~,0,<method 'split' of 'bytes' objects>,833376,0.2916588,0.2916588
+v4,3,parse,~,0,<method 'get' of 'dict' objects>,833376,0.2970486,0.2970486
+v4,3,parse,~,0,<method 'append' of 'list' objects>,833376,0.2179017,0.2179017
+v4,3,aggregate,phases.py,73,aggregate,208,0.565646,1.1280862
+v4,3,aggregate,stats.py,12,update,833376,0.2874816,0.2874816
+v4,3,aggregate,stats.py,6,__init__,411,9.38e-05,9.38e-05
+v4,3,aggregate,~,0,<method 'get' of 'dict' objects>,833376,0.2748648,0.2748648
+v4,3,read,phases.py,46,read_batch,209,0.0007158,0.0903391
+v4,3,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.002176,0.002176
+v4,3,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0873329,0.0873329
+v4,3,read,~,0,<built-in method builtins.min>,208,0.0001144,0.0001144
+v4,3,parse,phases.py,57,parse,208,0.8850568000000001,1.6813525
+v4,3,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00039220000000000005,0.00039220000000000005
+v4,3,parse,~,0,<method 'split' of 'bytes' objects>,833319,0.28761790000000004,0.28761790000000004
+v4,3,parse,~,0,<method 'get' of 'dict' objects>,833319,0.30335310000000004,0.30335310000000004
+v4,3,parse,~,0,<method 'append' of 'list' objects>,833319,0.20493250000000002,0.20493250000000002
+v4,3,aggregate,phases.py,73,aggregate,208,0.5571329,1.1104924
+v4,3,aggregate,stats.py,12,update,833319,0.27834010000000003,0.27834010000000003
+v4,3,aggregate,stats.py,6,__init__,411,9.5e-05,9.5e-05
+v4,3,aggregate,~,0,<method 'get' of 'dict' objects>,833319,0.2749244,0.2749244
+v4,3,read,phases.py,46,read_batch,209,0.0006226000000000001,0.06857060000000001
+v4,3,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0018100000000000002,0.0018100000000000002
+v4,3,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.06603880000000001,0.06603880000000001
+v4,3,read,~,0,<built-in method builtins.min>,208,9.920000000000001e-05,9.920000000000001e-05
+v4,3,parse,phases.py,57,parse,208,0.8587228,1.6692293
+v4,3,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00037210000000000005,0.00037210000000000005
+v4,3,parse,~,0,<method 'split' of 'bytes' objects>,833390,0.29808650000000003,0.29808650000000003
+v4,3,parse,~,0,<method 'get' of 'dict' objects>,833390,0.2884434,0.2884434
+v4,3,parse,~,0,<method 'append' of 'list' objects>,833390,0.2236045,0.2236045
+v4,3,aggregate,phases.py,73,aggregate,208,0.5484531,1.0893824
+v4,3,aggregate,stats.py,12,update,833390,0.2815301,0.2815301
+v4,3,aggregate,stats.py,6,__init__,411,8.08e-05,8.08e-05
+v4,3,aggregate,~,0,<method 'get' of 'dict' objects>,833390,0.2593184,0.2593184
+v4,3,read,phases.py,46,read_batch,209,0.0006251000000000001,0.0664015
+v4,3,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0018330000000000002,0.0018330000000000002
+v4,3,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.06383710000000001,0.06383710000000001
+v4,3,read,~,0,<built-in method builtins.min>,208,0.00010630000000000001,0.00010630000000000001
+v4,3,parse,phases.py,57,parse,208,0.8824741,1.6637155000000001
+v4,3,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0004014,0.0004014
+v4,3,parse,~,0,<method 'split' of 'bytes' objects>,833359,0.29218170000000004,0.29218170000000004
+v4,3,parse,~,0,<method 'get' of 'dict' objects>,833359,0.2747537,0.2747537
+v4,3,parse,~,0,<method 'append' of 'list' objects>,833359,0.2139046,0.2139046
+v4,3,aggregate,phases.py,73,aggregate,208,0.5336080000000001,1.0684163
+v4,3,aggregate,stats.py,12,update,833359,0.27322230000000003,0.27322230000000003
+v4,3,aggregate,stats.py,6,__init__,411,0.0001105,0.0001105
+v4,3,aggregate,~,0,<method 'get' of 'dict' objects>,833359,0.2614755,0.2614755
+v4,3,read,phases.py,46,read_batch,209,0.0006584000000000001,0.0820285
+v4,3,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0083008,0.0083008
+v4,3,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.07296670000000001,0.07296670000000001
+v4,3,read,~,0,<built-in method builtins.min>,208,0.0001026,0.0001026
+v4,3,parse,phases.py,57,parse,208,0.8647116,1.6384422
+v4,3,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003816,0.0003816
+v4,3,parse,~,0,<method 'split' of 'bytes' objects>,833346,0.2917071,0.2917071
+v4,3,parse,~,0,<method 'get' of 'dict' objects>,833346,0.2798977,0.2798977
+v4,3,parse,~,0,<method 'append' of 'list' objects>,833346,0.2017442,0.2017442
+v4,3,aggregate,phases.py,73,aggregate,208,0.5329933,1.0866554000000002
+v4,3,aggregate,stats.py,12,update,833346,0.29876250000000004,0.29876250000000004
+v4,3,aggregate,stats.py,6,__init__,411,9.83e-05,9.83e-05
+v4,3,aggregate,~,0,<method 'get' of 'dict' objects>,833346,0.2548013,0.2548013
+v4,4,read,phases.py,46,read_batch,209,0.0006999,0.08616650000000001
+v4,4,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0021501000000000003,0.0021501000000000003
+v4,4,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0831863,0.0831863
+v4,4,read,~,0,<built-in method builtins.min>,208,0.00013020000000000002,0.00013020000000000002
+v4,4,parse,phases.py,57,parse,208,0.9036322000000001,1.7367703
+v4,4,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00039380000000000003,0.00039380000000000003
+v4,4,parse,~,0,<method 'split' of 'bytes' objects>,833328,0.33450230000000003,0.33450230000000003
+v4,4,parse,~,0,<method 'get' of 'dict' objects>,833328,0.28802700000000003,0.28802700000000003
+v4,4,parse,~,0,<method 'append' of 'list' objects>,833328,0.210215,0.210215
+v4,4,aggregate,phases.py,73,aggregate,208,0.5658269,1.1406056
+v4,4,aggregate,stats.py,12,update,833328,0.2880974,0.2880974
+v4,4,aggregate,stats.py,6,__init__,411,9.22e-05,9.22e-05
+v4,4,aggregate,~,0,<method 'get' of 'dict' objects>,833328,0.28658910000000004,0.28658910000000004
+v4,4,read,phases.py,46,read_batch,209,0.0006632000000000001,0.07298600000000001
+v4,4,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0018426,0.0018426
+v4,4,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0703638,0.0703638
+v4,4,read,~,0,<built-in method builtins.min>,208,0.00011640000000000001,0.00011640000000000001
+v4,4,parse,phases.py,57,parse,208,0.8837131,1.676371
+v4,4,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0004112,0.0004112
+v4,4,parse,~,0,<method 'split' of 'bytes' objects>,833346,0.2932193,0.2932193
+v4,4,parse,~,0,<method 'get' of 'dict' objects>,833346,0.2824377,0.2824377
+v4,4,parse,~,0,<method 'append' of 'list' objects>,833346,0.21658970000000002,0.21658970000000002
+v4,4,aggregate,phases.py,73,aggregate,208,0.5690739,1.0966293
+v4,4,aggregate,stats.py,12,update,833346,0.2751727,0.2751727
+v4,4,aggregate,stats.py,6,__init__,411,9.510000000000001e-05,9.510000000000001e-05
+v4,4,aggregate,~,0,<method 'get' of 'dict' objects>,833346,0.2522876,0.2522876
+v4,4,read,phases.py,46,read_batch,209,0.0006956,0.08159720000000001
+v4,4,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0020292,0.0020292
+v4,4,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0787577,0.0787577
+v4,4,read,~,0,<built-in method builtins.min>,208,0.00011470000000000001,0.00011470000000000001
+v4,4,parse,phases.py,57,parse,208,0.9101733000000001,1.7101786
+v4,4,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00035170000000000004,0.00035170000000000004
+v4,4,parse,~,0,<method 'split' of 'bytes' objects>,833344,0.30434330000000004,0.30434330000000004
+v4,4,parse,~,0,<method 'get' of 'dict' objects>,833344,0.286978,0.286978
+v4,4,parse,~,0,<method 'append' of 'list' objects>,833344,0.20833230000000003,0.20833230000000003
+v4,4,aggregate,phases.py,73,aggregate,208,0.5546679,1.1233021
+v4,4,aggregate,stats.py,12,update,833344,0.2753549,0.2753549
+v4,4,aggregate,stats.py,6,__init__,411,9.59e-05,9.59e-05
+v4,4,aggregate,~,0,<method 'get' of 'dict' objects>,833344,0.29318340000000004,0.29318340000000004
+v4,4,read,phases.py,46,read_batch,209,0.0010432,0.1281912
+v4,4,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0020066000000000003,0.0020066000000000003
+v4,4,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.1250216,0.1250216
+v4,4,read,~,0,<built-in method builtins.min>,208,0.00011980000000000001,0.00011980000000000001
+v4,4,parse,phases.py,57,parse,208,0.9373816,1.7650168000000002
+v4,4,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00039170000000000003,0.00039170000000000003
+v4,4,parse,~,0,<method 'split' of 'bytes' objects>,833359,0.29748040000000003,0.29748040000000003
+v4,4,parse,~,0,<method 'get' of 'dict' objects>,833359,0.28812730000000003,0.28812730000000003
+v4,4,parse,~,0,<method 'append' of 'list' objects>,833359,0.2416358,0.2416358
+v4,4,aggregate,phases.py,73,aggregate,208,0.5343061,1.0568651
+v4,4,aggregate,stats.py,12,update,833359,0.26526530000000004,0.26526530000000004
+v4,4,aggregate,stats.py,6,__init__,411,8.570000000000001e-05,8.570000000000001e-05
+v4,4,aggregate,~,0,<method 'get' of 'dict' objects>,833359,0.257208,0.257208
+v4,4,read,phases.py,46,read_batch,209,0.0007621,0.0888502
+v4,4,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0024207,0.0024207
+v4,4,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.08553820000000001,0.08553820000000001
+v4,4,read,~,0,<built-in method builtins.min>,208,0.0001292,0.0001292
+v4,4,parse,phases.py,57,parse,208,0.9459973,1.7756851
+v4,4,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0004331,0.0004331
+v4,4,parse,~,0,<method 'split' of 'bytes' objects>,833377,0.2970086,0.2970086
+v4,4,parse,~,0,<method 'get' of 'dict' objects>,833377,0.31625190000000003,0.31625190000000003
+v4,4,parse,~,0,<method 'append' of 'list' objects>,833377,0.21599420000000003,0.21599420000000003
+v4,4,aggregate,phases.py,73,aggregate,208,0.5942550000000001,1.2152127000000001
+v4,4,aggregate,stats.py,12,update,833377,0.3363029,0.3363029
+v4,4,aggregate,stats.py,6,__init__,411,0.0001227,0.0001227
+v4,4,aggregate,~,0,<method 'get' of 'dict' objects>,833377,0.2845321,0.2845321
+v4,4,read,phases.py,46,read_batch,209,0.0006587,0.0695876
+v4,4,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0018105,0.0018105
+v4,4,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0670051,0.0670051
+v4,4,read,~,0,<built-in method builtins.min>,208,0.0001133,0.0001133
+v4,4,parse,phases.py,57,parse,208,0.8801953,1.6962238
+v4,4,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003634,0.0003634
+v4,4,parse,~,0,<method 'split' of 'bytes' objects>,833292,0.29738230000000004,0.29738230000000004
+v4,4,parse,~,0,<method 'get' of 'dict' objects>,833292,0.29706770000000005,0.29706770000000005
+v4,4,parse,~,0,<method 'append' of 'list' objects>,833292,0.22121510000000003,0.22121510000000003
+v4,4,aggregate,phases.py,73,aggregate,208,0.5401316,1.1157018
+v4,4,aggregate,stats.py,12,update,833292,0.29915200000000003,0.29915200000000003
+v4,4,aggregate,stats.py,6,__init__,411,0.00010020000000000001,0.00010020000000000001
+v4,4,aggregate,~,0,<method 'get' of 'dict' objects>,833292,0.276318,0.276318
+v4,4,read,phases.py,46,read_batch,209,0.0007374,0.0647523
+v4,4,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0018048,0.0018048
+v4,4,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.062098,0.062098
+v4,4,read,~,0,<built-in method builtins.min>,208,0.0001121,0.0001121
+v4,4,parse,phases.py,57,parse,208,0.8736838,1.6610425000000002
+v4,4,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003955,0.0003955
+v4,4,parse,~,0,<method 'split' of 'bytes' objects>,833273,0.2810762,0.2810762
+v4,4,parse,~,0,<method 'get' of 'dict' objects>,833273,0.2920514,0.2920514
+v4,4,parse,~,0,<method 'append' of 'list' objects>,833273,0.21383560000000001,0.21383560000000001
+v4,4,aggregate,phases.py,73,aggregate,208,0.5995019,1.1424155
+v4,4,aggregate,stats.py,12,update,833273,0.283513,0.283513
+v4,4,aggregate,stats.py,6,__init__,411,9.400000000000001e-05,9.400000000000001e-05
+v4,4,aggregate,~,0,<method 'get' of 'dict' objects>,833273,0.2593066,0.2593066
+v4,4,aggregate,stats.py,20,merge,4521,0.0012773,0.0012773
+v4,4,aggregate,phases.py,103,merge,12,0.0018375000000000002,0.0031232
+v4,4,aggregate,~,0,<method 'items' of 'dict' objects>,12,8.400000000000001e-06,8.400000000000001e-06
+v4,4,output,phases.py,111,output,1,0.0003412,0.0015267000000000002
+v4,4,output,stats.py,44,__repr__,411,0.0004003,0.0004003
+v4,4,output,~,0,<method 'decode' of 'bytes' objects>,411,6.620000000000001e-05,6.620000000000001e-05
+v4,4,output,~,0,<method 'items' of 'dict' objects>,1,1.3e-06,1.3e-06
+v4,4,output,~,0,<built-in method builtins.print>,411,0.0006541,0.0006541
+v4,4,output,~,0,<built-in method builtins.sorted>,1,6.36e-05,6.36e-05
+v4,4,read,phases.py,46,read_batch,209,0.0007824,0.09151150000000001
+v4,4,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0025008,0.0025008
+v4,4,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.088093,0.088093
+v4,4,read,~,0,<built-in method builtins.min>,208,0.0001353,0.0001353
+v4,4,parse,phases.py,57,parse,208,0.9472339000000001,1.7796907000000002
+v4,4,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003681,0.0003681
+v4,4,parse,~,0,<method 'split' of 'bytes' objects>,833390,0.31273880000000004,0.31273880000000004
+v4,4,parse,~,0,<method 'get' of 'dict' objects>,833390,0.3124044,0.3124044
+v4,4,parse,~,0,<method 'append' of 'list' objects>,833390,0.2069455,0.2069455
+v4,4,aggregate,phases.py,73,aggregate,208,0.5912073,1.1546587000000001
+v4,4,aggregate,stats.py,12,update,833390,0.2711255,0.2711255
+v4,4,aggregate,stats.py,6,__init__,411,9.6e-05,9.6e-05
+v4,4,aggregate,~,0,<method 'get' of 'dict' objects>,833390,0.29222990000000004,0.29222990000000004
+v4,4,read,phases.py,46,read_batch,209,0.0007394000000000001,0.0974845
+v4,4,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0021999000000000003,0.0021999000000000003
+v4,4,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0944272,0.0944272
+v4,4,read,~,0,<built-in method builtins.min>,208,0.00011800000000000001,0.00011800000000000001
+v4,4,parse,phases.py,57,parse,208,0.9440139000000001,1.7858256000000001
+v4,4,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00039390000000000003,0.00039390000000000003
+v4,4,parse,~,0,<method 'split' of 'bytes' objects>,833294,0.3167589,0.3167589
+v4,4,parse,~,0,<method 'get' of 'dict' objects>,833294,0.3098135,0.3098135
+v4,4,parse,~,0,<method 'append' of 'list' objects>,833294,0.21484540000000002,0.21484540000000002
+v4,4,aggregate,phases.py,73,aggregate,208,0.5851273,1.1260083
+v4,4,aggregate,stats.py,12,update,833294,0.2733091,0.2733091
+v4,4,aggregate,stats.py,6,__init__,411,0.0001026,0.0001026
+v4,4,aggregate,~,0,<method 'get' of 'dict' objects>,833294,0.2674693,0.2674693
+v4,4,read,phases.py,46,read_batch,209,0.0007073,0.0776425
+v4,4,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0020223000000000003,0.0020223000000000003
+v4,4,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.07479480000000001,0.07479480000000001
+v4,4,read,~,0,<built-in method builtins.min>,208,0.00011810000000000001,0.00011810000000000001
+v4,4,parse,phases.py,57,parse,208,0.9235800000000001,1.7539250000000002
+v4,4,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003689,0.0003689
+v4,4,parse,~,0,<method 'split' of 'bytes' objects>,833319,0.3042129,0.3042129
+v4,4,parse,~,0,<method 'get' of 'dict' objects>,833319,0.28160430000000003,0.28160430000000003
+v4,4,parse,~,0,<method 'append' of 'list' objects>,833319,0.2441589,0.2441589
+v4,4,aggregate,phases.py,73,aggregate,208,0.5904755,1.1239572
+v4,4,aggregate,stats.py,12,update,833319,0.27518010000000004,0.27518010000000004
+v4,4,aggregate,stats.py,6,__init__,411,9.32e-05,9.32e-05
+v4,4,aggregate,~,0,<method 'get' of 'dict' objects>,833319,0.2582084,0.2582084
+v4,4,read,phases.py,46,read_batch,209,0.0006737000000000001,0.0759911
+v4,4,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0019089,0.0019089
+v4,4,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0732894,0.0732894
+v4,4,read,~,0,<built-in method builtins.min>,208,0.00011910000000000001,0.00011910000000000001
+v4,4,parse,phases.py,57,parse,208,0.901927,1.7162669000000002
+v4,4,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003621,0.0003621
+v4,4,parse,~,0,<method 'split' of 'bytes' objects>,833376,0.2963816,0.2963816
+v4,4,parse,~,0,<method 'get' of 'dict' objects>,833376,0.3065909,0.3065909
+v4,4,parse,~,0,<method 'append' of 'list' objects>,833376,0.2110053,0.2110053
+v4,4,aggregate,phases.py,73,aggregate,208,0.5769439000000001,1.1370515
+v4,4,aggregate,stats.py,12,update,833376,0.292489,0.292489
+v4,4,aggregate,stats.py,6,__init__,411,9.920000000000001e-05,9.920000000000001e-05
+v4,4,aggregate,~,0,<method 'get' of 'dict' objects>,833376,0.2675194,0.2675194
+v4,4,read,phases.py,46,read_batch,209,0.0007112,0.0893192
+v4,4,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0021485000000000002,0.0021485000000000002
+v4,4,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0863435,0.0863435
+v4,4,read,~,0,<built-in method builtins.min>,208,0.000116,0.000116
+v4,4,parse,phases.py,57,parse,208,0.9208936000000001,1.728263
+v4,4,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003657,0.0003657
+v4,4,parse,~,0,<method 'split' of 'bytes' objects>,833302,0.303169,0.303169
+v4,4,parse,~,0,<method 'get' of 'dict' objects>,833302,0.2957454,0.2957454
+v4,4,parse,~,0,<method 'append' of 'list' objects>,833302,0.2080893,0.2080893
+v4,4,aggregate,phases.py,73,aggregate,208,0.5962999,1.212752
+v4,4,aggregate,stats.py,12,update,833302,0.3103773,0.3103773
+v4,4,aggregate,stats.py,6,__init__,411,9.38e-05,9.38e-05
+v4,4,aggregate,~,0,<method 'get' of 'dict' objects>,833302,0.305981,0.305981
+v4,5,read,phases.py,46,read_batch,209,0.0007346000000000001,0.09002900000000001
+v4,5,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0023512000000000003,0.0023512000000000003
+v4,5,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.08681910000000001,0.08681910000000001
+v4,5,read,~,0,<built-in method builtins.min>,208,0.0001241,0.0001241
+v4,5,parse,phases.py,57,parse,208,0.9091986000000001,1.7107767
+v4,5,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003621,0.0003621
+v4,5,parse,~,0,<method 'split' of 'bytes' objects>,833377,0.28919480000000003,0.28919480000000003
+v4,5,parse,~,0,<method 'get' of 'dict' objects>,833377,0.292333,0.292333
+v4,5,parse,~,0,<method 'append' of 'list' objects>,833377,0.2196882,0.2196882
+v4,5,aggregate,phases.py,73,aggregate,208,0.5965294,1.157796
+v4,5,aggregate,stats.py,12,update,833377,0.27915670000000004,0.27915670000000004
+v4,5,aggregate,stats.py,6,__init__,411,9.120000000000001e-05,9.120000000000001e-05
+v4,5,aggregate,~,0,<method 'get' of 'dict' objects>,833377,0.2820187,0.2820187
+v4,5,read,phases.py,46,read_batch,209,0.0007206000000000001,0.1040197
+v4,5,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0028951000000000003,0.0028951000000000003
+v4,5,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.10028340000000001,0.10028340000000001
+v4,5,read,~,0,<built-in method builtins.min>,208,0.0001206,0.0001206
+v4,5,parse,phases.py,57,parse,208,0.8962825000000001,1.7774801
+v4,5,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.000382,0.000382
+v4,5,parse,~,0,<method 'split' of 'bytes' objects>,833376,0.33114140000000003,0.33114140000000003
+v4,5,parse,~,0,<method 'get' of 'dict' objects>,833376,0.3286462,0.3286462
+v4,5,parse,~,0,<method 'append' of 'list' objects>,833376,0.221028,0.221028
+v4,5,aggregate,phases.py,73,aggregate,208,0.5455604000000001,1.1117629
+v4,5,aggregate,stats.py,12,update,833376,0.2776426,0.2776426
+v4,5,aggregate,stats.py,6,__init__,411,0.0001,0.0001
+v4,5,aggregate,~,0,<method 'get' of 'dict' objects>,833376,0.2884599,0.2884599
+v4,5,read,phases.py,46,read_batch,209,0.0007035,0.0862678
+v4,5,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0018876000000000001,0.0018876000000000001
+v4,5,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.083567,0.083567
+v4,5,read,~,0,<built-in method builtins.min>,208,0.00010970000000000001,0.00010970000000000001
+v4,5,parse,phases.py,57,parse,208,0.8638788000000001,1.6937168
+v4,5,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003859,0.0003859
+v4,5,parse,~,0,<method 'split' of 'bytes' objects>,833344,0.2953057,0.2953057
+v4,5,parse,~,0,<method 'get' of 'dict' objects>,833344,0.30734720000000004,0.30734720000000004
+v4,5,parse,~,0,<method 'append' of 'list' objects>,833344,0.2267992,0.2267992
+v4,5,aggregate,phases.py,73,aggregate,208,0.5762969,1.1337803
+v4,5,aggregate,stats.py,12,update,833344,0.2987728,0.2987728
+v4,5,aggregate,stats.py,6,__init__,411,9.510000000000001e-05,9.510000000000001e-05
+v4,5,aggregate,~,0,<method 'get' of 'dict' objects>,833344,0.2586155,0.2586155
+v4,5,read,phases.py,46,read_batch,209,0.0007509000000000001,0.0862514
+v4,5,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0023975000000000003,0.0023975000000000003
+v4,5,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.08297500000000001,0.08297500000000001
+v4,5,read,~,0,<built-in method builtins.min>,208,0.00012800000000000002,0.00012800000000000002
+v4,5,parse,phases.py,57,parse,208,0.9377305,1.7797305
+v4,5,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0004047,0.0004047
+v4,5,parse,~,0,<method 'split' of 'bytes' objects>,833302,0.30156510000000003,0.30156510000000003
+v4,5,parse,~,0,<method 'get' of 'dict' objects>,833302,0.31393350000000003,0.31393350000000003
+v4,5,parse,~,0,<method 'append' of 'list' objects>,833302,0.2260967,0.2260967
+v4,5,aggregate,phases.py,73,aggregate,208,0.5605984,1.1170201
+v4,5,aggregate,stats.py,12,update,833302,0.26686730000000003,0.26686730000000003
+v4,5,aggregate,stats.py,6,__init__,411,9.28e-05,9.28e-05
+v4,5,aggregate,~,0,<method 'get' of 'dict' objects>,833302,0.28946160000000004,0.28946160000000004
+v4,5,read,phases.py,46,read_batch,209,0.0007454,0.08668880000000001
+v4,5,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0021823000000000003,0.0021823000000000003
+v4,5,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.08363140000000001,0.08363140000000001
+v4,5,read,~,0,<built-in method builtins.min>,208,0.0001297,0.0001297
+v4,5,parse,phases.py,57,parse,208,0.8756301000000001,1.7145948000000002
+v4,5,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00038510000000000004,0.00038510000000000004
+v4,5,parse,~,0,<method 'split' of 'bytes' objects>,833328,0.30918670000000004,0.30918670000000004
+v4,5,parse,~,0,<method 'get' of 'dict' objects>,833328,0.3045475,0.3045475
+v4,5,parse,~,0,<method 'append' of 'list' objects>,833328,0.2248454,0.2248454
+v4,5,aggregate,phases.py,73,aggregate,208,0.5571505,1.1386697000000001
+v4,5,aggregate,stats.py,12,update,833328,0.31187960000000003,0.31187960000000003
+v4,5,aggregate,stats.py,6,__init__,411,9.14e-05,9.14e-05
+v4,5,aggregate,~,0,<method 'get' of 'dict' objects>,833328,0.2695482,0.2695482
+v4,5,read,phases.py,46,read_batch,209,0.0006837000000000001,0.0999435
+v4,5,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0020773000000000002,0.0020773000000000002
+v4,5,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.09706550000000001,0.09706550000000001
+v4,5,read,~,0,<built-in method builtins.min>,208,0.00011700000000000001,0.00011700000000000001
+v4,5,parse,phases.py,57,parse,208,0.9146323000000001,1.7168511000000002
+v4,5,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.000373,0.000373
+v4,5,parse,~,0,<method 'split' of 'bytes' objects>,833292,0.2918581,0.2918581
+v4,5,parse,~,0,<method 'get' of 'dict' objects>,833292,0.2862698,0.2862698
+v4,5,parse,~,0,<method 'append' of 'list' objects>,833292,0.22371790000000003,0.22371790000000003
+v4,5,aggregate,phases.py,73,aggregate,208,0.5661303000000001,1.10707
+v4,5,aggregate,stats.py,12,update,833292,0.27263940000000003,0.27263940000000003
+v4,5,aggregate,stats.py,6,__init__,411,9.98e-05,9.98e-05
+v4,5,aggregate,~,0,<method 'get' of 'dict' objects>,833292,0.2682005,0.2682005
+v4,5,read,phases.py,46,read_batch,209,0.0006621,0.08430950000000001
+v4,5,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0018521000000000002,0.0018521000000000002
+v4,5,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.08168270000000001,0.08168270000000001
+v4,5,read,~,0,<built-in method builtins.min>,208,0.00011260000000000001,0.00011260000000000001
+v4,5,parse,phases.py,57,parse,208,0.8885111000000001,1.7225055
+v4,5,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0004328,0.0004328
+v4,5,parse,~,0,<method 'split' of 'bytes' objects>,833294,0.30958220000000003,0.30958220000000003
+v4,5,parse,~,0,<method 'get' of 'dict' objects>,833294,0.2931374,0.2931374
+v4,5,parse,~,0,<method 'append' of 'list' objects>,833294,0.23084200000000002,0.23084200000000002
+v4,5,aggregate,phases.py,73,aggregate,208,0.5659226,1.1125243
+v4,5,aggregate,stats.py,12,update,833294,0.2945777,0.2945777
+v4,5,aggregate,stats.py,6,__init__,411,9.99e-05,9.99e-05
+v4,5,aggregate,~,0,<method 'get' of 'dict' objects>,833294,0.25192410000000004,0.25192410000000004
+v4,5,read,phases.py,46,read_batch,209,0.0006719,0.0697045
+v4,5,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0019698000000000003,0.0019698000000000003
+v4,5,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0669522,0.0669522
+v4,5,read,~,0,<built-in method builtins.min>,208,0.0001106,0.0001106
+v4,5,parse,phases.py,57,parse,208,0.8934103000000001,1.6992516000000002
+v4,5,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.000379,0.000379
+v4,5,parse,~,0,<method 'split' of 'bytes' objects>,833359,0.3022164,0.3022164
+v4,5,parse,~,0,<method 'get' of 'dict' objects>,833359,0.3003159,0.3003159
+v4,5,parse,~,0,<method 'append' of 'list' objects>,833359,0.20293,0.20293
+v4,5,aggregate,phases.py,73,aggregate,208,0.5505542,1.0978451
+v4,5,aggregate,stats.py,12,update,833359,0.27748860000000003,0.27748860000000003
+v4,5,aggregate,stats.py,6,__init__,411,9.460000000000001e-05,9.460000000000001e-05
+v4,5,aggregate,~,0,<method 'get' of 'dict' objects>,833359,0.2697077,0.2697077
+v4,5,aggregate,stats.py,20,merge,4521,0.0015651,0.0015651
+v4,5,aggregate,phases.py,103,merge,12,0.0021947,0.0037681000000000004
+v4,5,aggregate,~,0,<method 'items' of 'dict' objects>,12,8.3e-06,8.3e-06
+v4,5,output,phases.py,111,output,1,0.0004417,0.0019923000000000002
+v4,5,output,stats.py,44,__repr__,411,0.0005351,0.0005351
+v4,5,output,~,0,<method 'decode' of 'bytes' objects>,411,7.76e-05,7.76e-05
+v4,5,output,~,0,<method 'items' of 'dict' objects>,1,9.000000000000001e-07,9.000000000000001e-07
+v4,5,output,~,0,<built-in method builtins.print>,411,0.0008601,0.0008601
+v4,5,output,~,0,<built-in method builtins.sorted>,1,7.69e-05,7.69e-05
+v4,5,read,phases.py,46,read_batch,209,0.0008596000000000001,0.08986010000000001
+v4,5,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.002187,0.002187
+v4,5,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.08669260000000001,0.08669260000000001
+v4,5,read,~,0,<built-in method builtins.min>,208,0.00012090000000000001,0.00012090000000000001
+v4,5,parse,phases.py,57,parse,208,0.898011,1.6854573000000002
+v4,5,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00039810000000000003,0.00039810000000000003
+v4,5,parse,~,0,<method 'split' of 'bytes' objects>,833273,0.2863943,0.2863943
+v4,5,parse,~,0,<method 'get' of 'dict' objects>,833273,0.2850342,0.2850342
+v4,5,parse,~,0,<method 'append' of 'list' objects>,833273,0.21561970000000003,0.21561970000000003
+v4,5,aggregate,phases.py,73,aggregate,208,0.5796048,1.1277773
+v4,5,aggregate,stats.py,12,update,833273,0.2828396,0.2828396
+v4,5,aggregate,stats.py,6,__init__,411,9.33e-05,9.33e-05
+v4,5,aggregate,~,0,<method 'get' of 'dict' objects>,833273,0.2652396,0.2652396
+v4,5,read,phases.py,46,read_batch,209,0.0006582000000000001,0.0761088
+v4,5,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0018961000000000002,0.0018961000000000002
+v4,5,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0734447,0.0734447
+v4,5,read,~,0,<built-in method builtins.min>,208,0.00010980000000000001,0.00010980000000000001
+v4,5,parse,phases.py,57,parse,208,0.8824232000000001,1.7181658000000002
+v4,5,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00037580000000000003,0.00037580000000000003
+v4,5,parse,~,0,<method 'split' of 'bytes' objects>,833319,0.3047521,0.3047521
+v4,5,parse,~,0,<method 'get' of 'dict' objects>,833319,0.3213943,0.3213943
+v4,5,parse,~,0,<method 'append' of 'list' objects>,833319,0.2092204,0.2092204
+v4,5,aggregate,phases.py,73,aggregate,208,0.5332723,1.0915729
+v4,5,aggregate,stats.py,12,update,833319,0.2783742,0.2783742
+v4,5,aggregate,stats.py,6,__init__,411,9.39e-05,9.39e-05
+v4,5,aggregate,~,0,<method 'get' of 'dict' objects>,833319,0.27983250000000004,0.27983250000000004
+v4,5,read,phases.py,46,read_batch,209,0.0006303000000000001,0.07664230000000001
+v4,5,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0021412000000000002,0.0021412000000000002
+v4,5,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.0737576,0.0737576
+v4,5,read,~,0,<built-in method builtins.min>,208,0.0001132,0.0001132
+v4,5,parse,phases.py,57,parse,208,0.8852085000000001,1.6902369000000002
+v4,5,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.00040500000000000003,0.00040500000000000003
+v4,5,parse,~,0,<method 'split' of 'bytes' objects>,833390,0.30625050000000004,0.30625050000000004
+v4,5,parse,~,0,<method 'get' of 'dict' objects>,833390,0.2895882,0.2895882
+v4,5,parse,~,0,<method 'append' of 'list' objects>,833390,0.20878470000000002,0.20878470000000002
+v4,5,aggregate,phases.py,73,aggregate,208,0.5496632,1.0907636
+v4,5,aggregate,stats.py,12,update,833390,0.2823318,0.2823318
+v4,5,aggregate,stats.py,6,__init__,411,8.960000000000001e-05,8.960000000000001e-05
+v4,5,aggregate,~,0,<method 'get' of 'dict' objects>,833390,0.258679,0.258679
+v4,5,read,phases.py,46,read_batch,209,0.0007024,0.10443580000000001
+v4,5,read,~,0,<method 'tell' of '_io.BufferedReader' objects>,209,0.0021428000000000003,0.0021428000000000003
+v4,5,read,~,0,<method 'readlines' of '_io._IOBase' objects>,208,0.1014763,0.1014763
+v4,5,read,~,0,<built-in method builtins.min>,208,0.00011430000000000001,0.00011430000000000001
+v4,5,parse,phases.py,57,parse,208,0.8930722000000001,1.726963
+v4,5,parse,~,0,<method 'replace' of 'bytes' objects>,1001,0.0003713,0.0003713
+v4,5,parse,~,0,<method 'split' of 'bytes' objects>,833346,0.3020235,0.3020235
+v4,5,parse,~,0,<method 'get' of 'dict' objects>,833346,0.3072883,0.3072883
+v4,5,parse,~,0,<method 'append' of 'list' objects>,833346,0.2242077,0.2242077
+v4,5,aggregate,phases.py,73,aggregate,208,0.5368316000000001,1.0931021
+v4,5,aggregate,stats.py,12,update,833346,0.26628650000000004,0.26628650000000004
+v4,5,aggregate,stats.py,6,__init__,411,9.510000000000001e-05,9.510000000000001e-05
+v4,5,aggregate,~,0,<method 'get' of 'dict' objects>,833346,0.2898889,0.2898889
