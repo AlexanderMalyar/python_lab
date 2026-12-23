@@ -30,20 +30,16 @@ def split_chunks(path: Path, parts: int) -> list[tuple[int, int]]:
 def process_chunk(args: tuple[str, int, int]) -> dict[bytes, StationStats]:
     path, start, end = args
     stats: dict[bytes, StationStats] = {}
-    parsed: dict[bytes, float] = {}
     with open(path, "rb") as f:
         f.seek(start)
         remaining = end - start
         for line in f:
             remaining -= len(line)
             station, temp = line.split(b";")
-            value = parsed.get(temp)
-            if value is None:
-                value = parsed[temp] = float(temp)
             s = stats.get(station)                 
             if s is None:                          
                 s = stats[station] = StationStats()
-            s.update(value)
+            s.update(temp)
             if remaining <= 0:
                 break
     return stats
@@ -65,8 +61,8 @@ def main() -> None:
                 else:
                     result[station] = s
     end_result = {name.decode("utf-8"): s for name, s in result.items()}
-    for station in sorted(result):
-        print(f"{station};{result[station]!r}")
+    for station in sorted(end_result):
+        print(f"{station};{end_result[station]!r}")
 
 if __name__ == "__main__":
     main()

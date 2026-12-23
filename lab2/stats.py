@@ -9,8 +9,11 @@ class StationStats:
         self._total = 0
         self._count = 0
 
-    def update(self, value: float) -> None:
-        value = round(value * 10)
+    def update(self, value: bytes | int | float) -> None:
+        if isinstance(value, bytes):
+            value = int(value.replace(b".", b""))
+        else:
+            value = round(value * 10)
         if value < self._min:
             self._min = value
         if value > self._max:
