@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+work/
+!server.csv
+!raw/
+!raw/*.csv
+!raw/machine.txt
+!plots/
+!plots/*.png
