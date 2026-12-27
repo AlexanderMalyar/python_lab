@@ -1,0 +1,4 @@
+13th Gen Intel(R) Core(TM) i5-13420H
+Ядра и потоки 8 12
+ОЗУ, ГиБ 15.6
+Windows-11-10.0.26300-SP0 Python 3.13.18
