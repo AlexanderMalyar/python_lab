@@ -134,18 +134,36 @@ axes[2].text(.5, 0, "нет полной версии", ha="center",
 fig.suptitle("Что даёт класс со слотами?   ·   Чёрная черта — медиана", weight="bold")
 save(fig, "classes")
 
-# 8. Изменение относительно 10 станций той же версии
-fig, ax = plt.subplots(figsize=(8, 4.2), layout="constrained")
-for v, c, marker in [("list", blue, "o"), ("bytes", orange, "s")]:
-    q = a.relative.loc[v]
+# 8. Как меняется время при росте числа станций
+fig, axes = plt.subplots(1, 2, figsize=(10, 4.5), sharey=True, layout="constrained")
+
+for ax, version, color in zip(axes, ["list", "bytes"], [blue, orange]):
+    q = a.relative.loc[version]
     y = q["median"]
-    ax.errorbar(q.index, y, yerr=[y-q.q1, q.q3-y], capsize=4, color=c, marker=marker, label=v)
-ax.set_xticks([10, 50, 100, 200, 411])
-ax.axhline(0, color="gray", ls="--", lw=1)
-ax.set(title="Как влияет число станций на 1 млн строк?",
-       xlabel="Количество станций", ylabel="Изменение к 10 станциям, %")
-ax.legend()
-ax.grid(alpha=.18)
+    x = range(len(q))
+
+    ax.axhline(0, color="gray", ls="--", lw=1)
+    ax.errorbar(x, y, yerr=[y - q.q1, q.q3 - y],
+                fmt="o", color=color, capsize=5, lw=2)
+
+    for i, value in enumerate(y):
+        label = f"{value:+.2f}%".replace(".", ",")
+        if abs(value) < 0.005:
+            label = "0%" if i == 0 else "≈0%"
+        if value < -0.005:
+            ax.text(i, q.q1.iloc[i] - 0.6, label, ha="center", va="top", color=color)
+        else:
+            ax.text(i, q.q3.iloc[i] + 0.6, label, ha="center", color=color)
+
+    ax.set_xticks(x, q.index)
+    ax.set_title(version, color=color)
+    ax.set_xlabel("Число станций")
+    ax.margins(x=0.15, y=0.2)
+    ax.grid(axis="y", alpha=0.2)
+
+axes[0].set_ylabel("Изменение времени, %")
+fig.suptitle("Как число станций влияет на обработку 1 млн строк?", weight="bold")
+fig.supxlabel("0% — медиана при 10 станциях. Выше — медленнее. Отрезки показывают средние 50% замеров.", fontsize=10)
 save(fig, "stations")
 
 # 9. Доли посчитаны внутри каждого запуска
