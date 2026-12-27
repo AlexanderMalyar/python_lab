@@ -106,15 +106,27 @@ ax.set(title="Что меняется при переходе от bytes к pool
        xlabel="Отношение pool / bytes   ·   зелёный < 1   ·   коричневый > 1")
 save(fig, "tradeoff")
 
-# 6. Каждая точка — отдельный полный запуск
-fig, ax = plt.subplots(figsize=(8.7, 4.4), layout="constrained")
-for (kib, d), marker, c in zip(a.full.groupby("block"), "o^sDPX", colors + ["#6e7636", "#9d3d64"]):
-    label = f"{kib} КиБ" if kib else "Построчно"
-    ax.scatter(d.rss, d.wall, marker=marker, s=60, color=c, alpha=.78, label=label)
-ax.set(xlabel="Пик суммарного RSS, МиБ", ylabel="Время запуска, с",
-       title="10 млн строк  ·  где меньше времени и памяти?")
-ax.legend(loc="upper left", bbox_to_anchor=(1, 1), frameon=False, fontsize=10)
-ax.grid(alpha=.18)
+# 6. Время и память для каждого размера блока
+fig, ax = plt.subplots(figsize=(10, 4.7), layout="constrained")
+palette = [blue, orange, green, purple, "#85731c"]
+
+for (kib, d), color in zip(a.full.groupby("block"), palette):
+    t = d.wall.median()
+    peak = d.rss.max()
+    label = f"{kib} КиБ   ·   {t:.3f} с".replace(".", ",")
+
+    ax.scatter(d.rss, d.wall, s=42, color=color, alpha=0.45)
+    ax.scatter(peak, t, s=145, marker="D", color=color,
+               edgecolor="white", linewidth=1.2, zorder=3, label=label)
+
+ax.set_title("10 млн строк  ·  какой блок выбрать по времени и памяти?")
+ax.set_xlabel("Пик суммарного RSS, МиБ")
+ax.set_ylabel("Время, с")
+ax.legend(title="Блок и медиана времени", loc="center left",
+          bbox_to_anchor=(1, 0.5), frameon=False, labelspacing=1.2)
+ax.grid(alpha=0.2)
+fig.supxlabel("Круг — один запуск. Ромб — медиана времени и максимальный пик RSS для блока.",
+              fontsize=10)
 save(fig, "blocks")
 
 # 7. Сопоставление микротеста и файла
