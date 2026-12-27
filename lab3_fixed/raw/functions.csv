@@ -1,0 +1,1066 @@
+version,run,phase,func,ncalls,tottime,cumtime
+list,1,read,read,2443,0.6676557000000001,0.6920983
+list,1,read,decode,12577,0.0112566,0.024442600000000002
+list,1,read,<built-in method _codecs.utf_8_decode>,12577,0.013186000000000002,0.013186000000000002
+list,1,parse,parse,2442,9.141670300000001,14.278693400000002
+list,1,parse,<method 'append' of 'list' objects>,10000000,1.4482144000000001,1.4482144000000001
+list,1,parse,<method 'split' of 'str' objects>,10000000,2.0321326,2.0321326
+list,1,parse,<method 'strip' of 'str' objects>,10000000,1.6566761,1.6566761
+list,1,update,update,2442,5.3832808000000005,7.7444417
+list,1,update,<built-in method builtins.max>,9999589,1.1707093000000002,1.1707093000000002
+list,1,update,<built-in method builtins.min>,9999589,1.1904516,1.1904516
+list,1,print,output,1,0.0009178000000000001,0.0024035000000000003
+list,1,print,<built-in method math.floor>,411,7.890000000000001e-05,7.890000000000001e-05
+list,1,print,<built-in method builtins.print>,411,0.0013065000000000002,0.0013065000000000002
+list,1,print,<built-in method builtins.sorted>,1,0.00010030000000000001,0.00010030000000000001
+list,2,read,read,2443,0.6742435,0.6986733
+list,2,read,decode,12577,0.011218800000000001,0.0244298
+list,2,read,<built-in method _codecs.utf_8_decode>,12577,0.013211,0.013211
+list,2,parse,parse,2442,8.979396900000001,14.064449900000001
+list,2,parse,<method 'append' of 'list' objects>,10000000,1.4380867000000002,1.4380867000000002
+list,2,parse,<method 'split' of 'str' objects>,10000000,2.0177273000000002,2.0177273000000002
+list,2,parse,<method 'strip' of 'str' objects>,10000000,1.629239,1.629239
+list,2,update,update,2442,5.1459855,7.445088500000001
+list,2,update,<built-in method builtins.max>,9999589,1.1397351,1.1397351
+list,2,update,<built-in method builtins.min>,9999589,1.1593679000000001,1.1593679000000001
+list,2,print,output,1,0.0004711,0.0012015
+list,2,print,<built-in method math.floor>,411,4.1400000000000003e-05,4.1400000000000003e-05
+list,2,print,<built-in method builtins.print>,411,0.0006287,0.0006287
+list,2,print,<built-in method builtins.sorted>,1,6.03e-05,6.03e-05
+list,3,read,read,2443,0.6552992000000001,0.679531
+list,3,read,decode,12577,0.011599900000000002,0.0242318
+list,3,read,<built-in method _codecs.utf_8_decode>,12577,0.012631900000000001,0.012631900000000001
+list,3,parse,parse,2442,9.0734594,14.1685677
+list,3,parse,<method 'append' of 'list' objects>,10000000,1.436234,1.436234
+list,3,parse,<method 'split' of 'str' objects>,10000000,2.0136127,2.0136127
+list,3,parse,<method 'strip' of 'str' objects>,10000000,1.6452616000000002,1.6452616000000002
+list,3,update,update,2442,5.2715927,7.586200900000001
+list,3,update,<built-in method builtins.max>,9999589,1.1475929,1.1475929
+list,3,update,<built-in method builtins.min>,9999589,1.1670153,1.1670153
+list,3,print,output,1,0.0008152000000000001,0.0020294
+list,3,print,<built-in method math.floor>,411,6.77e-05,6.77e-05
+list,3,print,<built-in method builtins.print>,411,0.0010448,0.0010448
+list,3,print,<built-in method builtins.sorted>,1,0.0001017,0.0001017
+list,4,read,read,2443,0.7122166000000001,0.7376475
+list,4,read,decode,12577,0.011651100000000001,0.025430900000000003
+list,4,read,<built-in method _codecs.utf_8_decode>,12577,0.0137798,0.0137798
+list,4,parse,parse,2442,9.3075313,14.565216900000001
+list,4,parse,<method 'append' of 'list' objects>,10000000,1.5004438,1.5004438
+list,4,parse,<method 'split' of 'str' objects>,10000000,2.0620369000000003,2.0620369000000003
+list,4,parse,<method 'strip' of 'str' objects>,10000000,1.6952049,1.6952049
+list,4,update,update,2442,5.403231600000001,7.7731197000000005
+list,4,update,<built-in method builtins.max>,9999589,1.1733327,1.1733327
+list,4,update,<built-in method builtins.min>,9999589,1.1965554,1.1965554
+list,4,print,output,1,0.0008281,0.0019325000000000002
+list,4,print,<built-in method math.floor>,411,6.52e-05,6.52e-05
+list,4,print,<built-in method builtins.print>,411,0.0009587,0.0009587
+list,4,print,<built-in method builtins.sorted>,1,8.05e-05,8.05e-05
+list,5,read,read,2443,0.7148631000000001,0.7404462
+list,5,read,decode,12577,0.011815,0.0255831
+list,5,read,<built-in method _codecs.utf_8_decode>,12577,0.0137681,0.0137681
+list,5,parse,parse,2442,9.324542300000001,14.5946402
+list,5,parse,<method 'append' of 'list' objects>,10000000,1.5011031000000001,1.5011031000000001
+list,5,parse,<method 'split' of 'str' objects>,10000000,2.0724097,2.0724097
+list,5,parse,<method 'strip' of 'str' objects>,10000000,1.6965851,1.6965851
+list,5,update,update,2442,5.4305574000000005,7.8166529
+list,5,update,<built-in method builtins.max>,9999589,1.1857577000000001,1.1857577000000001
+list,5,update,<built-in method builtins.min>,9999589,1.2003378,1.2003378
+list,5,print,output,1,0.0008601,0.0021889
+list,5,print,<built-in method math.floor>,411,7.87e-05,7.87e-05
+list,5,print,<built-in method builtins.print>,411,0.0011391,0.0011391
+list,5,print,<built-in method builtins.sorted>,1,0.000111,0.000111
+class,1,read,read,2443,0.6879682,0.7130159
+class,1,read,decode,12577,0.011772000000000001,0.025047700000000003
+class,1,read,<built-in method _codecs.utf_8_decode>,12577,0.013275700000000001,0.013275700000000001
+class,1,parse,parse,2442,9.2366512,14.461177900000001
+class,1,parse,<method 'append' of 'list' objects>,10000000,1.4751734,1.4751734
+class,1,parse,<method 'split' of 'str' objects>,10000000,2.0735345,2.0735345
+class,1,parse,<method 'strip' of 'str' objects>,10000000,1.6758188,1.6758188
+class,1,update,update,2442,4.1847621,7.846026800000001
+class,1,update,__init__,411,5.75e-05,5.75e-05
+class,1,update,update,10000000,1.8798334,1.8798334
+class,1,update,<method 'get' of 'dict' objects>,10000000,1.7813738000000001,1.7813738000000001
+class,1,print,output,1,0.00029370000000000004,0.0016203
+class,1,print,__repr__,411,0.0004783,0.0005719000000000001
+class,1,print,mean,411,4.9500000000000004e-05,4.9500000000000004e-05
+class,1,print,<built-in method math.floor>,411,4.41e-05,4.41e-05
+class,1,print,<built-in method builtins.isinstance>,411,5.0400000000000005e-05,5.0400000000000005e-05
+class,1,print,<built-in method builtins.print>,411,0.0006387000000000001,0.0006387000000000001
+class,1,print,<built-in method builtins.sorted>,1,6.560000000000001e-05,6.560000000000001e-05
+class,2,read,read,2443,0.6733611,0.6979328
+class,2,read,decode,12577,0.0114131,0.024571700000000002
+class,2,read,<built-in method _codecs.utf_8_decode>,12577,0.013158600000000001,0.013158600000000001
+class,2,parse,parse,2442,9.2619928,14.468333200000002
+class,2,parse,<method 'append' of 'list' objects>,10000000,1.4694341000000002,1.4694341000000002
+class,2,parse,<method 'split' of 'str' objects>,10000000,2.0623065,2.0623065
+class,2,parse,<method 'strip' of 'str' objects>,10000000,1.6745998000000002,1.6745998000000002
+class,2,update,update,2442,4.1803011,7.8431132
+class,2,update,__init__,411,6.220000000000001e-05,6.220000000000001e-05
+class,2,update,update,10000000,1.894967,1.894967
+class,2,update,<method 'get' of 'dict' objects>,10000000,1.7677829,1.7677829
+class,2,print,output,1,0.0003152,0.0017025
+class,2,print,__repr__,411,0.0004903,0.0005897000000000001
+class,2,print,mean,411,5.39e-05,5.39e-05
+class,2,print,<built-in method math.floor>,411,4.55e-05,4.55e-05
+class,2,print,<built-in method builtins.isinstance>,411,5.64e-05,5.64e-05
+class,2,print,<built-in method builtins.print>,411,0.0006752,0.0006752
+class,2,print,<built-in method builtins.sorted>,1,6.6e-05,6.6e-05
+class,3,read,read,2443,0.6857193,0.7111626000000001
+class,3,read,decode,12577,0.0117257,0.025443300000000002
+class,3,read,<built-in method _codecs.utf_8_decode>,12577,0.013717600000000002,0.013717600000000002
+class,3,parse,parse,2442,9.3068781,14.5293214
+class,3,parse,<method 'append' of 'list' objects>,10000000,1.4727656,1.4727656
+class,3,parse,<method 'split' of 'str' objects>,10000000,2.0568325,2.0568325
+class,3,parse,<method 'strip' of 'str' objects>,10000000,1.6928452,1.6928452
+class,3,update,update,2442,4.1920244,7.8925656
+class,3,update,__init__,411,0.0001295,0.0001295
+class,3,update,update,10000000,1.9049158000000002,1.9049158000000002
+class,3,update,<method 'get' of 'dict' objects>,10000000,1.7954959000000001,1.7954959000000001
+class,3,print,output,1,0.00029600000000000004,0.0016211
+class,3,print,__repr__,411,0.0004668,0.0005625000000000001
+class,3,print,mean,411,5.1000000000000006e-05,5.1000000000000006e-05
+class,3,print,<built-in method math.floor>,411,4.47e-05,4.47e-05
+class,3,print,<built-in method builtins.isinstance>,411,5.25e-05,5.25e-05
+class,3,print,<built-in method builtins.print>,411,0.0006498000000000001,0.0006498000000000001
+class,3,print,<built-in method builtins.sorted>,1,6.03e-05,6.03e-05
+class,4,read,read,2443,0.6953204000000001,0.7198588
+class,4,read,decode,12577,0.0113948,0.024538400000000002
+class,4,read,<built-in method _codecs.utf_8_decode>,12577,0.0131436,0.0131436
+class,4,parse,parse,2442,9.027415000000001,14.1207291
+class,4,parse,<method 'append' of 'list' objects>,10000000,1.4620015000000002,1.4620015000000002
+class,4,parse,<method 'split' of 'str' objects>,10000000,1.9958712,1.9958712
+class,4,parse,<method 'strip' of 'str' objects>,10000000,1.6354414000000002,1.6354414000000002
+class,4,update,update,2442,4.0786619,7.6600505000000005
+class,4,update,__init__,411,6.110000000000001e-05,6.110000000000001e-05
+class,4,update,update,10000000,1.8610938000000001,1.8610938000000001
+class,4,update,<method 'get' of 'dict' objects>,10000000,1.7202337,1.7202337
+class,4,print,output,1,0.0005002,0.0027658
+class,4,print,__repr__,411,0.0007976000000000001,0.0009644
+class,4,print,mean,411,9.38e-05,9.38e-05
+class,4,print,<built-in method math.floor>,411,7.3e-05,7.3e-05
+class,4,print,<built-in method builtins.isinstance>,411,8.850000000000001e-05,8.850000000000001e-05
+class,4,print,<built-in method builtins.print>,411,0.0011196000000000001,0.0011196000000000001
+class,4,print,<built-in method builtins.sorted>,1,9.31e-05,9.31e-05
+class,5,read,read,2443,0.7023771000000001,0.7279385
+class,5,read,decode,12577,0.0120199,0.0255614
+class,5,read,<built-in method _codecs.utf_8_decode>,12577,0.013541500000000001,0.013541500000000001
+class,5,parse,parse,2442,9.3989942,14.714202
+class,5,parse,<method 'append' of 'list' objects>,10000000,1.5133873,1.5133873
+class,5,parse,<method 'split' of 'str' objects>,10000000,2.0990049,2.0990049
+class,5,parse,<method 'strip' of 'str' objects>,10000000,1.7028156,1.7028156
+class,5,update,update,2442,4.2295439,7.925669900000001
+class,5,update,__init__,411,5.8200000000000005e-05,5.8200000000000005e-05
+class,5,update,update,10000000,1.904735,1.904735
+class,5,update,<method 'get' of 'dict' objects>,10000000,1.7913328000000002,1.7913328000000002
+class,5,print,output,1,0.0004912,0.0027065
+class,5,print,__repr__,411,0.0007724,0.0009349
+class,5,print,mean,411,8.89e-05,8.89e-05
+class,5,print,<built-in method math.floor>,411,7.36e-05,7.36e-05
+class,5,print,<built-in method builtins.isinstance>,411,8.49e-05,8.49e-05
+class,5,print,<built-in method builtins.print>,411,0.0010881,0.0010881
+class,5,print,<built-in method builtins.sorted>,1,0.00010740000000000001,0.00010740000000000001
+bytes,1,read,read,2443,0.5004208,0.5004208
+bytes,1,parse,parse,2442,7.2229467000000005,12.6335051
+bytes,1,parse,<method 'replace' of 'bytes' objects>,1001,0.00021960000000000003,0.00021960000000000003
+bytes,1,parse,<method 'split' of 'bytes' objects>,10000000,1.9749718,1.9749718
+bytes,1,parse,<method 'get' of 'dict' objects>,10000000,2.0077057000000003,2.0077057000000003
+bytes,1,parse,<method 'append' of 'list' objects>,10000000,1.4276613,1.4276613
+bytes,1,update,update,2442,4.3220036,8.10937
+bytes,1,update,__init__,411,5.8200000000000005e-05,5.8200000000000005e-05
+bytes,1,update,update,10000000,2.0240527,2.0240527
+bytes,1,update,<method 'get' of 'dict' objects>,10000000,1.7632555,1.7632555
+bytes,1,print,output,1,0.0005877,0.0023582
+bytes,1,print,__repr__,411,0.0005533000000000001,0.0005533000000000001
+bytes,1,print,<method 'decode' of 'bytes' objects>,411,9.530000000000001e-05,9.530000000000001e-05
+bytes,1,print,<built-in method builtins.isinstance>,411,5.9900000000000006e-05,5.9900000000000006e-05
+bytes,1,print,<built-in method builtins.print>,411,0.0009580000000000001,0.0009580000000000001
+bytes,1,print,<built-in method builtins.sorted>,1,0.00010400000000000001,0.00010400000000000001
+bytes,2,read,read,2443,0.5118547,0.5118547
+bytes,2,parse,parse,2442,7.2118086,12.643406500000001
+bytes,2,parse,<method 'replace' of 'bytes' objects>,1001,0.00023980000000000003,0.00023980000000000003
+bytes,2,parse,<method 'split' of 'bytes' objects>,10000000,1.9802983,1.9802983
+bytes,2,parse,<method 'get' of 'dict' objects>,10000000,2.0176364,2.0176364
+bytes,2,parse,<method 'append' of 'list' objects>,10000000,1.4334234000000001,1.4334234000000001
+bytes,2,update,update,2442,4.338138600000001,8.1548563
+bytes,2,update,__init__,411,5.7700000000000007e-05,5.7700000000000007e-05
+bytes,2,update,update,10000000,2.0387984,2.0387984
+bytes,2,update,<method 'get' of 'dict' objects>,10000000,1.7778616,1.7778616
+bytes,2,print,output,1,0.0003726,0.0015692000000000002
+bytes,2,print,__repr__,411,0.0003691,0.0003691
+bytes,2,print,<method 'decode' of 'bytes' objects>,411,6.59e-05,6.59e-05
+bytes,2,print,<built-in method builtins.isinstance>,411,4.1400000000000003e-05,4.1400000000000003e-05
+bytes,2,print,<built-in method builtins.print>,411,0.0006490000000000001,0.0006490000000000001
+bytes,2,print,<built-in method builtins.sorted>,1,7.120000000000001e-05,7.120000000000001e-05
+bytes,3,read,read,2443,0.5333802000000001,0.5333802000000001
+bytes,3,parse,parse,2442,7.3553546,12.9023746
+bytes,3,parse,<method 'replace' of 'bytes' objects>,1001,0.0002168,0.0002168
+bytes,3,parse,<method 'split' of 'bytes' objects>,10000000,2.0116167000000003,2.0116167000000003
+bytes,3,parse,<method 'get' of 'dict' objects>,10000000,2.0668258,2.0668258
+bytes,3,parse,<method 'append' of 'list' objects>,10000000,1.4683607,1.4683607
+bytes,3,update,update,2442,4.3742163000000005,8.2533945
+bytes,3,update,__init__,411,5.7100000000000006e-05,5.7100000000000006e-05
+bytes,3,update,update,10000000,2.0723493,2.0723493
+bytes,3,update,<method 'get' of 'dict' objects>,10000000,1.8067718000000001,1.8067718000000001
+bytes,3,print,output,1,0.00036540000000000005,0.0015619000000000002
+bytes,3,print,__repr__,411,0.0003734,0.0003734
+bytes,3,print,<method 'decode' of 'bytes' objects>,411,6.730000000000001e-05,6.730000000000001e-05
+bytes,3,print,<built-in method builtins.isinstance>,411,4.2300000000000005e-05,4.2300000000000005e-05
+bytes,3,print,<built-in method builtins.print>,411,0.0006421,0.0006421
+bytes,3,print,<built-in method builtins.sorted>,1,7.14e-05,7.14e-05
+bytes,4,read,read,2443,0.5292159000000001,0.5292159000000001
+bytes,4,parse,parse,2442,7.2430512,12.677698600000001
+bytes,4,parse,<method 'replace' of 'bytes' objects>,1001,0.0002202,0.0002202
+bytes,4,parse,<method 'split' of 'bytes' objects>,10000000,1.9766628000000002,1.9766628000000002
+bytes,4,parse,<method 'get' of 'dict' objects>,10000000,2.0070273000000003,2.0070273000000003
+bytes,4,parse,<method 'append' of 'list' objects>,10000000,1.4507371,1.4507371
+bytes,4,update,update,2442,4.302540400000001,8.135865
+bytes,4,update,__init__,411,5.3700000000000004e-05,5.3700000000000004e-05
+bytes,4,update,update,10000000,2.0257205000000003,2.0257205000000003
+bytes,4,update,<method 'get' of 'dict' objects>,10000000,1.8075504000000002,1.8075504000000002
+bytes,4,print,output,1,0.0006271,0.0027646000000000003
+bytes,4,print,__repr__,411,0.0008159,0.0008159
+bytes,4,print,<method 'decode' of 'bytes' objects>,411,0.0001089,0.0001089
+bytes,4,print,<built-in method builtins.isinstance>,411,7.170000000000001e-05,7.170000000000001e-05
+bytes,4,print,<built-in method builtins.print>,411,0.0010385000000000001,0.0010385000000000001
+bytes,4,print,<built-in method builtins.sorted>,1,0.00010250000000000001,0.00010250000000000001
+bytes,5,read,read,2443,0.5124734000000001,0.5124734000000001
+bytes,5,parse,parse,2442,7.381634600000001,12.902575
+bytes,5,parse,<method 'replace' of 'bytes' objects>,1001,0.0004173,0.0004173
+bytes,5,parse,<method 'split' of 'bytes' objects>,10000000,2.0165236,2.0165236
+bytes,5,parse,<method 'get' of 'dict' objects>,10000000,2.0488503000000002,2.0488503000000002
+bytes,5,parse,<method 'append' of 'list' objects>,10000000,1.4551492000000001,1.4551492000000001
+bytes,5,update,update,2442,4.3790001,8.2415006
+bytes,5,update,__init__,411,9.14e-05,9.14e-05
+bytes,5,update,update,10000000,2.0676283,2.0676283
+bytes,5,update,<method 'get' of 'dict' objects>,10000000,1.7947808,1.7947808
+bytes,5,print,output,1,0.00043210000000000004,0.0018294000000000001
+bytes,5,print,__repr__,411,0.0004337,0.0004337
+bytes,5,print,<method 'decode' of 'bytes' objects>,411,7.460000000000001e-05,7.460000000000001e-05
+bytes,5,print,<built-in method builtins.isinstance>,411,4.86e-05,4.86e-05
+bytes,5,print,<built-in method builtins.print>,411,0.0007535,0.0007535
+bytes,5,print,<built-in method builtins.sorted>,1,8.690000000000001e-05,8.690000000000001e-05
+pool,1,read,read,132,0.0004672,0.07599070000000001
+pool,1,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0014049000000000002,0.0014049000000000002
+pool,1,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0739793,0.0739793
+pool,1,read,<built-in method builtins.max>,131,5.47e-05,5.47e-05
+pool,1,read,<built-in method builtins.min>,131,8.460000000000001e-05,8.460000000000001e-05
+pool,1,parse,parse,131,0.7559904000000001,1.2594097000000002
+pool,1,parse,<method 'split' of 'bytes' objects>,833318,0.3029231,0.3029231
+pool,1,parse,<method 'append' of 'list' objects>,833318,0.2004962,0.2004962
+pool,1,update,update,131,0.6162661,2.0667546000000003
+pool,1,update,update,833318,0.8661922000000001,1.1665885
+pool,1,update,__init__,411,0.0008295,0.0008295
+pool,1,update,<method 'replace' of 'bytes' objects>,833318,0.3003963,0.3003963
+pool,1,update,<method 'get' of 'dict' objects>,833318,0.2830705,0.2830705
+pool,1,read,read,132,0.0004715,0.0663915
+pool,1,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013800000000000002,0.0013800000000000002
+pool,1,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0643986,0.0643986
+pool,1,read,<built-in method builtins.max>,131,6.050000000000001e-05,6.050000000000001e-05
+pool,1,read,<built-in method builtins.min>,131,8.09e-05,8.09e-05
+pool,1,parse,parse,131,0.699771,1.2059369
+pool,1,parse,<method 'split' of 'bytes' objects>,833275,0.2862308,0.2862308
+pool,1,parse,<method 'append' of 'list' objects>,833275,0.21993510000000002,0.21993510000000002
+pool,1,update,update,131,0.6428201,2.0799995
+pool,1,update,update,833275,0.8456251,1.1390883
+pool,1,update,__init__,411,9.860000000000001e-05,9.860000000000001e-05
+pool,1,update,<method 'replace' of 'bytes' objects>,833275,0.29346320000000004,0.29346320000000004
+pool,1,update,<method 'get' of 'dict' objects>,833275,0.2979925,0.2979925
+pool,1,read,read,132,0.0005185000000000001,0.0672476
+pool,1,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0018068000000000001,0.0018068000000000001
+pool,1,read,<method 'readlines' of '_io._IOBase' objects>,131,0.06477440000000001,0.06477440000000001
+pool,1,read,<built-in method builtins.max>,131,5.5900000000000004e-05,5.5900000000000004e-05
+pool,1,read,<built-in method builtins.min>,131,9.2e-05,9.2e-05
+pool,1,parse,parse,131,0.7227804,1.2314656000000002
+pool,1,parse,<method 'split' of 'bytes' objects>,833334,0.29898050000000004,0.29898050000000004
+pool,1,parse,<method 'append' of 'list' objects>,833334,0.20970470000000002,0.20970470000000002
+pool,1,update,update,131,0.6316908,2.0521267
+pool,1,update,update,833334,0.813648,1.1268229
+pool,1,update,__init__,411,9.520000000000001e-05,9.520000000000001e-05
+pool,1,update,<method 'replace' of 'bytes' objects>,833334,0.31317490000000003,0.31317490000000003
+pool,1,update,<method 'get' of 'dict' objects>,833334,0.2935178,0.2935178
+pool,1,read,read,132,0.0005306,0.08034440000000001
+pool,1,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0017375000000000001,0.0017375000000000001
+pool,1,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0779307,0.0779307
+pool,1,read,<built-in method builtins.max>,131,5.5900000000000004e-05,5.5900000000000004e-05
+pool,1,read,<built-in method builtins.min>,131,8.970000000000001e-05,8.970000000000001e-05
+pool,1,parse,parse,131,0.7414443000000001,1.2625870000000001
+pool,1,parse,<method 'split' of 'bytes' objects>,833408,0.30062730000000004,0.30062730000000004
+pool,1,parse,<method 'append' of 'list' objects>,833408,0.2205154,0.2205154
+pool,1,update,update,131,0.6579946000000001,2.078437
+pool,1,update,update,833408,0.7881377,1.1162658
+pool,1,update,__init__,411,9.7e-05,9.7e-05
+pool,1,update,<method 'replace' of 'bytes' objects>,833408,0.32812810000000003,0.32812810000000003
+pool,1,update,<method 'get' of 'dict' objects>,833408,0.3040796,0.3040796
+pool,1,read,read,132,0.0005064000000000001,0.0791274
+pool,1,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.001577,0.001577
+pool,1,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0769079,0.0769079
+pool,1,read,<built-in method builtins.max>,131,5.42e-05,5.42e-05
+pool,1,read,<built-in method builtins.min>,131,8.19e-05,8.19e-05
+pool,1,parse,parse,131,0.7169148000000001,1.2100190000000002
+pool,1,parse,<method 'split' of 'bytes' objects>,833349,0.2803932,0.2803932
+pool,1,parse,<method 'append' of 'list' objects>,833349,0.212711,0.212711
+pool,1,update,update,131,0.6361024000000001,2.0205406
+pool,1,update,update,833349,0.7905254,1.082175
+pool,1,update,__init__,411,0.00014570000000000002,0.00014570000000000002
+pool,1,update,<method 'replace' of 'bytes' objects>,833349,0.2916496,0.2916496
+pool,1,update,<method 'get' of 'dict' objects>,833349,0.30211750000000004,0.30211750000000004
+pool,1,read,read,132,0.0004492,0.07262060000000001
+pool,1,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0012666,0.0012666
+pool,1,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0707716,0.0707716
+pool,1,read,<built-in method builtins.max>,131,5.5400000000000005e-05,5.5400000000000005e-05
+pool,1,read,<built-in method builtins.min>,131,7.780000000000001e-05,7.780000000000001e-05
+pool,1,parse,parse,131,0.7042138,1.1926326
+pool,1,parse,<method 'split' of 'bytes' objects>,833300,0.2751309,0.2751309
+pool,1,parse,<method 'append' of 'list' objects>,833300,0.2132879,0.2132879
+pool,1,update,update,131,0.6341387,1.9936036000000001
+pool,1,update,update,833300,0.7773012,1.0876054000000002
+pool,1,update,__init__,411,0.00010410000000000001,0.00010410000000000001
+pool,1,update,<method 'replace' of 'bytes' objects>,833300,0.31030420000000003,0.31030420000000003
+pool,1,update,<method 'get' of 'dict' objects>,833300,0.27175540000000004,0.27175540000000004
+pool,1,read,read,132,0.00044550000000000004,0.057326
+pool,1,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0012703,0.0012703
+pool,1,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0554757,0.0554757
+pool,1,read,<built-in method builtins.max>,131,5.42e-05,5.42e-05
+pool,1,read,<built-in method builtins.min>,131,8.03e-05,8.03e-05
+pool,1,parse,parse,131,0.7274847000000001,1.1991193
+pool,1,parse,<method 'split' of 'bytes' objects>,833270,0.27766280000000004,0.27766280000000004
+pool,1,parse,<method 'append' of 'list' objects>,833270,0.1939718,0.1939718
+pool,1,update,update,131,0.6645319000000001,2.0571629000000002
+pool,1,update,update,833270,0.8197806000000001,1.1248247
+pool,1,update,__init__,411,9.520000000000001e-05,9.520000000000001e-05
+pool,1,update,<method 'replace' of 'bytes' objects>,833270,0.30504410000000004,0.30504410000000004
+pool,1,update,<method 'get' of 'dict' objects>,833270,0.26771110000000004,0.26771110000000004
+pool,1,read,read,132,0.0005198000000000001,0.07363220000000001
+pool,1,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0016547,0.0016547
+pool,1,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0713068,0.0713068
+pool,1,read,<built-in method builtins.max>,131,5.9000000000000004e-05,5.9000000000000004e-05
+pool,1,read,<built-in method builtins.min>,131,9.190000000000001e-05,9.190000000000001e-05
+pool,1,parse,parse,131,0.7311508000000001,1.2368354000000001
+pool,1,parse,<method 'split' of 'bytes' objects>,833279,0.3058235,0.3058235
+pool,1,parse,<method 'append' of 'list' objects>,833279,0.1998611,0.1998611
+pool,1,update,update,131,0.6478686,2.0556039
+pool,1,update,update,833279,0.7960525,1.1127659
+pool,1,update,__init__,411,0.0001015,0.0001015
+pool,1,update,<method 'replace' of 'bytes' objects>,833279,0.31671340000000003,0.31671340000000003
+pool,1,update,<method 'get' of 'dict' objects>,833279,0.2948679,0.2948679
+pool,1,read,read,132,0.00048790000000000004,0.0652312
+pool,1,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0016692,0.0016692
+pool,1,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0629369,0.0629369
+pool,1,read,<built-in method builtins.max>,131,5.2900000000000005e-05,5.2900000000000005e-05
+pool,1,read,<built-in method builtins.min>,131,8.43e-05,8.43e-05
+pool,1,parse,parse,131,0.7000582000000001,1.2231453
+pool,1,parse,<method 'split' of 'bytes' objects>,833404,0.3088148,0.3088148
+pool,1,parse,<method 'append' of 'list' objects>,833404,0.21427230000000003,0.21427230000000003
+pool,1,update,update,131,0.6589091,2.0597515
+pool,1,update,update,833404,0.7987709000000001,1.1052751
+pool,1,update,__init__,411,9.99e-05,9.99e-05
+pool,1,update,<method 'replace' of 'bytes' objects>,833404,0.3065042,0.3065042
+pool,1,update,<method 'get' of 'dict' objects>,833404,0.2954674,0.2954674
+pool,1,read,read,132,0.00045220000000000004,0.07178280000000001
+pool,1,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013204,0.0013204
+pool,1,read,<method 'readlines' of '_io._IOBase' objects>,131,0.069874,0.069874
+pool,1,read,<built-in method builtins.max>,131,5.67e-05,5.67e-05
+pool,1,read,<built-in method builtins.min>,131,7.950000000000001e-05,7.950000000000001e-05
+pool,1,parse,parse,131,0.7268438,1.229502
+pool,1,parse,<method 'split' of 'bytes' objects>,833373,0.28085000000000004,0.28085000000000004
+pool,1,parse,<method 'append' of 'list' objects>,833373,0.2218082,0.2218082
+pool,1,update,update,131,0.6659808,2.0603290000000003
+pool,1,update,update,833373,0.807999,1.1028097000000001
+pool,1,update,__init__,411,9.850000000000001e-05,9.850000000000001e-05
+pool,1,update,<method 'replace' of 'bytes' objects>,833373,0.29481070000000004,0.29481070000000004
+pool,1,update,<method 'get' of 'dict' objects>,833373,0.29144000000000003,0.29144000000000003
+pool,1,read,read,132,0.00048300000000000003,0.070201
+pool,1,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013899000000000001,0.0013899000000000001
+pool,1,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0681501,0.0681501
+pool,1,read,<built-in method builtins.max>,131,8.88e-05,8.88e-05
+pool,1,read,<built-in method builtins.min>,131,8.92e-05,8.92e-05
+pool,1,parse,parse,131,0.7321383,1.2295158000000002
+pool,1,parse,<method 'split' of 'bytes' objects>,833360,0.2806515,0.2806515
+pool,1,parse,<method 'append' of 'list' objects>,833360,0.216726,0.216726
+pool,1,update,update,131,0.6349037000000001,2.0134254
+pool,1,update,update,833360,0.7828679000000001,1.0809231000000001
+pool,1,update,__init__,411,0.0001377,0.0001377
+pool,1,update,<method 'replace' of 'bytes' objects>,833360,0.2980552,0.2980552
+pool,1,update,<method 'get' of 'dict' objects>,833360,0.29746090000000003,0.29746090000000003
+pool,1,read,read,132,0.00044990000000000004,0.062024600000000006
+pool,1,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013203000000000002,0.0013203000000000002
+pool,1,read,<method 'readlines' of '_io._IOBase' objects>,131,0.060109600000000006,0.060109600000000006
+pool,1,read,<built-in method builtins.max>,131,5.89e-05,5.89e-05
+pool,1,read,<built-in method builtins.min>,131,8.59e-05,8.59e-05
+pool,1,parse,parse,131,0.7124563,1.1989394
+pool,1,parse,<method 'split' of 'bytes' objects>,833330,0.2783085,0.2783085
+pool,1,parse,<method 'append' of 'list' objects>,833330,0.20817460000000002,0.20817460000000002
+pool,1,update,update,131,0.6754076,2.0648657
+pool,1,update,update,833330,0.8038120000000001,1.0988589
+pool,1,update,__init__,411,0.00010020000000000001,0.00010020000000000001
+pool,1,update,<method 'replace' of 'bytes' objects>,833330,0.2950469,0.2950469
+pool,1,update,<method 'get' of 'dict' objects>,833330,0.290499,0.290499
+pool,1,update,merge,12,0.0018337000000000002,0.0031307
+pool,1,update,merge,4521,0.0012892000000000001,0.0012892000000000001
+pool,1,update,<method 'items' of 'dict' objects>,12,7.8e-06,7.8e-06
+pool,1,print,output,1,0.00041600000000000003,0.0017523
+pool,1,print,__repr__,411,0.00043040000000000005,0.00043040000000000005
+pool,1,print,<method 'decode' of 'bytes' objects>,411,7.890000000000001e-05,7.890000000000001e-05
+pool,1,print,<built-in method builtins.isinstance>,411,4.6500000000000005e-05,4.6500000000000005e-05
+pool,1,print,<built-in method builtins.print>,411,0.0006949,0.0006949
+pool,1,print,<built-in method builtins.sorted>,1,8.560000000000001e-05,8.560000000000001e-05
+pool,2,read,read,132,0.00045860000000000003,0.0860587
+pool,2,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.001345,0.001345
+pool,2,read,<method 'readlines' of '_io._IOBase' objects>,131,0.084111,0.084111
+pool,2,read,<built-in method builtins.max>,131,5.8800000000000006e-05,5.8800000000000006e-05
+pool,2,read,<built-in method builtins.min>,131,8.53e-05,8.53e-05
+pool,2,parse,parse,131,0.6951972000000001,1.2291077000000001
+pool,2,parse,<method 'split' of 'bytes' objects>,833330,0.3105679,0.3105679
+pool,2,parse,<method 'append' of 'list' objects>,833330,0.2233426,0.2233426
+pool,2,update,update,131,0.6678337000000001,2.0374328
+pool,2,update,update,833330,0.7786898000000001,1.0781222000000001
+pool,2,update,__init__,411,9.7e-05,9.7e-05
+pool,2,update,<method 'replace' of 'bytes' objects>,833330,0.29943240000000004,0.29943240000000004
+pool,2,update,<method 'get' of 'dict' objects>,833330,0.2913799,0.2913799
+pool,2,read,read,132,0.0004623,0.060621400000000006
+pool,2,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0014151,0.0014151
+pool,2,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0585986,0.0585986
+pool,2,read,<built-in method builtins.max>,131,5.78e-05,5.78e-05
+pool,2,read,<built-in method builtins.min>,131,8.76e-05,8.76e-05
+pool,2,parse,parse,131,0.7348642000000001,1.2314952000000001
+pool,2,parse,<method 'split' of 'bytes' objects>,833408,0.30171190000000003,0.30171190000000003
+pool,2,parse,<method 'append' of 'list' objects>,833408,0.1949191,0.1949191
+pool,2,update,update,131,0.667894,2.1113801000000003
+pool,2,update,update,833408,0.8338539,1.1317078
+pool,2,update,__init__,411,9.88e-05,9.88e-05
+pool,2,update,<method 'replace' of 'bytes' objects>,833408,0.2978539,0.2978539
+pool,2,update,<method 'get' of 'dict' objects>,833408,0.3116795,0.3116795
+pool,2,read,read,132,0.00043870000000000004,0.0569988
+pool,2,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0012852,0.0012852
+pool,2,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0551386,0.0551386
+pool,2,read,<built-in method builtins.max>,131,5.7600000000000004e-05,5.7600000000000004e-05
+pool,2,read,<built-in method builtins.min>,131,7.87e-05,7.87e-05
+pool,2,parse,parse,131,0.7186771000000001,1.1899247000000002
+pool,2,parse,<method 'split' of 'bytes' objects>,833300,0.28070700000000004,0.28070700000000004
+pool,2,parse,<method 'append' of 'list' objects>,833300,0.1905406,0.1905406
+pool,2,update,update,131,0.6483436,2.0596005
+pool,2,update,update,833300,0.7844271,1.1213062
+pool,2,update,__init__,411,9.95e-05,9.95e-05
+pool,2,update,<method 'replace' of 'bytes' objects>,833300,0.33687910000000004,0.33687910000000004
+pool,2,update,<method 'get' of 'dict' objects>,833300,0.28985120000000003,0.28985120000000003
+pool,2,read,read,132,0.00044510000000000003,0.0640854
+pool,2,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0012615,0.0012615
+pool,2,read,<method 'readlines' of '_io._IOBase' objects>,131,0.062241500000000005,0.062241500000000005
+pool,2,read,<built-in method builtins.max>,131,5.61e-05,5.61e-05
+pool,2,read,<built-in method builtins.min>,131,8.120000000000001e-05,8.120000000000001e-05
+pool,2,parse,parse,131,0.7633562,1.231838
+pool,2,parse,<method 'split' of 'bytes' objects>,833275,0.27140620000000004,0.27140620000000004
+pool,2,parse,<method 'append' of 'list' objects>,833275,0.19707560000000002,0.19707560000000002
+pool,2,update,update,131,0.6110533,2.0173255
+pool,2,update,update,833275,0.8171588000000001,1.1204618000000002
+pool,2,update,__init__,411,9.55e-05,9.55e-05
+pool,2,update,<method 'replace' of 'bytes' objects>,833275,0.30330300000000004,0.30330300000000004
+pool,2,update,<method 'get' of 'dict' objects>,833275,0.2857149,0.2857149
+pool,2,read,read,132,0.00043930000000000005,0.08458660000000001
+pool,2,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0012867,0.0012867
+pool,2,read,<method 'readlines' of '_io._IOBase' objects>,131,0.082718,0.082718
+pool,2,read,<built-in method builtins.max>,131,5.8800000000000006e-05,5.8800000000000006e-05
+pool,2,read,<built-in method builtins.min>,131,8.38e-05,8.38e-05
+pool,2,parse,parse,131,0.7324608,1.2168871
+pool,2,parse,<method 'split' of 'bytes' objects>,833373,0.2813736,0.2813736
+pool,2,parse,<method 'append' of 'list' objects>,833373,0.2030527,0.2030527
+pool,2,update,update,131,0.6671877,2.0650395
+pool,2,update,update,833373,0.8126754,1.1016254
+pool,2,update,__init__,411,0.00011080000000000001,0.00011080000000000001
+pool,2,update,<method 'replace' of 'bytes' objects>,833373,0.28895000000000004,0.28895000000000004
+pool,2,update,<method 'get' of 'dict' objects>,833373,0.29611560000000003,0.29611560000000003
+pool,2,read,read,132,0.00046110000000000004,0.057184000000000006
+pool,2,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013511,0.0013511
+pool,2,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0552273,0.0552273
+pool,2,read,<built-in method builtins.max>,131,5.8e-05,5.8e-05
+pool,2,read,<built-in method builtins.min>,131,8.65e-05,8.65e-05
+pool,2,parse,parse,131,0.731368,1.250529
+pool,2,parse,<method 'split' of 'bytes' objects>,833404,0.314477,0.314477
+pool,2,parse,<method 'append' of 'list' objects>,833404,0.204684,0.204684
+pool,2,update,update,131,0.6426752,2.1011054000000002
+pool,2,update,update,833404,0.8531524,1.1649498
+pool,2,update,__init__,411,9.48e-05,9.48e-05
+pool,2,update,<method 'replace' of 'bytes' objects>,833404,0.3117974,0.3117974
+pool,2,update,<method 'get' of 'dict' objects>,833404,0.2933856,0.2933856
+pool,2,update,merge,12,0.0019032,0.0032547
+pool,2,update,merge,4521,0.0013435,0.0013435
+pool,2,update,<method 'items' of 'dict' objects>,12,8.000000000000001e-06,8.000000000000001e-06
+pool,2,print,output,1,0.0007767000000000001,0.0033150000000000002
+pool,2,print,__repr__,411,0.0007886000000000001,0.0007886000000000001
+pool,2,print,<method 'decode' of 'bytes' objects>,411,0.0001463,0.0001463
+pool,2,print,<built-in method builtins.isinstance>,411,8.510000000000001e-05,8.510000000000001e-05
+pool,2,print,<built-in method builtins.print>,411,0.0013034000000000001,0.0013034000000000001
+pool,2,print,<built-in method builtins.sorted>,1,0.00021490000000000002,0.00021490000000000002
+pool,2,read,read,132,0.0005778000000000001,0.0782834
+pool,2,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0015611000000000002,0.0015611000000000002
+pool,2,read,<method 'readlines' of '_io._IOBase' objects>,131,0.07599750000000001,0.07599750000000001
+pool,2,read,<built-in method builtins.max>,131,5.64e-05,5.64e-05
+pool,2,read,<built-in method builtins.min>,131,9.06e-05,9.06e-05
+pool,2,parse,parse,131,0.7561143,1.2527872
+pool,2,parse,<method 'split' of 'bytes' objects>,833360,0.283567,0.283567
+pool,2,parse,<method 'append' of 'list' objects>,833360,0.21310590000000001,0.21310590000000001
+pool,2,update,update,131,0.6691873,2.1032806
+pool,2,update,update,833360,0.8286344000000001,1.1347342
+pool,2,update,__init__,411,0.00010530000000000001,0.00010530000000000001
+pool,2,update,<method 'replace' of 'bytes' objects>,833360,0.30609980000000003,0.30609980000000003
+pool,2,update,<method 'get' of 'dict' objects>,833360,0.2992538,0.2992538
+pool,2,read,read,132,0.0004398,0.059143600000000005
+pool,2,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0012465,0.0012465
+pool,2,read,<method 'readlines' of '_io._IOBase' objects>,131,0.05732400000000001,0.05732400000000001
+pool,2,read,<built-in method builtins.max>,131,5.4900000000000006e-05,5.4900000000000006e-05
+pool,2,read,<built-in method builtins.min>,131,7.840000000000001e-05,7.840000000000001e-05
+pool,2,parse,parse,131,0.7009553000000001,1.2150177
+pool,2,parse,<method 'split' of 'bytes' objects>,833334,0.30644770000000005,0.30644770000000005
+pool,2,parse,<method 'append' of 'list' objects>,833334,0.2076147,0.2076147
+pool,2,update,update,131,0.6446718,2.0343735
+pool,2,update,update,833334,0.8059501,1.1037041
+pool,2,update,__init__,411,8.970000000000001e-05,8.970000000000001e-05
+pool,2,update,<method 'replace' of 'bytes' objects>,833334,0.297754,0.297754
+pool,2,update,<method 'get' of 'dict' objects>,833334,0.2859079,0.2859079
+pool,2,read,read,132,0.0005014,0.07348220000000001
+pool,2,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0015480000000000001,0.0015480000000000001
+pool,2,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0712922,0.0712922
+pool,2,read,<built-in method builtins.max>,131,5.58e-05,5.58e-05
+pool,2,read,<built-in method builtins.min>,131,8.48e-05,8.48e-05
+pool,2,parse,parse,131,0.7534599000000001,1.2290022
+pool,2,parse,<method 'split' of 'bytes' objects>,833349,0.28067230000000004,0.28067230000000004
+pool,2,parse,<method 'append' of 'list' objects>,833349,0.19487000000000002,0.19487000000000002
+pool,2,update,update,131,0.6428865,2.0614124
+pool,2,update,update,833349,0.8230003,1.1306815000000001
+pool,2,update,__init__,411,9.6e-05,9.6e-05
+pool,2,update,<method 'replace' of 'bytes' objects>,833349,0.30768120000000004,0.30768120000000004
+pool,2,update,<method 'get' of 'dict' objects>,833349,0.2877484,0.2877484
+pool,2,read,read,132,0.0005439,0.0812211
+pool,2,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0018425000000000002,0.0018425000000000002
+pool,2,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0786853,0.0786853
+pool,2,read,<built-in method builtins.max>,131,5.5700000000000005e-05,5.5700000000000005e-05
+pool,2,read,<built-in method builtins.min>,131,9.37e-05,9.37e-05
+pool,2,parse,parse,131,0.7408096000000001,1.2418977
+pool,2,parse,<method 'split' of 'bytes' objects>,833279,0.2984659,0.2984659
+pool,2,parse,<method 'append' of 'list' objects>,833279,0.2026222,0.2026222
+pool,2,update,update,131,0.6317645000000001,2.0202553
+pool,2,update,update,833279,0.7921237000000001,1.0858016000000001
+pool,2,update,__init__,411,0.00011300000000000001,0.00011300000000000001
+pool,2,update,<method 'replace' of 'bytes' objects>,833279,0.2936779,0.2936779
+pool,2,update,<method 'get' of 'dict' objects>,833279,0.3025762,0.3025762
+pool,2,read,read,132,0.0004899,0.0775801
+pool,2,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0016231000000000002,0.0016231000000000002
+pool,2,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0753217,0.0753217
+pool,2,read,<built-in method builtins.max>,131,5.56e-05,5.56e-05
+pool,2,read,<built-in method builtins.min>,131,8.98e-05,8.98e-05
+pool,2,parse,parse,131,0.7134480000000001,1.188687
+pool,2,parse,<method 'split' of 'bytes' objects>,833270,0.2832577,0.2832577
+pool,2,parse,<method 'append' of 'list' objects>,833270,0.19198130000000002,0.19198130000000002
+pool,2,update,update,131,0.7047087000000001,2.1065138
+pool,2,update,update,833270,0.8200982,1.1135836000000001
+pool,2,update,__init__,411,9.59e-05,9.59e-05
+pool,2,update,<method 'replace' of 'bytes' objects>,833270,0.2934854,0.2934854
+pool,2,update,<method 'get' of 'dict' objects>,833270,0.28812560000000004,0.28812560000000004
+pool,2,read,read,132,0.0005359000000000001,0.0826563
+pool,2,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0017883,0.0017883
+pool,2,read,<method 'readlines' of '_io._IOBase' objects>,131,0.08017200000000001,0.08017200000000001
+pool,2,read,<built-in method builtins.max>,131,6.77e-05,6.77e-05
+pool,2,read,<built-in method builtins.min>,131,9.240000000000001e-05,9.240000000000001e-05
+pool,2,parse,parse,131,0.7787553,1.2810493
+pool,2,parse,<method 'split' of 'bytes' objects>,833318,0.290997,0.290997
+pool,2,parse,<method 'append' of 'list' objects>,833318,0.211297,0.211297
+pool,2,update,update,131,0.6391861000000001,2.0684555000000002
+pool,2,update,update,833318,0.8370403000000001,1.1315354
+pool,2,update,__init__,411,0.00012780000000000002,0.00012780000000000002
+pool,2,update,<method 'replace' of 'bytes' objects>,833318,0.2944951,0.2944951
+pool,2,update,<method 'get' of 'dict' objects>,833318,0.29760620000000004,0.29760620000000004
+pool,3,read,read,132,0.0007017000000000001,0.1099663
+pool,3,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0018827000000000002,0.0018827000000000002
+pool,3,read,<method 'readlines' of '_io._IOBase' objects>,131,0.10724070000000001,0.10724070000000001
+pool,3,read,<built-in method builtins.max>,131,5.6300000000000006e-05,5.6300000000000006e-05
+pool,3,read,<built-in method builtins.min>,131,8.49e-05,8.49e-05
+pool,3,parse,parse,131,0.7395651000000001,1.2301194
+pool,3,parse,<method 'split' of 'bytes' objects>,833330,0.2831906,0.2831906
+pool,3,parse,<method 'append' of 'list' objects>,833330,0.2073637,0.2073637
+pool,3,update,update,131,0.6412749000000001,2.0532142
+pool,3,update,update,833330,0.8356333,1.1165134
+pool,3,update,__init__,411,9.970000000000001e-05,9.970000000000001e-05
+pool,3,update,<method 'replace' of 'bytes' objects>,833330,0.2808801,0.2808801
+pool,3,update,<method 'get' of 'dict' objects>,833330,0.29532620000000004,0.29532620000000004
+pool,3,update,merge,12,0.0018238000000000002,0.0030769
+pool,3,update,merge,4521,0.0012452000000000001,0.0012452000000000001
+pool,3,update,<method 'items' of 'dict' objects>,12,7.9e-06,7.9e-06
+pool,3,print,output,1,0.0004484,0.0018662000000000002
+pool,3,print,__repr__,411,0.000482,0.000482
+pool,3,print,<method 'decode' of 'bytes' objects>,411,7.560000000000001e-05,7.560000000000001e-05
+pool,3,print,<built-in method builtins.isinstance>,411,4.94e-05,4.94e-05
+pool,3,print,<built-in method builtins.print>,411,0.0007224,0.0007224
+pool,3,print,<built-in method builtins.sorted>,1,8.840000000000001e-05,8.840000000000001e-05
+pool,3,read,read,132,0.00046780000000000004,0.0630429
+pool,3,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013440000000000001,0.0013440000000000001
+pool,3,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0610945,0.0610945
+pool,3,read,<built-in method builtins.max>,131,5.53e-05,5.53e-05
+pool,3,read,<built-in method builtins.min>,131,8.130000000000001e-05,8.130000000000001e-05
+pool,3,parse,parse,131,0.7380297,1.2504817000000001
+pool,3,parse,<method 'split' of 'bytes' objects>,833275,0.3099424,0.3099424
+pool,3,parse,<method 'append' of 'list' objects>,833275,0.2025096,0.2025096
+pool,3,update,update,131,0.6287365,2.0378957
+pool,3,update,update,833275,0.8249993000000001,1.1214984000000001
+pool,3,update,__init__,411,0.0001023,0.0001023
+pool,3,update,<method 'replace' of 'bytes' objects>,833275,0.2964991,0.2964991
+pool,3,update,<method 'get' of 'dict' objects>,833275,0.2875585,0.2875585
+pool,3,read,read,132,0.0004445,0.0655897
+pool,3,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0012338000000000002,0.0012338000000000002
+pool,3,read,<method 'readlines' of '_io._IOBase' objects>,131,0.06377780000000001,0.06377780000000001
+pool,3,read,<built-in method builtins.max>,131,5.6800000000000005e-05,5.6800000000000005e-05
+pool,3,read,<built-in method builtins.min>,131,7.680000000000001e-05,7.680000000000001e-05
+pool,3,parse,parse,131,0.6997974,1.2139452000000002
+pool,3,parse,<method 'split' of 'bytes' objects>,833373,0.30713650000000003,0.30713650000000003
+pool,3,parse,<method 'append' of 'list' objects>,833373,0.2070113,0.2070113
+pool,3,update,update,131,0.6749906,2.1207163
+pool,3,update,update,833373,0.8327844000000001,1.1421682
+pool,3,update,__init__,411,0.00010410000000000001,0.00010410000000000001
+pool,3,update,<method 'replace' of 'bytes' objects>,833373,0.30938380000000004,0.30938380000000004
+pool,3,update,<method 'get' of 'dict' objects>,833373,0.30345340000000004,0.30345340000000004
+pool,3,read,read,132,0.0004823,0.06198530000000001
+pool,3,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013169000000000002,0.0013169000000000002
+pool,3,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0600499,0.0600499
+pool,3,read,<built-in method builtins.max>,131,5.7900000000000005e-05,5.7900000000000005e-05
+pool,3,read,<built-in method builtins.min>,131,7.83e-05,7.83e-05
+pool,3,parse,parse,131,0.7296670000000001,1.2245384000000001
+pool,3,parse,<method 'split' of 'bytes' objects>,833408,0.2780887,0.2780887
+pool,3,parse,<method 'append' of 'list' objects>,833408,0.21678270000000002,0.21678270000000002
+pool,3,update,update,131,0.6819293000000001,2.0937288
+pool,3,update,update,833408,0.8006956000000001,1.0908956
+pool,3,update,__init__,411,0.0001418,0.0001418
+pool,3,update,<method 'replace' of 'bytes' objects>,833408,0.2902,0.2902
+pool,3,update,<method 'get' of 'dict' objects>,833408,0.3207621,0.3207621
+pool,3,read,read,132,0.00048080000000000003,0.0990481
+pool,3,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0016595000000000002,0.0016595000000000002
+pool,3,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0967591,0.0967591
+pool,3,read,<built-in method builtins.max>,131,6.31e-05,6.31e-05
+pool,3,read,<built-in method builtins.min>,131,8.560000000000001e-05,8.560000000000001e-05
+pool,3,parse,parse,131,0.7166179,1.2458834
+pool,3,parse,<method 'split' of 'bytes' objects>,833300,0.28990530000000003,0.28990530000000003
+pool,3,parse,<method 'append' of 'list' objects>,833300,0.23936020000000002,0.23936020000000002
+pool,3,update,update,131,0.656026,2.0314309
+pool,3,update,update,833300,0.7943807,1.0933571
+pool,3,update,__init__,411,9.84e-05,9.84e-05
+pool,3,update,<method 'replace' of 'bytes' objects>,833300,0.29897640000000003,0.29897640000000003
+pool,3,update,<method 'get' of 'dict' objects>,833300,0.2819494,0.2819494
+pool,3,read,read,132,0.00047210000000000004,0.0725882
+pool,3,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013322000000000002,0.0013322000000000002
+pool,3,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0706345,0.0706345
+pool,3,read,<built-in method builtins.max>,131,5.9000000000000004e-05,5.9000000000000004e-05
+pool,3,read,<built-in method builtins.min>,131,9.04e-05,9.04e-05
+pool,3,parse,parse,131,0.7285506,1.2280638000000001
+pool,3,parse,<method 'split' of 'bytes' objects>,833318,0.30489730000000004,0.30489730000000004
+pool,3,parse,<method 'append' of 'list' objects>,833318,0.1946159,0.1946159
+pool,3,update,update,131,0.6552325,2.0888438000000003
+pool,3,update,update,833318,0.8493825,1.1486965
+pool,3,update,__init__,411,0.0001553,0.0001553
+pool,3,update,<method 'replace' of 'bytes' objects>,833318,0.299314,0.299314
+pool,3,update,<method 'get' of 'dict' objects>,833318,0.2847595,0.2847595
+pool,3,read,read,132,0.00047500000000000005,0.06652100000000001
+pool,3,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013532000000000001,0.0013532000000000001
+pool,3,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0645481,0.0645481
+pool,3,read,<built-in method builtins.max>,131,5.8e-05,5.8e-05
+pool,3,read,<built-in method builtins.min>,131,8.67e-05,8.67e-05
+pool,3,parse,parse,131,0.7063061,1.2121522
+pool,3,parse,<method 'split' of 'bytes' objects>,833404,0.2975181,0.2975181
+pool,3,parse,<method 'append' of 'list' objects>,833404,0.208328,0.208328
+pool,3,update,update,131,0.6327589,2.0661643
+pool,3,update,update,833404,0.8218414,1.1214671
+pool,3,update,__init__,411,0.0001038,0.0001038
+pool,3,update,<method 'replace' of 'bytes' objects>,833404,0.2996257,0.2996257
+pool,3,update,<method 'get' of 'dict' objects>,833404,0.3118345,0.3118345
+pool,3,read,read,132,0.0004887,0.0690864
+pool,3,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0015185,0.0015185
+pool,3,read,<method 'readlines' of '_io._IOBase' objects>,131,0.06693650000000001,0.06693650000000001
+pool,3,read,<built-in method builtins.max>,131,5.75e-05,5.75e-05
+pool,3,read,<built-in method builtins.min>,131,8.520000000000001e-05,8.520000000000001e-05
+pool,3,parse,parse,131,0.7430483,1.2816365
+pool,3,parse,<method 'split' of 'bytes' objects>,833360,0.31519980000000003,0.31519980000000003
+pool,3,parse,<method 'append' of 'list' objects>,833360,0.22338840000000001,0.22338840000000001
+pool,3,update,update,131,0.6851255,2.1164039000000003
+pool,3,update,update,833360,0.8086542000000001,1.1359274000000001
+pool,3,update,__init__,411,0.00013550000000000001,0.00013550000000000001
+pool,3,update,<method 'replace' of 'bytes' objects>,833360,0.32727320000000004,0.32727320000000004
+pool,3,update,<method 'get' of 'dict' objects>,833360,0.2952155,0.2952155
+pool,3,read,read,132,0.0005106,0.0752709
+pool,3,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0015765,0.0015765
+pool,3,read,<method 'readlines' of '_io._IOBase' objects>,131,0.07303760000000001,0.07303760000000001
+pool,3,read,<built-in method builtins.max>,131,5.6200000000000004e-05,5.6200000000000004e-05
+pool,3,read,<built-in method builtins.min>,131,9e-05,9e-05
+pool,3,parse,parse,131,0.7398339,1.2335341
+pool,3,parse,<method 'split' of 'bytes' objects>,833270,0.2969771,0.2969771
+pool,3,parse,<method 'append' of 'list' objects>,833270,0.1967231,0.1967231
+pool,3,update,update,131,0.7011401,2.1098295
+pool,3,update,update,833270,0.8255197000000001,1.1264484000000001
+pool,3,update,__init__,411,9.26e-05,9.26e-05
+pool,3,update,<method 'replace' of 'bytes' objects>,833270,0.3009287,0.3009287
+pool,3,update,<method 'get' of 'dict' objects>,833270,0.2821484,0.2821484
+pool,3,read,read,132,0.00048810000000000005,0.06882
+pool,3,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0014549,0.0014549
+pool,3,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0667335,0.0667335
+pool,3,read,<built-in method builtins.max>,131,5.81e-05,5.81e-05
+pool,3,read,<built-in method builtins.min>,131,8.54e-05,8.54e-05
+pool,3,parse,parse,131,0.7410148000000001,1.2678572000000001
+pool,3,parse,<method 'split' of 'bytes' objects>,833279,0.3068965,0.3068965
+pool,3,parse,<method 'append' of 'list' objects>,833279,0.21994590000000003,0.21994590000000003
+pool,3,update,update,131,0.6703002,2.0891273
+pool,3,update,update,833279,0.8202418,1.1224637000000002
+pool,3,update,__init__,411,9.89e-05,9.89e-05
+pool,3,update,<method 'replace' of 'bytes' objects>,833279,0.30222190000000004,0.30222190000000004
+pool,3,update,<method 'get' of 'dict' objects>,833279,0.29626450000000004,0.29626450000000004
+pool,3,read,read,132,0.0004621,0.0705833
+pool,3,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0014671,0.0014671
+pool,3,read,<method 'readlines' of '_io._IOBase' objects>,131,0.06850690000000001,0.06850690000000001
+pool,3,read,<built-in method builtins.max>,131,5.86e-05,5.86e-05
+pool,3,read,<built-in method builtins.min>,131,8.86e-05,8.86e-05
+pool,3,parse,parse,131,0.751248,1.2342292000000001
+pool,3,parse,<method 'split' of 'bytes' objects>,833334,0.2803147,0.2803147
+pool,3,parse,<method 'append' of 'list' objects>,833334,0.2026665,0.2026665
+pool,3,update,update,131,0.6709976000000001,2.0795975
+pool,3,update,update,833334,0.8285696,1.1333094000000001
+pool,3,update,__init__,411,9.850000000000001e-05,9.850000000000001e-05
+pool,3,update,<method 'replace' of 'bytes' objects>,833334,0.3047398,0.3047398
+pool,3,update,<method 'get' of 'dict' objects>,833334,0.275192,0.275192
+pool,3,read,read,132,0.0005281,0.0818398
+pool,3,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0016990000000000002,0.0016990000000000002
+pool,3,read,<method 'readlines' of '_io._IOBase' objects>,131,0.07946260000000001,0.07946260000000001
+pool,3,read,<built-in method builtins.max>,131,5.78e-05,5.78e-05
+pool,3,read,<built-in method builtins.min>,131,9.230000000000001e-05,9.230000000000001e-05
+pool,3,parse,parse,131,0.7327423000000001,1.2437633000000001
+pool,3,parse,<method 'split' of 'bytes' objects>,833349,0.2942986,0.2942986
+pool,3,parse,<method 'append' of 'list' objects>,833349,0.2167224,0.2167224
+pool,3,update,update,131,0.6801124000000001,2.0811298000000003
+pool,3,update,update,833349,0.7998454,1.1032378
+pool,3,update,__init__,411,9.630000000000001e-05,9.630000000000001e-05
+pool,3,update,<method 'replace' of 'bytes' objects>,833349,0.3033924,0.3033924
+pool,3,update,<method 'get' of 'dict' objects>,833349,0.29768330000000004,0.29768330000000004
+pool,4,read,read,132,0.0004991,0.0823792
+pool,4,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0019879,0.0019879
+pool,4,read,<method 'readlines' of '_io._IOBase' objects>,131,0.07974440000000001,0.07974440000000001
+pool,4,read,<built-in method builtins.max>,131,5.8800000000000006e-05,5.8800000000000006e-05
+pool,4,read,<built-in method builtins.min>,131,8.900000000000001e-05,8.900000000000001e-05
+pool,4,parse,parse,131,0.7725074000000001,1.2652471
+pool,4,parse,<method 'split' of 'bytes' objects>,833373,0.2817929,0.2817929
+pool,4,parse,<method 'append' of 'list' objects>,833373,0.21094680000000002,0.21094680000000002
+pool,4,update,update,131,0.6526395,2.0616858000000002
+pool,4,update,update,833373,0.8010752000000001,1.0979309000000002
+pool,4,update,__init__,411,9.66e-05,9.66e-05
+pool,4,update,<method 'replace' of 'bytes' objects>,833373,0.2968557,0.2968557
+pool,4,update,<method 'get' of 'dict' objects>,833373,0.31101880000000004,0.31101880000000004
+pool,4,read,read,132,0.0004819,0.062684
+pool,4,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0014258,0.0014258
+pool,4,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0606437,0.0606437
+pool,4,read,<built-in method builtins.max>,131,5.520000000000001e-05,5.520000000000001e-05
+pool,4,read,<built-in method builtins.min>,131,7.740000000000001e-05,7.740000000000001e-05
+pool,4,parse,parse,131,0.7133427,1.199746
+pool,4,parse,<method 'split' of 'bytes' objects>,833404,0.278356,0.278356
+pool,4,parse,<method 'append' of 'list' objects>,833404,0.20804730000000002,0.20804730000000002
+pool,4,update,update,131,0.6643655,2.0779315
+pool,4,update,update,833404,0.8186296000000001,1.1294958000000002
+pool,4,update,__init__,411,0.0001011,0.0001011
+pool,4,update,<method 'replace' of 'bytes' objects>,833404,0.31086620000000004,0.31086620000000004
+pool,4,update,<method 'get' of 'dict' objects>,833404,0.28396910000000003,0.28396910000000003
+pool,4,read,read,132,0.0005027,0.07922960000000001
+pool,4,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.001528,0.001528
+pool,4,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0770537,0.0770537
+pool,4,read,<built-in method builtins.max>,131,5.97e-05,5.97e-05
+pool,4,read,<built-in method builtins.min>,131,8.55e-05,8.55e-05
+pool,4,parse,parse,131,0.7516221000000001,1.2283906
+pool,4,parse,<method 'split' of 'bytes' objects>,833334,0.2804356,0.2804356
+pool,4,parse,<method 'append' of 'list' objects>,833334,0.1963329,0.1963329
+pool,4,update,update,131,0.6374732000000001,2.057642
+pool,4,update,update,833334,0.8313711,1.1403928
+pool,4,update,__init__,411,0.00010010000000000001,0.00010010000000000001
+pool,4,update,<method 'replace' of 'bytes' objects>,833334,0.3090217,0.3090217
+pool,4,update,<method 'get' of 'dict' objects>,833334,0.27967590000000003,0.27967590000000003
+pool,4,read,read,132,0.00048070000000000003,0.06693170000000001
+pool,4,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013429000000000002,0.0013429000000000002
+pool,4,read,<method 'readlines' of '_io._IOBase' objects>,131,0.06496690000000001,0.06496690000000001
+pool,4,read,<built-in method builtins.max>,131,5.83e-05,5.83e-05
+pool,4,read,<built-in method builtins.min>,131,8.290000000000001e-05,8.290000000000001e-05
+pool,4,parse,parse,131,0.7408275000000001,1.2368113
+pool,4,parse,<method 'split' of 'bytes' objects>,833275,0.28152530000000003,0.28152530000000003
+pool,4,parse,<method 'append' of 'list' objects>,833275,0.21445850000000002,0.21445850000000002
+pool,4,update,update,131,0.6469171,2.0288891000000002
+pool,4,update,update,833275,0.7996377,1.1015435
+pool,4,update,__init__,411,9.580000000000001e-05,9.580000000000001e-05
+pool,4,update,<method 'replace' of 'bytes' objects>,833275,0.3019058,0.3019058
+pool,4,update,<method 'get' of 'dict' objects>,833275,0.2803327,0.2803327
+pool,4,update,merge,12,0.0019255000000000001,0.0032332000000000003
+pool,4,update,merge,4521,0.0012984000000000001,0.0012984000000000001
+pool,4,update,<method 'items' of 'dict' objects>,12,9.3e-06,9.3e-06
+pool,4,print,output,1,0.0005739,0.0023702000000000003
+pool,4,print,__repr__,411,0.0005740000000000001,0.0005740000000000001
+pool,4,print,<method 'decode' of 'bytes' objects>,411,0.0001084,0.0001084
+pool,4,print,<built-in method builtins.isinstance>,411,6.31e-05,6.31e-05
+pool,4,print,<built-in method builtins.print>,411,0.0009523000000000001,0.0009523000000000001
+pool,4,print,<built-in method builtins.sorted>,1,9.850000000000001e-05,9.850000000000001e-05
+pool,4,read,read,132,0.0005028000000000001,0.0687793
+pool,4,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0016592,0.0016592
+pool,4,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0664783,0.0664783
+pool,4,read,<built-in method builtins.max>,131,5.5400000000000005e-05,5.5400000000000005e-05
+pool,4,read,<built-in method builtins.min>,131,8.36e-05,8.36e-05
+pool,4,parse,parse,131,0.7304059,1.2247949
+pool,4,parse,<method 'split' of 'bytes' objects>,833330,0.2876183,0.2876183
+pool,4,parse,<method 'append' of 'list' objects>,833330,0.2067707,0.2067707
+pool,4,update,update,131,0.6541464,2.041277
+pool,4,update,update,833330,0.8086677000000001,1.0956367
+pool,4,update,__init__,411,9.6e-05,9.6e-05
+pool,4,update,<method 'replace' of 'bytes' objects>,833330,0.28696900000000003,0.28696900000000003
+pool,4,update,<method 'get' of 'dict' objects>,833330,0.29139790000000004,0.29139790000000004
+pool,4,read,read,132,0.0004446,0.0629555
+pool,4,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0046468,0.0046468
+pool,4,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0577205,0.0577205
+pool,4,read,<built-in method builtins.max>,131,6.0200000000000006e-05,6.0200000000000006e-05
+pool,4,read,<built-in method builtins.min>,131,8.340000000000001e-05,8.340000000000001e-05
+pool,4,parse,parse,131,0.7342649,1.2131314
+pool,4,parse,<method 'split' of 'bytes' objects>,833349,0.2769613,0.2769613
+pool,4,parse,<method 'append' of 'list' objects>,833349,0.2019052,0.2019052
+pool,4,update,update,131,0.6426137000000001,2.0663284
+pool,4,update,update,833349,0.8153772,1.1370632
+pool,4,update,__init__,411,9.620000000000001e-05,9.620000000000001e-05
+pool,4,update,<method 'replace' of 'bytes' objects>,833349,0.321686,0.321686
+pool,4,update,<method 'get' of 'dict' objects>,833349,0.2865553,0.2865553
+pool,4,read,read,132,0.0004894000000000001,0.0661449
+pool,4,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013126000000000001,0.0013126000000000001
+pool,4,read,<method 'readlines' of '_io._IOBase' objects>,131,0.06419570000000001,0.06419570000000001
+pool,4,read,<built-in method builtins.max>,131,5.81e-05,5.81e-05
+pool,4,read,<built-in method builtins.min>,131,8.910000000000001e-05,8.910000000000001e-05
+pool,4,parse,parse,131,0.7232000000000001,1.2309224
+pool,4,parse,<method 'split' of 'bytes' objects>,833270,0.2890469,0.2890469
+pool,4,parse,<method 'append' of 'list' objects>,833270,0.21867550000000002,0.21867550000000002
+pool,4,update,update,131,0.6542599,2.0693421
+pool,4,update,update,833270,0.8058580000000001,1.1021651000000001
+pool,4,update,__init__,411,0.0001005,0.0001005
+pool,4,update,<method 'replace' of 'bytes' objects>,833270,0.29630710000000005,0.29630710000000005
+pool,4,update,<method 'get' of 'dict' objects>,833270,0.3128166,0.3128166
+pool,4,read,read,132,0.0005996,0.07370990000000001
+pool,4,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0020123000000000003,0.0020123000000000003
+pool,4,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0709501,0.0709501
+pool,4,read,<built-in method builtins.max>,131,5.53e-05,5.53e-05
+pool,4,read,<built-in method builtins.min>,131,9.26e-05,9.26e-05
+pool,4,parse,parse,131,0.7493219000000001,1.2490812
+pool,4,parse,<method 'split' of 'bytes' objects>,833360,0.29174130000000004,0.29174130000000004
+pool,4,parse,<method 'append' of 'list' objects>,833360,0.208018,0.208018
+pool,4,update,update,131,0.6390513,2.0332664
+pool,4,update,update,833360,0.7963845,1.0916042000000001
+pool,4,update,__init__,411,0.00010980000000000001,0.00010980000000000001
+pool,4,update,<method 'replace' of 'bytes' objects>,833360,0.29521970000000003,0.29521970000000003
+pool,4,update,<method 'get' of 'dict' objects>,833360,0.3025011,0.3025011
+pool,4,read,read,132,0.0004929,0.0664661
+pool,4,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0014796000000000002,0.0014796000000000002
+pool,4,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0643527,0.0643527
+pool,4,read,<built-in method builtins.max>,131,5.72e-05,5.72e-05
+pool,4,read,<built-in method builtins.min>,131,8.37e-05,8.37e-05
+pool,4,parse,parse,131,0.6973829,1.2008625000000002
+pool,4,parse,<method 'split' of 'bytes' objects>,833300,0.2936279,0.2936279
+pool,4,parse,<method 'append' of 'list' objects>,833300,0.2098517,0.2098517
+pool,4,update,update,131,0.6697269,2.0546053
+pool,4,update,update,833300,0.8149435,1.1044593
+pool,4,update,__init__,411,9.900000000000001e-05,9.900000000000001e-05
+pool,4,update,<method 'replace' of 'bytes' objects>,833300,0.28951580000000005,0.28951580000000005
+pool,4,update,<method 'get' of 'dict' objects>,833300,0.2803201,0.2803201
+pool,4,read,read,132,0.0004994,0.0734882
+pool,4,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.001879,0.001879
+pool,4,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0709578,0.0709578
+pool,4,read,<built-in method builtins.max>,131,5.69e-05,5.69e-05
+pool,4,read,<built-in method builtins.min>,131,9.510000000000001e-05,9.510000000000001e-05
+pool,4,parse,parse,131,0.7870288000000001,1.2878939
+pool,4,parse,<method 'split' of 'bytes' objects>,833279,0.29682430000000004,0.29682430000000004
+pool,4,parse,<method 'append' of 'list' objects>,833279,0.20404080000000002,0.20404080000000002
+pool,4,update,update,131,0.6410168,2.0422699
+pool,4,update,update,833279,0.8160444,1.1130644
+pool,4,update,__init__,411,0.0001032,0.0001032
+pool,4,update,<method 'replace' of 'bytes' objects>,833279,0.29702,0.29702
+pool,4,update,<method 'get' of 'dict' objects>,833279,0.2880855,0.2880855
+pool,4,read,read,132,0.0005025,0.0662643
+pool,4,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0016205000000000002,0.0016205000000000002
+pool,4,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0640016,0.0640016
+pool,4,read,<built-in method builtins.max>,131,5.7e-05,5.7e-05
+pool,4,read,<built-in method builtins.min>,131,8.27e-05,8.27e-05
+pool,4,parse,parse,131,0.7245022000000001,1.2166516
+pool,4,parse,<method 'split' of 'bytes' objects>,833408,0.285215,0.285215
+pool,4,parse,<method 'append' of 'list' objects>,833408,0.20693440000000002,0.20693440000000002
+pool,4,update,update,131,0.6644226000000001,2.0928349
+pool,4,update,update,833408,0.8415862000000001,1.1313261000000001
+pool,4,update,__init__,411,0.00010480000000000001,0.00010480000000000001
+pool,4,update,<method 'replace' of 'bytes' objects>,833408,0.2897399,0.2897399
+pool,4,update,<method 'get' of 'dict' objects>,833408,0.2969814,0.2969814
+pool,4,read,read,132,0.00045840000000000003,0.056951600000000005
+pool,4,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0012853,0.0012853
+pool,4,read,<method 'readlines' of '_io._IOBase' objects>,131,0.055077,0.055077
+pool,4,read,<built-in method builtins.max>,131,5.44e-05,5.44e-05
+pool,4,read,<built-in method builtins.min>,131,7.65e-05,7.65e-05
+pool,4,parse,parse,131,0.7481024000000001,1.2397481000000001
+pool,4,parse,<method 'split' of 'bytes' objects>,833318,0.28641350000000004,0.28641350000000004
+pool,4,parse,<method 'append' of 'list' objects>,833318,0.2052322,0.2052322
+pool,4,update,update,131,0.6858144,2.0910371000000003
+pool,4,update,update,833318,0.8297238,1.1345194
+pool,4,update,__init__,411,9.640000000000001e-05,9.640000000000001e-05
+pool,4,update,<method 'replace' of 'bytes' objects>,833318,0.3047956,0.3047956
+pool,4,update,<method 'get' of 'dict' objects>,833318,0.27060690000000004,0.27060690000000004
+pool,5,read,read,132,0.00046,0.06435550000000001
+pool,5,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.001296,0.001296
+pool,5,read,<method 'readlines' of '_io._IOBase' objects>,131,0.062470200000000004,0.062470200000000004
+pool,5,read,<built-in method builtins.max>,131,5.380000000000001e-05,5.380000000000001e-05
+pool,5,read,<built-in method builtins.min>,131,7.55e-05,7.55e-05
+pool,5,parse,parse,131,0.7398765,1.2212001000000001
+pool,5,parse,<method 'split' of 'bytes' objects>,833279,0.27939200000000003,0.27939200000000003
+pool,5,parse,<method 'append' of 'list' objects>,833279,0.20193160000000002,0.20193160000000002
+pool,5,update,update,131,0.6441636000000001,2.0203315
+pool,5,update,update,833279,0.7980874,1.0913245
+pool,5,update,__init__,411,9.61e-05,9.61e-05
+pool,5,update,<method 'replace' of 'bytes' objects>,833279,0.29323710000000003,0.29323710000000003
+pool,5,update,<method 'get' of 'dict' objects>,833279,0.28474730000000004,0.28474730000000004
+pool,5,read,read,132,0.00043260000000000005,0.0624074
+pool,5,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0014223,0.0014223
+pool,5,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0604261,0.0604261
+pool,5,read,<built-in method builtins.max>,131,5.16e-05,5.16e-05
+pool,5,read,<built-in method builtins.min>,131,7.48e-05,7.48e-05
+pool,5,parse,parse,131,0.7063791,1.1852001
+pool,5,parse,<method 'split' of 'bytes' objects>,833270,0.2715441,0.2715441
+pool,5,parse,<method 'append' of 'list' objects>,833270,0.20727690000000001,0.20727690000000001
+pool,5,update,update,131,0.6240614,1.9970045
+pool,5,update,update,833270,0.7844979000000001,1.0885248
+pool,5,update,__init__,411,9.84e-05,9.84e-05
+pool,5,update,<method 'replace' of 'bytes' objects>,833270,0.30402690000000004,0.30402690000000004
+pool,5,update,<method 'get' of 'dict' objects>,833270,0.2843199,0.2843199
+pool,5,read,read,132,0.0005494,0.0721688
+pool,5,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0018033,0.0018033
+pool,5,read,<method 'readlines' of '_io._IOBase' objects>,131,0.06967330000000001,0.06967330000000001
+pool,5,read,<built-in method builtins.max>,131,5.44e-05,5.44e-05
+pool,5,read,<built-in method builtins.min>,131,8.840000000000001e-05,8.840000000000001e-05
+pool,5,parse,parse,131,0.7300929,1.2116624
+pool,5,parse,<method 'split' of 'bytes' objects>,833373,0.28258740000000004,0.28258740000000004
+pool,5,parse,<method 'append' of 'list' objects>,833373,0.19898210000000002,0.19898210000000002
+pool,5,update,update,131,0.6213681000000001,1.9983726000000002
+pool,5,update,update,833373,0.7845484,1.071606
+pool,5,update,__init__,411,8.83e-05,8.83e-05
+pool,5,update,<method 'replace' of 'bytes' objects>,833373,0.2870576,0.2870576
+pool,5,update,<method 'get' of 'dict' objects>,833373,0.30531020000000003,0.30531020000000003
+pool,5,read,read,132,0.00045250000000000005,0.0613584
+pool,5,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0012842,0.0012842
+pool,5,read,<method 'readlines' of '_io._IOBase' objects>,131,0.059491100000000005,0.059491100000000005
+pool,5,read,<built-in method builtins.max>,131,5.4900000000000006e-05,5.4900000000000006e-05
+pool,5,read,<built-in method builtins.min>,131,7.570000000000001e-05,7.570000000000001e-05
+pool,5,parse,parse,131,0.7057496000000001,1.182817
+pool,5,parse,<method 'split' of 'bytes' objects>,833275,0.27507360000000003,0.27507360000000003
+pool,5,parse,<method 'append' of 'list' objects>,833275,0.2019938,0.2019938
+pool,5,update,update,131,0.6595897000000001,2.0340401
+pool,5,update,update,833275,0.8098199,1.0996553
+pool,5,update,__init__,411,9.740000000000001e-05,9.740000000000001e-05
+pool,5,update,<method 'replace' of 'bytes' objects>,833275,0.2898354,0.2898354
+pool,5,update,<method 'get' of 'dict' objects>,833275,0.27469770000000004,0.27469770000000004
+pool,5,read,read,132,0.0004604,0.062377300000000004
+pool,5,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0012329,0.0012329
+pool,5,read,<method 'readlines' of '_io._IOBase' objects>,131,0.060551100000000004,0.060551100000000004
+pool,5,read,<built-in method builtins.max>,131,5.5700000000000005e-05,5.5700000000000005e-05
+pool,5,read,<built-in method builtins.min>,131,7.72e-05,7.72e-05
+pool,5,parse,parse,131,0.726036,1.1967780000000001
+pool,5,parse,<method 'split' of 'bytes' objects>,833300,0.27767580000000003,0.27767580000000003
+pool,5,parse,<method 'append' of 'list' objects>,833300,0.19306620000000002,0.19306620000000002
+pool,5,update,update,131,0.6132511,1.9498929
+pool,5,update,update,833300,0.7884649,1.0772856000000002
+pool,5,update,__init__,411,0.00010130000000000001,0.00010130000000000001
+pool,5,update,<method 'replace' of 'bytes' objects>,833300,0.28882070000000004,0.28882070000000004
+pool,5,update,<method 'get' of 'dict' objects>,833300,0.2592549,0.2592549
+pool,5,read,read,132,0.00044960000000000003,0.062183100000000005
+pool,5,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0012939000000000002,0.0012939000000000002
+pool,5,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0603032,0.0603032
+pool,5,read,<built-in method builtins.max>,131,5.66e-05,5.66e-05
+pool,5,read,<built-in method builtins.min>,131,7.98e-05,7.98e-05
+pool,5,parse,parse,131,0.6851387,1.1644491000000001
+pool,5,parse,<method 'split' of 'bytes' objects>,833349,0.28187490000000004,0.28187490000000004
+pool,5,parse,<method 'append' of 'list' objects>,833349,0.1974355,0.1974355
+pool,5,update,update,131,0.6365446,2.0489858
+pool,5,update,update,833349,0.8096052,1.1051977000000002
+pool,5,update,__init__,411,0.00010190000000000001,0.00010190000000000001
+pool,5,update,<method 'replace' of 'bytes' objects>,833349,0.29559250000000004,0.29559250000000004
+pool,5,update,<method 'get' of 'dict' objects>,833349,0.3071416,0.3071416
+pool,5,read,read,132,0.0005206000000000001,0.0714683
+pool,5,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013559000000000002,0.0013559000000000002
+pool,5,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0694527,0.0694527
+pool,5,read,<built-in method builtins.max>,131,5.53e-05,5.53e-05
+pool,5,read,<built-in method builtins.min>,131,8.38e-05,8.38e-05
+pool,5,parse,parse,131,0.7510344000000001,1.2424657000000001
+pool,5,parse,<method 'split' of 'bytes' objects>,833404,0.2917867,0.2917867
+pool,5,parse,<method 'append' of 'list' objects>,833404,0.1996446,0.1996446
+pool,5,update,update,131,0.6624621,2.0428164
+pool,5,update,update,833404,0.7955054,1.0972718000000001
+pool,5,update,__init__,411,0.0006736,0.0006736
+pool,5,update,<method 'replace' of 'bytes' objects>,833404,0.30176640000000005,0.30176640000000005
+pool,5,update,<method 'get' of 'dict' objects>,833404,0.2824089,0.2824089
+pool,5,read,read,132,0.0004884,0.0639859
+pool,5,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0014371000000000002,0.0014371000000000002
+pool,5,read,<method 'readlines' of '_io._IOBase' objects>,131,0.061923500000000006,0.061923500000000006
+pool,5,read,<built-in method builtins.max>,131,5.25e-05,5.25e-05
+pool,5,read,<built-in method builtins.min>,131,8.44e-05,8.44e-05
+pool,5,parse,parse,131,0.7129429,1.1928953
+pool,5,parse,<method 'split' of 'bytes' objects>,833330,0.2804067,0.2804067
+pool,5,parse,<method 'append' of 'list' objects>,833330,0.19954570000000002,0.19954570000000002
+pool,5,update,update,131,0.6454639000000001,2.0054883
+pool,5,update,update,833330,0.7796488,1.0844475
+pool,5,update,__init__,411,0.00011080000000000001,0.00011080000000000001
+pool,5,update,<method 'replace' of 'bytes' objects>,833330,0.30479870000000003,0.30479870000000003
+pool,5,update,<method 'get' of 'dict' objects>,833330,0.2754661,0.2754661
+pool,5,read,read,132,0.0004928,0.065662
+pool,5,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0016051000000000001,0.0016051000000000001
+pool,5,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0634117,0.0634117
+pool,5,read,<built-in method builtins.max>,131,5.8200000000000005e-05,5.8200000000000005e-05
+pool,5,read,<built-in method builtins.min>,131,9.42e-05,9.42e-05
+pool,5,parse,parse,131,0.7441164,1.2373795
+pool,5,parse,<method 'split' of 'bytes' objects>,833408,0.2848502,0.2848502
+pool,5,parse,<method 'append' of 'list' objects>,833408,0.2084129,0.2084129
+pool,5,update,update,131,0.6332267,2.0331715
+pool,5,update,update,833408,0.8048662000000001,1.108233
+pool,5,update,__init__,411,0.0001429,0.0001429
+pool,5,update,<method 'replace' of 'bytes' objects>,833408,0.3033668,0.3033668
+pool,5,update,<method 'get' of 'dict' objects>,833408,0.2915689,0.2915689
+pool,5,update,merge,12,0.002058,0.0035295
+pool,5,update,merge,4521,0.0014631000000000002,0.0014631000000000002
+pool,5,update,<method 'items' of 'dict' objects>,12,8.400000000000001e-06,8.400000000000001e-06
+pool,5,print,output,1,0.0006314000000000001,0.0027753
+pool,5,print,__repr__,411,0.0007202,0.0007202
+pool,5,print,<method 'decode' of 'bytes' objects>,411,0.0001017,0.0001017
+pool,5,print,<built-in method builtins.isinstance>,411,6.620000000000001e-05,6.620000000000001e-05
+pool,5,print,<built-in method builtins.print>,411,0.0011142,0.0011142
+pool,5,print,<built-in method builtins.sorted>,1,0.0001416,0.0001416
+pool,5,read,read,132,0.0007575,0.0817099
+pool,5,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0018171,0.0018171
+pool,5,read,<method 'readlines' of '_io._IOBase' objects>,131,0.078989,0.078989
+pool,5,read,<built-in method builtins.max>,131,5.61e-05,5.61e-05
+pool,5,read,<built-in method builtins.min>,131,9.020000000000001e-05,9.020000000000001e-05
+pool,5,parse,parse,131,0.7505678,1.2421561
+pool,5,parse,<method 'split' of 'bytes' objects>,833318,0.2895458,0.2895458
+pool,5,parse,<method 'append' of 'list' objects>,833318,0.2020425,0.2020425
+pool,5,update,update,131,0.6412495,2.0091434
+pool,5,update,update,833318,0.7704772000000001,1.065009
+pool,5,update,__init__,411,0.0001128,0.0001128
+pool,5,update,<method 'replace' of 'bytes' objects>,833318,0.2945318,0.2945318
+pool,5,update,<method 'get' of 'dict' objects>,833318,0.30277210000000004,0.30277210000000004
+pool,5,read,read,132,0.00045620000000000003,0.061484000000000004
+pool,5,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0013668,0.0013668
+pool,5,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0595289,0.0595289
+pool,5,read,<built-in method builtins.max>,131,5.5400000000000005e-05,5.5400000000000005e-05
+pool,5,read,<built-in method builtins.min>,131,7.670000000000001e-05,7.670000000000001e-05
+pool,5,parse,parse,131,0.7070169000000001,1.1883940000000002
+pool,5,parse,<method 'split' of 'bytes' objects>,833334,0.2862942,0.2862942
+pool,5,parse,<method 'append' of 'list' objects>,833334,0.1950829,0.1950829
+pool,5,update,update,131,0.6545378000000001,2.0284786
+pool,5,update,update,833334,0.7773717,1.0821037
+pool,5,update,__init__,411,9.410000000000001e-05,9.410000000000001e-05
+pool,5,update,<method 'replace' of 'bytes' objects>,833334,0.304732,0.304732
+pool,5,update,<method 'get' of 'dict' objects>,833334,0.29174300000000003,0.29174300000000003
+pool,5,read,read,132,0.0005106,0.0736228
+pool,5,read,<method 'tell' of '_io.BufferedReader' objects>,132,0.0015898000000000002,0.0015898000000000002
+pool,5,read,<method 'readlines' of '_io._IOBase' objects>,131,0.0713864,0.0713864
+pool,5,read,<built-in method builtins.max>,131,5.5100000000000004e-05,5.5100000000000004e-05
+pool,5,read,<built-in method builtins.min>,131,8.09e-05,8.09e-05
+pool,5,parse,parse,131,0.7272817,1.2088943
+pool,5,parse,<method 'split' of 'bytes' objects>,833360,0.2797846,0.2797846
+pool,5,parse,<method 'append' of 'list' objects>,833360,0.201828,0.201828
+pool,5,update,update,131,0.6256986,2.0368768
+pool,5,update,update,833360,0.8121173,1.10463
+pool,5,update,__init__,411,0.00014240000000000002,0.00014240000000000002
+pool,5,update,<method 'replace' of 'bytes' objects>,833360,0.2925127,0.2925127
+pool,5,update,<method 'get' of 'dict' objects>,833360,0.3064058,0.3064058
