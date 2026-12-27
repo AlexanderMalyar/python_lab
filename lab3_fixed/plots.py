@@ -48,29 +48,30 @@ ax.legend()
 ax.grid(alpha=.22)
 save(fig, "size")
 
-# 3. Виден порядок всех 52 замеров
-g = sns.relplot(data=a.base, x="run", y="dev", row="version", col="mln",
-                row_order=a.order, col_order=[1, 10, 100], kind="line",
-                marker="o", height=1.65, aspect=1.75, color=blue,
-                facet_kws={"sharey": "col", "sharex": "col"})
+# 3. Отклонения от медианы в порядке запуска
+g = sns.relplot(
+    data=a.base, x="run", y="dev", row="version", col="mln",
+    row_order=a.order, col_order=[1, 10, 100],
+    kind="line", marker="o", color=blue, height=1.5, aspect=1.9,
+    facet_kws={"sharex": "col", "sharey": "col"}
+)
+
 for j, size in enumerate([1, 10, 100]):
-    lim = max(1, a.base.loc[a.base.mln == size, "dev"].abs().max() * 1.15)
-    for i, v in enumerate(a.order):
+    data = a.base[a.base.mln == size]
+    limit = max(1, data.dev.abs().max() * 1.15)
+    for i, version in enumerate(a.order):
         ax = g.axes[i, j]
         ax.set_title(f"{size} млн строк" if i == 0 else "")
-        ax.set_ylabel(v if j == 0 else "", rotation=0, labelpad=25)
-        ax.axhline(0, color="gray", ls="--", lw=1, zorder=0)
-        ax.set_ylim(-lim, lim)
-        runs = 3 if size == 100 else 5
-        d = a.base[(a.base.mln == size) & (a.base.version == v)]
-        ax.axvspan(runs+.6, runs+1.4, color="#e2eceb", zorder=0)
-        ax.scatter(np.linspace(runs+.78, runs+1.22, runs), d.dev, s=14, color=green)
-        ax.set_xticks(range(1, runs+2), [*range(1, runs+1), "все"], fontsize=9)
+        ax.set_ylabel(version if j == 0 else "", rotation=0, labelpad=24)
+        ax.set_xlabel("")
+        ax.set_xticks(sorted(data.run.unique()))
+        ax.set_ylim(-limit, limit)
         ax.tick_params(labelleft=True)
-        if i == 3:
-            ax.set_xlabel("Номер запуска")
-g.figure.subplots_adjust(top=.87, left=.115, hspace=.35, wspace=.28)
-g.figure.suptitle("Отклонение от медианы, %  ·  у каждого размера своя шкала", weight="bold")
+        ax.axhline(0, color="gray", ls="--", lw=1, zorder=0)
+
+g.figure.subplots_adjust(left=.12, top=.86, bottom=.12, hspace=.25, wspace=.28)
+g.figure.suptitle("Отклонение от медианы, %  ·  у каждого столбца своя шкала", weight="bold")
+g.figure.supxlabel("Номер запуска в исходной серии", fontsize=11)
 save(g.figure, "spread")
 
 # 4. Эффект соседних шагов и результат всей цепочки
